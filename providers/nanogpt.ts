@@ -60,12 +60,22 @@ type NanoGptModelsResponse = {
  */
 function extractOriginProvider(id: string, ownedBy?: string): string {
   if (id.includes("/")) {
-    return id.split("/")[0]?.toLowerCase().trim() || "nanogpt";
+    const origin = id.split("/")[0]?.toLowerCase().trim();
+    if (origin === "nanogpt") return "nano-gpt";
+    return origin || "nano-gpt";
   }
-  if (ownedBy && ownedBy !== "other" && ownedBy !== "nanogpt") {
-    return ownedBy.toLowerCase().trim();
+  if (ownedBy) {
+    const normalizedOwnedBy = ownedBy.toLowerCase().trim();
+    if (
+      normalizedOwnedBy &&
+      normalizedOwnedBy !== "other" &&
+      normalizedOwnedBy !== "nanogpt" &&
+      normalizedOwnedBy !== "nano-gpt"
+    ) {
+      return normalizedOwnedBy;
+    }
   }
-  return "nanogpt";
+  return "nano-gpt";
 }
 
 // functions ---------------------------------
@@ -160,9 +170,9 @@ export async function getNanoGptCatalog(): Promise<CatalogModel[]> {
     }
 
     const catalogModel: CatalogModel = {
-      providerId: "nanogpt",
+      providerId: "nano-gpt",
       id: modelId,
-      canonicalId: `nanogpt/${modelId}`,
+      canonicalId: `nano-gpt/${modelId}`,
       name: raw.name || cleanDisplayName(modelId),
       originProvider: extractOriginProvider(modelId, raw.owned_by),
       inputs,
