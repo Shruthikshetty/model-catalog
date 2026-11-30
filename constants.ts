@@ -30,4 +30,6 @@ export const URL = {
   HUGGINGFACE_MODELS: "https://huggingface.co/api/models",
   // Chat/VLM model list: https://huggingface.co/docs/inference-providers/en/hub-api#list-openai-compatible-models
   HUGGINGFACE_ROUTER_MODELS: "https://router.huggingface.co/v1/models",
+  // Cloud-hosted model list: https://docs.ollama.com/cloud/models
+  OLLAMA_MODELS: "https://ollama.com/api/tags",
 } as const;

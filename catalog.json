@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T16:43:29.404Z",
-  "totalModels": 3011,
+  "updatedAt": "2026-11-30T17:03:16.641Z",
+  "totalModels": 3035,
   "models": [
     {
       "providerId": "alibaba",
@@ -64951,6 +64951,1094 @@
       "description": null,
       "tags": [
         "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "ollama",
+      "id": "beam",
+      "canonicalId": "ollama/beam",
+      "name": "beam",
+      "originProvider": "ollama",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "toggle",
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": null,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "tools",
+        "reasoning"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "ollama",
+      "id": "deepseek-v4-pro:0813",
+      "canonicalId": "ollama/deepseek-v4-pro:0813",
+      "name": "deepseek v4 pro:0813",
+      "originProvider": "ollama",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "toggle",
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": null,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "tools",
+        "reasoning"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "ollama",
+      "id": "deepseek-v4.1-flash",
+      "canonicalId": "ollama/deepseek-v4.1-flash",
+      "name": "deepseek v4.1 flash",
+      "originProvider": "ollama",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "toggle",
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": null,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision",
+        "tools",
+        "reasoning"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "ollama",
+      "id": "deepseek-v4.1-flash:1017",
+      "canonicalId": "ollama/deepseek-v4.1-flash:1017",
+      "name": "deepseek v4.1 flash:1017",
+      "originProvider": "ollama",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "toggle",
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": null,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision",
+        "tools",
+        "reasoning"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "ollama",
+      "id": "gemma4:31b",
+      "canonicalId": "ollama/gemma4:31b",
+      "name": "gemma4:31b",
+      "originProvider": "ollama",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "toggle",
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": null,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision",
+        "tools",
+        "reasoning"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "ollama",
+      "id": "glm-5.2",
+      "canonicalId": "ollama/glm-5.2",
+      "name": "glm 5.2",
+      "originProvider": "ollama",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "toggle",
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": null,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "tools",
+        "reasoning"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "ollama",
+      "id": "glm-5.3",
+      "canonicalId": "ollama/glm-5.3",
+      "name": "glm 5.3",
+      "originProvider": "ollama",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "toggle",
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": null,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "tools",
+        "reasoning"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "ollama",
+      "id": "glm-5.3-flash",
+      "canonicalId": "ollama/glm-5.3-flash",
+      "name": "glm 5.3 flash",
+      "originProvider": "ollama",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "toggle",
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": null,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision",
+        "tools",
+        "reasoning"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "ollama",
+      "id": "gpt-oss:120b",
+      "canonicalId": "ollama/gpt-oss:120b",
+      "name": "gpt oss:120b",
+      "originProvider": "ollama",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "toggle",
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": null,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "tools",
+        "reasoning"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "ollama",
+      "id": "gpt-oss:20b",
+      "canonicalId": "ollama/gpt-oss:20b",
+      "name": "gpt oss:20b",
+      "originProvider": "ollama",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "toggle",
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": null,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "tools",
+        "reasoning"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "ollama",
+      "id": "hy4",
+      "canonicalId": "ollama/hy4",
+      "name": "hy4",
+      "originProvider": "ollama",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "toggle",
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": null,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision",
+        "tools",
+        "reasoning"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "ollama",
+      "id": "inkling-2-small",
+      "canonicalId": "ollama/inkling-2-small",
+      "name": "inkling 2 small",
+      "originProvider": "ollama",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "toggle",
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": null,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision",
+        "tools",
+        "reasoning"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "ollama",
+      "id": "kimi-k2.6",
+      "canonicalId": "ollama/kimi-k2.6",
+      "name": "kimi k2.6",
+      "originProvider": "ollama",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "toggle",
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": null,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision",
+        "tools",
+        "reasoning"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "ollama",
+      "id": "kimi-k2.7-code",
+      "canonicalId": "ollama/kimi-k2.7-code",
+      "name": "kimi k2.7 code",
+      "originProvider": "ollama",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "toggle",
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": null,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision",
+        "tools",
+        "reasoning"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "ollama",
+      "id": "kimi-k3",
+      "canonicalId": "ollama/kimi-k3",
+      "name": "kimi k3",
+      "originProvider": "ollama",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "toggle",
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": null,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision",
+        "tools",
+        "reasoning"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "ollama",
+      "id": "kimi-k3.1-pro",
+      "canonicalId": "ollama/kimi-k3.1-pro",
+      "name": "kimi k3.1 pro",
+      "originProvider": "ollama",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "toggle",
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": null,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision",
+        "tools",
+        "reasoning"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "ollama",
+      "id": "mimo-v2.6-flash",
+      "canonicalId": "ollama/mimo-v2.6-flash",
+      "name": "mimo v2.6 flash",
+      "originProvider": "ollama",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "toggle",
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": null,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision",
+        "tools",
+        "reasoning"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "ollama",
+      "id": "mimo-v2.6-pro",
+      "canonicalId": "ollama/mimo-v2.6-pro",
+      "name": "mimo v2.6 pro",
+      "originProvider": "ollama",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "toggle",
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": null,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision",
+        "tools",
+        "reasoning"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "ollama",
+      "id": "minimax-m3",
+      "canonicalId": "ollama/minimax-m3",
+      "name": "minimax m3",
+      "originProvider": "ollama",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "toggle",
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": null,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision",
+        "tools",
+        "reasoning"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "ollama",
+      "id": "minimax-m3.1-flash",
+      "canonicalId": "ollama/minimax-m3.1-flash",
+      "name": "minimax m3.1 flash",
+      "originProvider": "ollama",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "toggle",
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": null,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision",
+        "tools",
+        "reasoning"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "ollama",
+      "id": "mistral-large-4",
+      "canonicalId": "ollama/mistral-large-4",
+      "name": "mistral large 4",
+      "originProvider": "ollama",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "toggle",
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": null,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision",
+        "tools",
+        "reasoning"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "ollama",
+      "id": "muse-spark-open",
+      "canonicalId": "ollama/muse-spark-open",
+      "name": "muse spark open",
+      "originProvider": "ollama",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "toggle",
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": null,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision",
+        "tools",
+        "reasoning"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "ollama",
+      "id": "nemotron-3-super",
+      "canonicalId": "ollama/nemotron-3-super",
+      "name": "nemotron 3 super",
+      "originProvider": "ollama",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "toggle",
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": null,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "tools",
+        "reasoning"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "ollama",
+      "id": "nemotron-3-ultra",
+      "canonicalId": "ollama/nemotron-3-ultra",
+      "name": "nemotron 3 ultra",
+      "originProvider": "ollama",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "toggle",
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": null,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "tools",
+        "reasoning"
       ],
       "isDeprecated": false
     },

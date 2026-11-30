@@ -21,6 +21,7 @@ import { getNoKeepCatalog } from "./providers/nokeep";
 import { getNanoGptCatalog } from "./providers/nanogpt";
 import { getVertexCatalog } from "./providers/vertex";
 import { getHuggingFaceCatalog } from "./providers/huggingface";
+import { getOllamaCatalog } from "./providers/ollama";
 
 // constants ---------------------------------
 const OUTPUT_PATH = "./catalog.json";
@@ -48,6 +49,7 @@ const PROVIDERS = [
   { name: "NanoGPT", fetcher: getNanoGptCatalog },
   { name: "Google Vertex AI", fetcher: getVertexCatalog },
   { name: "Hugging Face", fetcher: getHuggingFaceCatalog },
+  { name: "Ollama Cloud", fetcher: getOllamaCatalog },
 ];
 
 // functions ---------------------------------
