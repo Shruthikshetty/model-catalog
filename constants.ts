@@ -26,4 +26,8 @@ export const URL = {
   ANTHROPIC_MODELS: "https://api.anthropic.com/v1/models",
   NOKEEP_MODELS: "https://nokeep.ai/v1/models",
   NANOGPT_MODELS: "https://nano-gpt.com/api/v1/models?detailed=true",
+  // Provider/task model list: https://huggingface.co/docs/inference-providers/en/hub-api#list-models
+  HUGGINGFACE_MODELS: "https://huggingface.co/api/models",
+  // Chat/VLM model list: https://huggingface.co/docs/inference-providers/en/hub-api#list-openai-compatible-models
+  HUGGINGFACE_ROUTER_MODELS: "https://router.huggingface.co/v1/models",
 } as const;

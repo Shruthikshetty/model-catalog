@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T14:02:29.413Z",
-  "totalModels": 2954,
+  "updatedAt": "2026-11-30T16:43:29.404Z",
+  "totalModels": 3011,
   "models": [
     {
       "providerId": "alibaba",
@@ -18977,6 +18977,2454 @@
       "description": null,
       "tags": [
         "audio"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "deepseek-ai/DeepSeek-R1-0528",
+      "canonicalId": "huggingface/deepseek-ai/DeepSeek-R1-0528",
+      "name": "DeepSeek R1 0528",
+      "originProvider": "deepseek-ai",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": false,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 131072,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "deepseek-ai/DeepSeek-V3.1",
+      "canonicalId": "huggingface/deepseek-ai/DeepSeek-V3.1",
+      "name": "DeepSeek V3.1",
+      "originProvider": "deepseek-ai",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 163840,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "deepseek-ai/DeepSeek-V3.2",
+      "canonicalId": "huggingface/deepseek-ai/DeepSeek-V3.2",
+      "name": "DeepSeek V3.2",
+      "originProvider": "deepseek-ai",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 131072,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "deepseek-ai/DeepSeek-V4-Flash",
+      "canonicalId": "huggingface/deepseek-ai/DeepSeek-V4-Flash",
+      "name": "DeepSeek V4 Flash",
+      "originProvider": "deepseek-ai",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 262144,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "deepseek-ai/DeepSeek-V4-Flash-0731",
+      "canonicalId": "huggingface/deepseek-ai/DeepSeek-V4-Flash-0731",
+      "name": "DeepSeek V4 Flash 0731",
+      "originProvider": "deepseek-ai",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1048576,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
+      "canonicalId": "huggingface/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
+      "name": "DeepSeek V4 Flash Vision Exp",
+      "originProvider": "deepseek-ai",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1048576,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "deepseek-ai/DeepSeek-V4-Pro",
+      "canonicalId": "huggingface/deepseek-ai/DeepSeek-V4-Pro",
+      "name": "DeepSeek V4 Pro",
+      "originProvider": "deepseek-ai",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1048576,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "deepseek-ai/DeepSeek-V4-Pro-0813",
+      "canonicalId": "huggingface/deepseek-ai/DeepSeek-V4-Pro-0813",
+      "name": "DeepSeek V4 Pro 0813",
+      "originProvider": "deepseek-ai",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1048576,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+      "canonicalId": "huggingface/deepseek-ai/DeepSeek-V4.1-Flash",
+      "name": "DeepSeek V4.1 Flash",
+      "originProvider": "deepseek-ai",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 262144,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "canonicalId": "huggingface/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "name": "DeepSeek V4.1 Flash 1017",
+      "originProvider": "deepseek-ai",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 262144,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "google/gemma-3-12b-it",
+      "canonicalId": "huggingface/google/gemma-3-12b-it",
+      "name": "gemma 3 12b it",
+      "originProvider": "google",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 131072,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "google/gemma-3-27b-it",
+      "canonicalId": "huggingface/google/gemma-3-27b-it",
+      "name": "gemma 3 27b it",
+      "originProvider": "google",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 131072,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "google/gemma-3-4b-it",
+      "canonicalId": "huggingface/google/gemma-3-4b-it",
+      "name": "gemma 3 4b it",
+      "originProvider": "google",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": false,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 131072,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "google/gemma-4-26B-A4B-it",
+      "canonicalId": "huggingface/google/gemma-4-26B-A4B-it",
+      "name": "gemma 4 26B A4B it",
+      "originProvider": "google",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 262144,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "google/gemma-4-31B-it",
+      "canonicalId": "huggingface/google/gemma-4-31B-it",
+      "name": "gemma 4 31B it",
+      "originProvider": "google",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 262144,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "ibm-granite/granite-4.2-8b",
+      "canonicalId": "huggingface/ibm-granite/granite-4.2-8b",
+      "name": "granite 4.2 8b",
+      "originProvider": "ibm-granite",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 131072,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "meta-llama/Llama-3.1-8B-Instruct",
+      "canonicalId": "huggingface/meta-llama/Llama-3.1-8B-Instruct",
+      "name": "Llama 3.1 8B Instruct",
+      "originProvider": "meta-llama",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 131072,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "meta-llama/Llama-3.3-70B-Instruct",
+      "canonicalId": "huggingface/meta-llama/Llama-3.3-70B-Instruct",
+      "name": "Llama 3.3 70B Instruct",
+      "originProvider": "meta-llama",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 131072,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+      "canonicalId": "huggingface/meta-llama/Llama-4-Scout-17B-16E-Instruct",
+      "name": "Llama 4 Scout 17B 16E Instruct",
+      "originProvider": "meta-llama",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": false,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 327680,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "meta-llama/Llama-Guard-4-12B",
+      "canonicalId": "huggingface/meta-llama/Llama-Guard-4-12B",
+      "name": "Llama Guard 4 12B",
+      "originProvider": "meta-llama",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": false,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 163840,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "microsoft/phi-4",
+      "canonicalId": "huggingface/microsoft/phi-4",
+      "name": "phi 4",
+      "originProvider": "microsoft",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": false,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 16384,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "MiniMaxAI/MiniMax-M2.7",
+      "canonicalId": "huggingface/MiniMaxAI/MiniMax-M2.7",
+      "name": "MiniMax M2.7",
+      "originProvider": "minimaxai",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 196608,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "MiniMaxAI/MiniMax-M3",
+      "canonicalId": "huggingface/MiniMaxAI/MiniMax-M3",
+      "name": "MiniMax M3",
+      "originProvider": "minimaxai",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 524288,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "MiniMaxAI/MiniMax-M3.1-Flash",
+      "canonicalId": "huggingface/MiniMaxAI/MiniMax-M3.1-Flash",
+      "name": "MiniMax M3.1 Flash",
+      "originProvider": "minimaxai",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1048576,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "moonshotai/Kimi-K2.6",
+      "canonicalId": "huggingface/moonshotai/Kimi-K2.6",
+      "name": "Kimi K2.6",
+      "originProvider": "moonshotai",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 262144,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "moonshotai/Kimi-K3",
+      "canonicalId": "huggingface/moonshotai/Kimi-K3",
+      "name": "Kimi K3",
+      "originProvider": "moonshotai",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1048576,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "moonshotai/Kimi-K3.1-Pro",
+      "canonicalId": "huggingface/moonshotai/Kimi-K3.1-Pro",
+      "name": "Kimi K3.1 Pro",
+      "originProvider": "moonshotai",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1048576,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-FP8",
+      "canonicalId": "huggingface/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-FP8",
+      "name": "NVIDIA Nemotron 3 Super 120B A12B FP8",
+      "originProvider": "nvidia",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 262144,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
+      "canonicalId": "huggingface/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
+      "name": "NVIDIA Nemotron 3 Ultra 550B A55B BF16",
+      "originProvider": "nvidia",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 202800,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+      "canonicalId": "huggingface/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+      "name": "NVIDIA Nemotron 3.5 Lightning 30B A3B BF16",
+      "originProvider": "nvidia",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 262144,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+      "canonicalId": "huggingface/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+      "name": "NVIDIA Nemotron 3.5 Super VL 120B A12B BF16",
+      "originProvider": "nvidia",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 262144,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "openai/gpt-oss-120b",
+      "canonicalId": "huggingface/openai/gpt-oss-120b",
+      "name": "gpt oss 120b",
+      "originProvider": "openai",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 128072,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "openai/gpt-oss-20b",
+      "canonicalId": "huggingface/openai/gpt-oss-20b",
+      "name": "gpt oss 20b",
+      "originProvider": "openai",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 131072,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "openai/gpt-oss-safeguard-20b",
+      "canonicalId": "huggingface/openai/gpt-oss-safeguard-20b",
+      "name": "gpt oss safeguard 20b",
+      "originProvider": "openai",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 131072,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "Qwen/Qwen2.5-72B-Instruct",
+      "canonicalId": "huggingface/Qwen/Qwen2.5-72B-Instruct",
+      "name": "Qwen2.5 72B Instruct",
+      "originProvider": "qwen",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 32768,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "Qwen/Qwen3-14B",
+      "canonicalId": "huggingface/Qwen/Qwen3-14B",
+      "name": "Qwen3 14B",
+      "originProvider": "qwen",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 40960,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "Qwen/Qwen3-235B-A22B-Instruct-2507",
+      "canonicalId": "huggingface/Qwen/Qwen3-235B-A22B-Instruct-2507",
+      "name": "Qwen3 235B A22B Instruct 2507",
+      "originProvider": "qwen",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 262144,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "Qwen/Qwen3-30B-A3B",
+      "canonicalId": "huggingface/Qwen/Qwen3-30B-A3B",
+      "name": "Qwen3 30B A3B",
+      "originProvider": "qwen",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 40960,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "Qwen/Qwen3-32B",
+      "canonicalId": "huggingface/Qwen/Qwen3-32B",
+      "name": "Qwen3 32B",
+      "originProvider": "qwen",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 40960,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "Qwen/Qwen3-Coder-480B-A35B-Instruct",
+      "canonicalId": "huggingface/Qwen/Qwen3-Coder-480B-A35B-Instruct",
+      "name": "Qwen3 Coder 480B A35B Instruct",
+      "originProvider": "qwen",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 262144,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "Qwen/Qwen3-Next-80B-A3B-Instruct",
+      "canonicalId": "huggingface/Qwen/Qwen3-Next-80B-A3B-Instruct",
+      "name": "Qwen3 Next 80B A3B Instruct",
+      "originProvider": "qwen",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 262144,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "Qwen/Qwen3-VL-30B-A3B-Instruct",
+      "canonicalId": "huggingface/Qwen/Qwen3-VL-30B-A3B-Instruct",
+      "name": "Qwen3 VL 30B A3B Instruct",
+      "originProvider": "qwen",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 262144,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "Qwen/Qwen3.5-27B",
+      "canonicalId": "huggingface/Qwen/Qwen3.5-27B",
+      "name": "Qwen3.5 27B",
+      "originProvider": "qwen",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 262144,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "Qwen/Qwen3.5-35B-A3B",
+      "canonicalId": "huggingface/Qwen/Qwen3.5-35B-A3B",
+      "name": "Qwen3.5 35B A3B",
+      "originProvider": "qwen",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": false,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 262144,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "Qwen/Qwen3.5-397B-A17B",
+      "canonicalId": "huggingface/Qwen/Qwen3.5-397B-A17B",
+      "name": "Qwen3.5 397B A17B",
+      "originProvider": "qwen",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 262144,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "Qwen/Qwen3.5-9B",
+      "canonicalId": "huggingface/Qwen/Qwen3.5-9B",
+      "name": "Qwen3.5 9B",
+      "originProvider": "qwen",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 262144,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "Qwen/Qwen3.6-27B",
+      "canonicalId": "huggingface/Qwen/Qwen3.6-27B",
+      "name": "Qwen3.6 27B",
+      "originProvider": "qwen",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 262144,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "Qwen/Qwen3.6-35B-A3B",
+      "canonicalId": "huggingface/Qwen/Qwen3.6-35B-A3B",
+      "name": "Qwen3.6 35B A3B",
+      "originProvider": "qwen",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 262144,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "Qwen/Qwen3.8-2.4T-A95B",
+      "canonicalId": "huggingface/Qwen/Qwen3.8-2.4T-A95B",
+      "name": "Qwen3.8 2.4T A95B",
+      "originProvider": "qwen",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1000000,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "Qwen/Qwen3.8-27B",
+      "canonicalId": "huggingface/Qwen/Qwen3.8-27B",
+      "name": "Qwen3.8 27B",
+      "originProvider": "qwen",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 65536,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "tencent/Hy4",
+      "canonicalId": "huggingface/tencent/Hy4",
+      "name": "Hy4",
+      "originProvider": "tencent",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1048576,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "tencent/Hy4-flash",
+      "canonicalId": "huggingface/tencent/Hy4-flash",
+      "name": "Hy4 flash",
+      "originProvider": "tencent",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 524288,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "zai-org/GLM-4.6",
+      "canonicalId": "huggingface/zai-org/GLM-4.6",
+      "name": "GLM 4.6",
+      "originProvider": "zai-org",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 202752,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "zai-org/GLM-4.7",
+      "canonicalId": "huggingface/zai-org/GLM-4.7",
+      "name": "GLM 4.7",
+      "originProvider": "zai-org",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 202752,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "zai-org/GLM-5.2",
+      "canonicalId": "huggingface/zai-org/GLM-5.2",
+      "name": "GLM 5.2",
+      "originProvider": "zai-org",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 262144,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "zai-org/GLM-5.3",
+      "canonicalId": "huggingface/zai-org/GLM-5.3",
+      "name": "GLM 5.3",
+      "originProvider": "zai-org",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 262144,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "zai-org/GLM-5.3-Flash",
+      "canonicalId": "huggingface/zai-org/GLM-5.3-Flash",
+      "name": "GLM 5.3 Flash",
+      "originProvider": "zai-org",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1048575,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision"
       ],
       "isDeprecated": false
     },

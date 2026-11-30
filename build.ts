@@ -20,6 +20,7 @@ import { getAnthropicCatalog } from "./providers/anthropic";
 import { getNoKeepCatalog } from "./providers/nokeep";
 import { getNanoGptCatalog } from "./providers/nanogpt";
 import { getVertexCatalog } from "./providers/vertex";
+import { getHuggingFaceCatalog } from "./providers/huggingface";
 
 // constants ---------------------------------
 const OUTPUT_PATH = "./catalog.json";
@@ -46,6 +47,7 @@ const PROVIDERS = [
   { name: "NoKeep", fetcher: getNoKeepCatalog },
   { name: "NanoGPT", fetcher: getNanoGptCatalog },
   { name: "Google Vertex AI", fetcher: getVertexCatalog },
+  { name: "Hugging Face", fetcher: getHuggingFaceCatalog },
 ];
 
 // functions ---------------------------------
