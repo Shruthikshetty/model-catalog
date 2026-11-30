@@ -198,9 +198,9 @@ export async function getTogetherCatalog(): Promise<CatalogModel[]> {
     }
 
     const catalogModel: CatalogModel = {
-      providerId: "together",
+      providerId: "togetherai",
       id: modelId,
-      canonicalId: `together/${modelId}`,
+      canonicalId: `togetherai/${modelId}`,
       name: raw.display_name || cleanDisplayName(modelId),
       originProvider:
         raw.organization?.toLowerCase() ||

@@ -13192,9 +13192,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "fireworks",
+      "providerId": "fireworks-ai",
       "id": "accounts/fireworks/models/deepseek-v4p1-flash",
-      "canonicalId": "fireworks/accounts/fireworks/models/deepseek-v4p1-flash",
+      "canonicalId": "fireworks-ai/accounts/fireworks/models/deepseek-v4p1-flash",
       "name": "deepseek v4p1 flash",
       "originProvider": "deepseek",
       "inputs": [
@@ -13242,9 +13242,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "fireworks",
+      "providerId": "fireworks-ai",
       "id": "accounts/fireworks/models/deepseek-v4p1-flash-1017",
-      "canonicalId": "fireworks/accounts/fireworks/models/deepseek-v4p1-flash-1017",
+      "canonicalId": "fireworks-ai/accounts/fireworks/models/deepseek-v4p1-flash-1017",
       "name": "deepseek v4p1 flash 1017",
       "originProvider": "deepseek",
       "inputs": [
@@ -13292,9 +13292,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "fireworks",
+      "providerId": "fireworks-ai",
       "id": "accounts/fireworks/models/ember-1",
-      "canonicalId": "fireworks/accounts/fireworks/models/ember-1",
+      "canonicalId": "fireworks-ai/accounts/fireworks/models/ember-1",
       "name": "ember 1",
       "originProvider": "fireworks_ai",
       "inputs": [
@@ -13342,9 +13342,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "fireworks",
+      "providerId": "fireworks-ai",
       "id": "accounts/fireworks/models/glm-5p3",
-      "canonicalId": "fireworks/accounts/fireworks/models/glm-5p3",
+      "canonicalId": "fireworks-ai/accounts/fireworks/models/glm-5p3",
       "name": "glm 5p3",
       "originProvider": "zhipu",
       "inputs": [
@@ -13390,9 +13390,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "fireworks",
+      "providerId": "fireworks-ai",
       "id": "accounts/fireworks/models/glm-5p3-flash",
-      "canonicalId": "fireworks/accounts/fireworks/models/glm-5p3-flash",
+      "canonicalId": "fireworks-ai/accounts/fireworks/models/glm-5p3-flash",
       "name": "glm 5p3 flash",
       "originProvider": "zhipu",
       "inputs": [
@@ -13435,9 +13435,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "fireworks",
+      "providerId": "fireworks-ai",
       "id": "accounts/fireworks/models/gpt-oss-120b",
-      "canonicalId": "fireworks/accounts/fireworks/models/gpt-oss-120b",
+      "canonicalId": "fireworks-ai/accounts/fireworks/models/gpt-oss-120b",
       "name": "gpt oss 120b",
       "originProvider": "openai",
       "inputs": [
@@ -13483,9 +13483,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "fireworks",
+      "providerId": "fireworks-ai",
       "id": "accounts/fireworks/models/hy4-flash",
-      "canonicalId": "fireworks/accounts/fireworks/models/hy4-flash",
+      "canonicalId": "fireworks-ai/accounts/fireworks/models/hy4-flash",
       "name": "hy4 flash",
       "originProvider": "fireworks_ai",
       "inputs": [
@@ -13533,9 +13533,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "fireworks",
+      "providerId": "fireworks-ai",
       "id": "accounts/fireworks/models/inkling",
-      "canonicalId": "fireworks/accounts/fireworks/models/inkling",
+      "canonicalId": "fireworks-ai/accounts/fireworks/models/inkling",
       "name": "inkling",
       "originProvider": "fireworks_ai",
       "inputs": [
@@ -13578,9 +13578,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "fireworks",
+      "providerId": "fireworks-ai",
       "id": "accounts/fireworks/models/inkling-2-mini",
-      "canonicalId": "fireworks/accounts/fireworks/models/inkling-2-mini",
+      "canonicalId": "fireworks-ai/accounts/fireworks/models/inkling-2-mini",
       "name": "inkling 2 mini",
       "originProvider": "fireworks_ai",
       "inputs": [
@@ -13628,9 +13628,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "fireworks",
+      "providerId": "fireworks-ai",
       "id": "accounts/fireworks/models/inkling-2-small",
-      "canonicalId": "fireworks/accounts/fireworks/models/inkling-2-small",
+      "canonicalId": "fireworks-ai/accounts/fireworks/models/inkling-2-small",
       "name": "inkling 2 small",
       "originProvider": "fireworks_ai",
       "inputs": [
@@ -13678,9 +13678,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "fireworks",
+      "providerId": "fireworks-ai",
       "id": "accounts/fireworks/models/kimi-k3",
-      "canonicalId": "fireworks/accounts/fireworks/models/kimi-k3",
+      "canonicalId": "fireworks-ai/accounts/fireworks/models/kimi-k3",
       "name": "kimi k3",
       "originProvider": "moonshot",
       "inputs": [
@@ -13728,9 +13728,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "fireworks",
+      "providerId": "fireworks-ai",
       "id": "accounts/fireworks/models/kimi-k3p1-pro",
-      "canonicalId": "fireworks/accounts/fireworks/models/kimi-k3p1-pro",
+      "canonicalId": "fireworks-ai/accounts/fireworks/models/kimi-k3p1-pro",
       "name": "kimi k3p1 pro",
       "originProvider": "moonshot",
       "inputs": [
@@ -13778,9 +13778,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "fireworks",
+      "providerId": "fireworks-ai",
       "id": "accounts/fireworks/models/minimax-m3",
-      "canonicalId": "fireworks/accounts/fireworks/models/minimax-m3",
+      "canonicalId": "fireworks-ai/accounts/fireworks/models/minimax-m3",
       "name": "minimax m3",
       "originProvider": "minimax",
       "inputs": [
@@ -13826,9 +13826,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "fireworks",
+      "providerId": "fireworks-ai",
       "id": "accounts/fireworks/models/minimax-m3p1-flash",
-      "canonicalId": "fireworks/accounts/fireworks/models/minimax-m3p1-flash",
+      "canonicalId": "fireworks-ai/accounts/fireworks/models/minimax-m3p1-flash",
       "name": "minimax m3p1 flash",
       "originProvider": "minimax",
       "inputs": [
@@ -13876,9 +13876,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "fireworks",
+      "providerId": "fireworks-ai",
       "id": "accounts/fireworks/models/muse-spark-open",
-      "canonicalId": "fireworks/accounts/fireworks/models/muse-spark-open",
+      "canonicalId": "fireworks-ai/accounts/fireworks/models/muse-spark-open",
       "name": "muse spark open",
       "originProvider": "fireworks_ai",
       "inputs": [
@@ -13926,9 +13926,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "fireworks",
+      "providerId": "fireworks-ai",
       "id": "accounts/fireworks/models/nemotron-3-ultra-nvfp4",
-      "canonicalId": "fireworks/accounts/fireworks/models/nemotron-3-ultra-nvfp4",
+      "canonicalId": "fireworks-ai/accounts/fireworks/models/nemotron-3-ultra-nvfp4",
       "name": "nemotron 3 ultra nvfp4",
       "originProvider": "nvidia",
       "inputs": [
@@ -13974,9 +13974,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "fireworks",
+      "providerId": "fireworks-ai",
       "id": "accounts/fireworks/models/nemotron-lightning-3p5-30b-a3b",
-      "canonicalId": "fireworks/accounts/fireworks/models/nemotron-lightning-3p5-30b-a3b",
+      "canonicalId": "fireworks-ai/accounts/fireworks/models/nemotron-lightning-3p5-30b-a3b",
       "name": "nemotron lightning 3p5 30b a3b",
       "originProvider": "nvidia",
       "inputs": [
@@ -14022,9 +14022,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "fireworks",
+      "providerId": "fireworks-ai",
       "id": "accounts/fireworks/models/qwen3-embedding-8b",
-      "canonicalId": "fireworks/accounts/fireworks/models/qwen3-embedding-8b",
+      "canonicalId": "fireworks-ai/accounts/fireworks/models/qwen3-embedding-8b",
       "name": "qwen3 embedding 8b",
       "originProvider": "qwen",
       "inputs": [
@@ -14064,9 +14064,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "fireworks",
+      "providerId": "fireworks-ai",
       "id": "accounts/fireworks/models/qwen3-reranker-8b",
-      "canonicalId": "fireworks/accounts/fireworks/models/qwen3-reranker-8b",
+      "canonicalId": "fireworks-ai/accounts/fireworks/models/qwen3-reranker-8b",
       "name": "qwen3 reranker 8b",
       "originProvider": "qwen",
       "inputs": [
@@ -14106,9 +14106,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "fireworks",
+      "providerId": "fireworks-ai",
       "id": "accounts/fireworks/models/qwen3p8-2p4t-a95b",
-      "canonicalId": "fireworks/accounts/fireworks/models/qwen3p8-2p4t-a95b",
+      "canonicalId": "fireworks-ai/accounts/fireworks/models/qwen3p8-2p4t-a95b",
       "name": "qwen3p8 2p4t a95b",
       "originProvider": "qwen",
       "inputs": [
@@ -14149,9 +14149,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "fireworks",
+      "providerId": "fireworks-ai",
       "id": "accounts/fireworks/models/qwen3p8-max",
-      "canonicalId": "fireworks/accounts/fireworks/models/qwen3p8-max",
+      "canonicalId": "fireworks-ai/accounts/fireworks/models/qwen3p8-max",
       "name": "qwen3p8 max",
       "originProvider": "qwen",
       "inputs": [
@@ -14199,9 +14199,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "fireworks",
+      "providerId": "fireworks-ai",
       "id": "accounts/fireworks/models/qwen4-max",
-      "canonicalId": "fireworks/accounts/fireworks/models/qwen4-max",
+      "canonicalId": "fireworks-ai/accounts/fireworks/models/qwen4-max",
       "name": "qwen4 max",
       "originProvider": "qwen",
       "inputs": [
@@ -14249,9 +14249,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "fireworks",
+      "providerId": "fireworks-ai",
       "id": "accounts/fireworks/models/rune",
-      "canonicalId": "fireworks/accounts/fireworks/models/rune",
+      "canonicalId": "fireworks-ai/accounts/fireworks/models/rune",
       "name": "rune",
       "originProvider": "fireworks_ai",
       "inputs": [
@@ -14291,9 +14291,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "fireworks",
+      "providerId": "fireworks-ai",
       "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1017-flex",
-      "canonicalId": "fireworks/accounts/fireworks/routers/deepseek-v4p1-flash-1017-flex",
+      "canonicalId": "fireworks-ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-flex",
       "name": "deepseek v4p1 flash 1017 flex",
       "originProvider": "deepseek",
       "inputs": [
@@ -14342,9 +14342,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "fireworks",
+      "providerId": "fireworks-ai",
       "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1017-spot",
-      "canonicalId": "fireworks/accounts/fireworks/routers/deepseek-v4p1-flash-1017-spot",
+      "canonicalId": "fireworks-ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-spot",
       "name": "deepseek v4p1 flash 1017 spot",
       "originProvider": "deepseek",
       "inputs": [
@@ -14393,9 +14393,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "fireworks",
+      "providerId": "fireworks-ai",
       "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1017-ultrafast",
-      "canonicalId": "fireworks/accounts/fireworks/routers/deepseek-v4p1-flash-1017-ultrafast",
+      "canonicalId": "fireworks-ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-ultrafast",
       "name": "deepseek v4p1 flash 1017 ultrafast",
       "originProvider": "deepseek",
       "inputs": [
@@ -14444,9 +14444,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "fireworks",
+      "providerId": "fireworks-ai",
       "id": "accounts/fireworks/routers/deepseek-v4p1-flash-spot",
-      "canonicalId": "fireworks/accounts/fireworks/routers/deepseek-v4p1-flash-spot",
+      "canonicalId": "fireworks-ai/accounts/fireworks/routers/deepseek-v4p1-flash-spot",
       "name": "deepseek v4p1 flash spot",
       "originProvider": "deepseek",
       "inputs": [
@@ -14495,9 +14495,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "fireworks",
+      "providerId": "fireworks-ai",
       "id": "accounts/fireworks/routers/glm-5p2-fast",
-      "canonicalId": "fireworks/accounts/fireworks/routers/glm-5p2-fast",
+      "canonicalId": "fireworks-ai/accounts/fireworks/routers/glm-5p2-fast",
       "name": "glm 5p2 fast",
       "originProvider": "zhipu",
       "inputs": [
@@ -14544,9 +14544,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "fireworks",
+      "providerId": "fireworks-ai",
       "id": "accounts/fireworks/routers/glm-5p3-fast",
-      "canonicalId": "fireworks/accounts/fireworks/routers/glm-5p3-fast",
+      "canonicalId": "fireworks-ai/accounts/fireworks/routers/glm-5p3-fast",
       "name": "glm 5p3 fast",
       "originProvider": "zhipu",
       "inputs": [
@@ -14593,9 +14593,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "fireworks",
+      "providerId": "fireworks-ai",
       "id": "accounts/fireworks/routers/glm-5p3-flash-flex",
-      "canonicalId": "fireworks/accounts/fireworks/routers/glm-5p3-flash-flex",
+      "canonicalId": "fireworks-ai/accounts/fireworks/routers/glm-5p3-flash-flex",
       "name": "glm 5p3 flash flex",
       "originProvider": "zhipu",
       "inputs": [
@@ -14639,9 +14639,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "fireworks",
+      "providerId": "fireworks-ai",
       "id": "accounts/fireworks/routers/glm-5p3-flex",
-      "canonicalId": "fireworks/accounts/fireworks/routers/glm-5p3-flex",
+      "canonicalId": "fireworks-ai/accounts/fireworks/routers/glm-5p3-flex",
       "name": "glm 5p3 flex",
       "originProvider": "zhipu",
       "inputs": [
@@ -14688,9 +14688,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "fireworks",
+      "providerId": "fireworks-ai",
       "id": "accounts/fireworks/routers/glm-5p3-spot",
-      "canonicalId": "fireworks/accounts/fireworks/routers/glm-5p3-spot",
+      "canonicalId": "fireworks-ai/accounts/fireworks/routers/glm-5p3-spot",
       "name": "glm 5p3 spot",
       "originProvider": "zhipu",
       "inputs": [
@@ -14737,9 +14737,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "fireworks",
+      "providerId": "fireworks-ai",
       "id": "accounts/fireworks/routers/kimi-k3-fast",
-      "canonicalId": "fireworks/accounts/fireworks/routers/kimi-k3-fast",
+      "canonicalId": "fireworks-ai/accounts/fireworks/routers/kimi-k3-fast",
       "name": "kimi k3 fast",
       "originProvider": "moonshot",
       "inputs": [
@@ -14788,9 +14788,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "fireworks",
+      "providerId": "fireworks-ai",
       "id": "accounts/fireworks/routers/kimi-k3-spot",
-      "canonicalId": "fireworks/accounts/fireworks/routers/kimi-k3-spot",
+      "canonicalId": "fireworks-ai/accounts/fireworks/routers/kimi-k3-spot",
       "name": "kimi k3 spot",
       "originProvider": "moonshot",
       "inputs": [
@@ -14839,9 +14839,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "fireworks",
+      "providerId": "fireworks-ai",
       "id": "accounts/fireworks/routers/kimi-k3p1-pro-ultrafast",
-      "canonicalId": "fireworks/accounts/fireworks/routers/kimi-k3p1-pro-ultrafast",
+      "canonicalId": "fireworks-ai/accounts/fireworks/routers/kimi-k3p1-pro-ultrafast",
       "name": "kimi k3p1 pro ultrafast",
       "originProvider": "moonshot",
       "inputs": [
@@ -14890,9 +14890,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "fireworks",
+      "providerId": "fireworks-ai",
       "id": "accounts/fireworks/routers/rune",
-      "canonicalId": "fireworks/accounts/fireworks/routers/rune",
+      "canonicalId": "fireworks-ai/accounts/fireworks/routers/rune",
       "name": "rune",
       "originProvider": "fireworks_ai",
       "inputs": [
@@ -14933,9 +14933,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "fireworks",
+      "providerId": "fireworks-ai",
       "id": "accounts/fireworks/routers/spot-deepseek-v4-flash",
-      "canonicalId": "fireworks/accounts/fireworks/routers/spot-deepseek-v4-flash",
+      "canonicalId": "fireworks-ai/accounts/fireworks/routers/spot-deepseek-v4-flash",
       "name": "spot deepseek v4 flash",
       "originProvider": "fireworks_ai",
       "inputs": [
@@ -14982,9 +14982,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "fireworks",
+      "providerId": "fireworks-ai",
       "id": "auto",
-      "canonicalId": "fireworks/auto",
+      "canonicalId": "fireworks-ai/auto",
       "name": "auto",
       "originProvider": "fireworks_ai",
       "inputs": [
@@ -15033,9 +15033,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "fireworks",
+      "providerId": "fireworks-ai",
       "id": "firerouter/auto",
-      "canonicalId": "fireworks/firerouter/auto",
+      "canonicalId": "fireworks-ai/firerouter/auto",
       "name": "auto",
       "originProvider": "fireworks",
       "inputs": [
@@ -103036,9 +103036,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "agentica-org/DeepCoder-14B-Preview",
-      "canonicalId": "together/agentica-org/DeepCoder-14B-Preview",
+      "canonicalId": "togetherai/agentica-org/DeepCoder-14B-Preview",
       "name": "Deepcoder 14B Preview",
       "originProvider": "togethercomputer",
       "inputs": [
@@ -103079,9 +103079,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "alibaba/happyhorse-1.0-i2v",
-      "canonicalId": "together/alibaba/happyhorse-1.0-i2v",
+      "canonicalId": "togetherai/alibaba/happyhorse-1.0-i2v",
       "name": "HappyHorse 1.0 I2V",
       "originProvider": "alibaba",
       "inputs": [
@@ -103137,9 +103137,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "alibaba/happyhorse-1.0-r2v",
-      "canonicalId": "together/alibaba/happyhorse-1.0-r2v",
+      "canonicalId": "togetherai/alibaba/happyhorse-1.0-r2v",
       "name": "HappyHorse 1.0 R2V",
       "originProvider": "alibaba",
       "inputs": [
@@ -103195,9 +103195,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "alibaba/happyhorse-1.0-t2v",
-      "canonicalId": "together/alibaba/happyhorse-1.0-t2v",
+      "canonicalId": "togetherai/alibaba/happyhorse-1.0-t2v",
       "name": "HappyHorse 1.0 T2V",
       "originProvider": "alibaba",
       "inputs": [
@@ -103253,9 +103253,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "alibaba/happyhorse-1.1-i2v",
-      "canonicalId": "together/alibaba/happyhorse-1.1-i2v",
+      "canonicalId": "togetherai/alibaba/happyhorse-1.1-i2v",
       "name": "HappyHorse 1.1 I2V",
       "originProvider": "alibaba",
       "inputs": [
@@ -103311,9 +103311,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "alibaba/happyhorse-1.1-r2v",
-      "canonicalId": "together/alibaba/happyhorse-1.1-r2v",
+      "canonicalId": "togetherai/alibaba/happyhorse-1.1-r2v",
       "name": "HappyHorse 1.1 R2V",
       "originProvider": "alibaba",
       "inputs": [
@@ -103369,9 +103369,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "alibaba/happyhorse-1.1-t2v",
-      "canonicalId": "together/alibaba/happyhorse-1.1-t2v",
+      "canonicalId": "togetherai/alibaba/happyhorse-1.1-t2v",
       "name": "HappyHorse 1.1 T2V",
       "originProvider": "alibaba",
       "inputs": [
@@ -103427,9 +103427,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "allenai/Molmo-7B-D-0924",
-      "canonicalId": "together/allenai/Molmo-7B-D-0924",
+      "canonicalId": "togetherai/allenai/Molmo-7B-D-0924",
       "name": "Molmo 7B D 0924",
       "originProvider": "allenai",
       "inputs": [
@@ -103470,9 +103470,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "arcee-ai/trinity-mini",
-      "canonicalId": "together/arcee-ai/trinity-mini",
+      "canonicalId": "togetherai/arcee-ai/trinity-mini",
       "name": "Trinity Mini",
       "originProvider": "arcee ai",
       "inputs": [
@@ -103513,9 +103513,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "arize-ai/qwen-2-1.5b-instruct",
-      "canonicalId": "together/arize-ai/qwen-2-1.5b-instruct",
+      "canonicalId": "togetherai/arize-ai/qwen-2-1.5b-instruct",
       "name": "Arize AI Qwen 2 1.5B Instruct",
       "originProvider": "togethercomputer",
       "inputs": [
@@ -103556,9 +103556,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "BAAI/bge-base-en-v1.5",
-      "canonicalId": "together/BAAI/bge-base-en-v1.5",
+      "canonicalId": "togetherai/BAAI/bge-base-en-v1.5",
       "name": "BAAI-Bge-Base-1.5",
       "originProvider": "baai",
       "inputs": [
@@ -103598,9 +103598,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "black-forest-labs/FLUX-3",
-      "canonicalId": "together/black-forest-labs/FLUX-3",
+      "canonicalId": "togetherai/black-forest-labs/FLUX-3",
       "name": "FLUX 3",
       "originProvider": "black forest labs",
       "inputs": [
@@ -103656,9 +103656,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "black-forest-labs/FLUX.1-kontext-max",
-      "canonicalId": "together/black-forest-labs/FLUX.1-kontext-max",
+      "canonicalId": "togetherai/black-forest-labs/FLUX.1-kontext-max",
       "name": "FLUX.1 Kontext [max]",
       "originProvider": "black forest labs",
       "inputs": [
@@ -103719,9 +103719,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "black-forest-labs/FLUX.1-kontext-pro",
-      "canonicalId": "together/black-forest-labs/FLUX.1-kontext-pro",
+      "canonicalId": "togetherai/black-forest-labs/FLUX.1-kontext-pro",
       "name": "FLUX.1 Kontext [pro]",
       "originProvider": "black forest labs",
       "inputs": [
@@ -103782,9 +103782,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "black-forest-labs/FLUX.1.1-pro",
-      "canonicalId": "together/black-forest-labs/FLUX.1.1-pro",
+      "canonicalId": "togetherai/black-forest-labs/FLUX.1.1-pro",
       "name": "FLUX.1.1 [pro]",
       "originProvider": "black forest labs",
       "inputs": [
@@ -103845,9 +103845,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "black-forest-labs/FLUX.2-dev",
-      "canonicalId": "together/black-forest-labs/FLUX.2-dev",
+      "canonicalId": "togetherai/black-forest-labs/FLUX.2-dev",
       "name": "FLUX.2 [dev]",
       "originProvider": "black forest labs",
       "inputs": [
@@ -103908,9 +103908,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "black-forest-labs/FLUX.2-flex",
-      "canonicalId": "together/black-forest-labs/FLUX.2-flex",
+      "canonicalId": "togetherai/black-forest-labs/FLUX.2-flex",
       "name": "FLUX.2 [flex]",
       "originProvider": "black forest labs",
       "inputs": [
@@ -103971,9 +103971,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "black-forest-labs/FLUX.2-max",
-      "canonicalId": "together/black-forest-labs/FLUX.2-max",
+      "canonicalId": "togetherai/black-forest-labs/FLUX.2-max",
       "name": "FLUX.2 [max]",
       "originProvider": "black forest labs",
       "inputs": [
@@ -104034,9 +104034,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "black-forest-labs/FLUX.2-pro",
-      "canonicalId": "together/black-forest-labs/FLUX.2-pro",
+      "canonicalId": "togetherai/black-forest-labs/FLUX.2-pro",
       "name": "FLUX.2 [pro]",
       "originProvider": "black forest labs",
       "inputs": [
@@ -104097,9 +104097,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "ByteDance-Seed/Seedream-3.0",
-      "canonicalId": "together/ByteDance-Seed/Seedream-3.0",
+      "canonicalId": "togetherai/ByteDance-Seed/Seedream-3.0",
       "name": "ByteDance Seedream 3.0",
       "originProvider": "bytedance",
       "inputs": [
@@ -104160,9 +104160,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "ByteDance-Seed/Seedream-4.0",
-      "canonicalId": "together/ByteDance-Seed/Seedream-4.0",
+      "canonicalId": "togetherai/ByteDance-Seed/Seedream-4.0",
       "name": "ByteDance Seedream 4.0",
       "originProvider": "bytedance",
       "inputs": [
@@ -104223,9 +104223,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "ByteDance/Seedance-1.0-lite",
-      "canonicalId": "together/ByteDance/Seedance-1.0-lite",
+      "canonicalId": "togetherai/ByteDance/Seedance-1.0-lite",
       "name": "ByteDance Seedance 1.0 Lite",
       "originProvider": "bytedance",
       "inputs": [
@@ -104281,9 +104281,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "ByteDance/Seedance-1.0-pro",
-      "canonicalId": "together/ByteDance/Seedance-1.0-pro",
+      "canonicalId": "togetherai/ByteDance/Seedance-1.0-pro",
       "name": "ByteDance Seedance 1.0 Pro",
       "originProvider": "bytedance",
       "inputs": [
@@ -104339,9 +104339,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "ByteDance/Seedance-2.0",
-      "canonicalId": "together/ByteDance/Seedance-2.0",
+      "canonicalId": "togetherai/ByteDance/Seedance-2.0",
       "name": "ByteDance Seedance 2.0",
       "originProvider": "bytedance",
       "inputs": [
@@ -104397,9 +104397,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "ByteDance/Seedance-2.5",
-      "canonicalId": "together/ByteDance/Seedance-2.5",
+      "canonicalId": "togetherai/ByteDance/Seedance-2.5",
       "name": "ByteDance Seedance 2.5",
       "originProvider": "bytedance",
       "inputs": [
@@ -104455,9 +104455,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "ByteDance/Seedream-5.0-lite",
-      "canonicalId": "together/ByteDance/Seedream-5.0-lite",
+      "canonicalId": "togetherai/ByteDance/Seedream-5.0-lite",
       "name": "ByteDance Seedream 5.0 Lite",
       "originProvider": "bytedance",
       "inputs": [
@@ -104518,9 +104518,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "canopylabs/orpheus-3b-0.1-ft",
-      "canonicalId": "together/canopylabs/orpheus-3b-0.1-ft",
+      "canonicalId": "togetherai/canopylabs/orpheus-3b-0.1-ft",
       "name": "Orpheus 3B 0.1 FT",
       "originProvider": "canopy labs",
       "inputs": [
@@ -104561,9 +104561,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "cartesia/sonic",
-      "canonicalId": "together/cartesia/sonic",
+      "canonicalId": "togetherai/cartesia/sonic",
       "name": "Cartesia Sonic",
       "originProvider": "cartesia",
       "inputs": [
@@ -104604,9 +104604,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "cartesia/sonic-2",
-      "canonicalId": "together/cartesia/sonic-2",
+      "canonicalId": "togetherai/cartesia/sonic-2",
       "name": "Cartesia Sonic 2",
       "originProvider": "cartesia",
       "inputs": [
@@ -104647,9 +104647,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "cartesia/sonic-3",
-      "canonicalId": "together/cartesia/sonic-3",
+      "canonicalId": "togetherai/cartesia/sonic-3",
       "name": "Cartesia Sonic 3",
       "originProvider": "cartesia",
       "inputs": [
@@ -104690,9 +104690,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "cartesia/sonic-3.5",
-      "canonicalId": "together/cartesia/sonic-3.5",
+      "canonicalId": "togetherai/cartesia/sonic-3.5",
       "name": "Cartesia Sonic 3.5",
       "originProvider": "cartesia",
       "inputs": [
@@ -104733,9 +104733,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "deepcogito/cogito-v1-preview-llama-70B",
-      "canonicalId": "together/deepcogito/cogito-v1-preview-llama-70B",
+      "canonicalId": "togetherai/deepcogito/cogito-v1-preview-llama-70B",
       "name": "Cogito V1 Preview Llama 70B",
       "originProvider": "deepcogito",
       "inputs": [
@@ -104776,9 +104776,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "deepcogito/cogito-v1-preview-llama-70B-Turbo",
-      "canonicalId": "together/deepcogito/cogito-v1-preview-llama-70B-Turbo",
+      "canonicalId": "togetherai/deepcogito/cogito-v1-preview-llama-70B-Turbo",
       "name": "Cogito V1 Preview Llama 70B Turbo",
       "originProvider": "deepcogito",
       "inputs": [
@@ -104819,9 +104819,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "deepcogito/cogito-v1-preview-llama-8B",
-      "canonicalId": "together/deepcogito/cogito-v1-preview-llama-8B",
+      "canonicalId": "togetherai/deepcogito/cogito-v1-preview-llama-8B",
       "name": "Cogito V1 Preview Llama 8B",
       "originProvider": "deepcogito",
       "inputs": [
@@ -104862,9 +104862,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "deepcogito/cogito-v1-preview-qwen-14B",
-      "canonicalId": "together/deepcogito/cogito-v1-preview-qwen-14B",
+      "canonicalId": "togetherai/deepcogito/cogito-v1-preview-qwen-14B",
       "name": "Cogito V1 Preview Qwen 14B",
       "originProvider": "deepcogito",
       "inputs": [
@@ -104905,9 +104905,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "deepcogito/cogito-v1-preview-qwen-32B",
-      "canonicalId": "together/deepcogito/cogito-v1-preview-qwen-32B",
+      "canonicalId": "togetherai/deepcogito/cogito-v1-preview-qwen-32B",
       "name": "Cogito V1 Preview Qwen 32B",
       "originProvider": "deepcogito",
       "inputs": [
@@ -104948,9 +104948,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "deepgram/aura-2",
-      "canonicalId": "together/deepgram/aura-2",
+      "canonicalId": "togetherai/deepgram/aura-2",
       "name": "Deepgram Aura 2",
       "originProvider": "deepgram",
       "inputs": [
@@ -104991,9 +104991,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "deepgram/flux",
-      "canonicalId": "together/deepgram/flux",
+      "canonicalId": "togetherai/deepgram/flux",
       "name": "Deepgram Flux",
       "originProvider": "deepgram",
       "inputs": [
@@ -105034,9 +105034,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "deepgram/nova-3-en",
-      "canonicalId": "together/deepgram/nova-3-en",
+      "canonicalId": "togetherai/deepgram/nova-3-en",
       "name": "Deepgram Nova 3",
       "originProvider": "deepgram",
       "inputs": [
@@ -105077,9 +105077,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "deepgram/nova-3-multi",
-      "canonicalId": "together/deepgram/nova-3-multi",
+      "canonicalId": "togetherai/deepgram/nova-3-multi",
       "name": "Deepgram Nova 3 Multilingual",
       "originProvider": "deepgram",
       "inputs": [
@@ -105120,9 +105120,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "deepseek-ai/deepseek-coder-33b-instruct",
-      "canonicalId": "together/deepseek-ai/deepseek-coder-33b-instruct",
+      "canonicalId": "togetherai/deepseek-ai/deepseek-coder-33b-instruct",
       "name": "Deepseek Coder 33B Instruct",
       "originProvider": "deepseek",
       "inputs": [
@@ -105163,9 +105163,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "deepseek-ai/DeepSeek-OCR-2",
-      "canonicalId": "together/deepseek-ai/DeepSeek-OCR-2",
+      "canonicalId": "togetherai/deepseek-ai/DeepSeek-OCR-2",
       "name": "Deepseek OCR 2",
       "originProvider": "deepseek",
       "inputs": [
@@ -105208,9 +105208,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "deepseek-ai/DeepSeek-R1-0528",
-      "canonicalId": "together/deepseek-ai/DeepSeek-R1-0528",
+      "canonicalId": "togetherai/deepseek-ai/DeepSeek-R1-0528",
       "name": "DeepSeek R1 0528 NVFP4",
       "originProvider": "deepseek",
       "inputs": [
@@ -105256,9 +105256,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "deepseek-ai/DeepSeek-R1-Distill-Llama-70B",
-      "canonicalId": "together/deepseek-ai/DeepSeek-R1-Distill-Llama-70B",
+      "canonicalId": "togetherai/deepseek-ai/DeepSeek-R1-Distill-Llama-70B",
       "name": "DeepSeek R1 Distill Llama 70B",
       "originProvider": "deepseek",
       "inputs": [
@@ -105304,9 +105304,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
-      "canonicalId": "together/deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
+      "canonicalId": "togetherai/deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
       "name": "DeepSeek R1 Distill Qwen 1.5B",
       "originProvider": "deepseek",
       "inputs": [
@@ -105352,9 +105352,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-14B",
-      "canonicalId": "together/deepseek-ai/DeepSeek-R1-Distill-Qwen-14B",
+      "canonicalId": "togetherai/deepseek-ai/DeepSeek-R1-Distill-Qwen-14B",
       "name": "DeepSeek R1 Distill Qwen 14B",
       "originProvider": "deepseek",
       "inputs": [
@@ -105400,9 +105400,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
-      "canonicalId": "together/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+      "canonicalId": "togetherai/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
       "name": "DeepSeek R1 Distill Qwen 7B",
       "originProvider": "deepseek",
       "inputs": [
@@ -105448,9 +105448,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "deepseek-ai/DeepSeek-V3.1",
-      "canonicalId": "together/deepseek-ai/DeepSeek-V3.1",
+      "canonicalId": "togetherai/deepseek-ai/DeepSeek-V3.1",
       "name": "Deepseek V3.1 NVFP4",
       "originProvider": "deepseek",
       "inputs": [
@@ -105491,9 +105491,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "deepseek-ai/DeepSeek-V4-Pro-0813",
-      "canonicalId": "together/deepseek-ai/DeepSeek-V4-Pro-0813",
+      "canonicalId": "togetherai/deepseek-ai/DeepSeek-V4-Pro-0813",
       "name": "DeepSeek V4 Pro 0813",
       "originProvider": "deepseek",
       "inputs": [
@@ -105534,9 +105534,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "deepseek-ai/DeepSeek-V4.1-Flash",
-      "canonicalId": "together/deepseek-ai/DeepSeek-V4.1-Flash",
+      "canonicalId": "togetherai/deepseek-ai/DeepSeek-V4.1-Flash",
       "name": "DeepSeek V4.1 Flash",
       "originProvider": "deepseek",
       "inputs": [
@@ -105577,9 +105577,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-      "canonicalId": "together/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "canonicalId": "togetherai/deepseek-ai/DeepSeek-V4.1-Flash-1017",
       "name": "DeepSeek V4.1 Flash 1017",
       "originProvider": "deepseek",
       "inputs": [
@@ -105627,9 +105627,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
-      "canonicalId": "together/deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+      "canonicalId": "togetherai/deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
       "name": "DeepSeek V4.1 Flash 1017 Fast",
       "originProvider": "deepseek",
       "inputs": [
@@ -105677,9 +105677,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "elorian-labs/glimpse-1.0",
-      "canonicalId": "together/elorian-labs/glimpse-1.0",
+      "canonicalId": "togetherai/elorian-labs/glimpse-1.0",
       "name": "Elorian Glimpse 1.0",
       "originProvider": "elorian",
       "inputs": [
@@ -105727,9 +105727,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "facebook/cwm",
-      "canonicalId": "together/facebook/cwm",
+      "canonicalId": "togetherai/facebook/cwm",
       "name": "Facebook CWM",
       "originProvider": "meta",
       "inputs": [
@@ -105770,9 +105770,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "google/flash-image-2.5",
-      "canonicalId": "together/google/flash-image-2.5",
+      "canonicalId": "togetherai/google/flash-image-2.5",
       "name": "Gemini Flash Image 2.5 (Nano Banana)",
       "originProvider": "google",
       "inputs": [
@@ -105833,9 +105833,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "google/flash-image-3.1",
-      "canonicalId": "together/google/flash-image-3.1",
+      "canonicalId": "togetherai/google/flash-image-3.1",
       "name": "Gemini 3.1 Flash Image (Nano Banana 2)",
       "originProvider": "google",
       "inputs": [
@@ -105896,9 +105896,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "google/flash-image-3.1-lite",
-      "canonicalId": "together/google/flash-image-3.1-lite",
+      "canonicalId": "togetherai/google/flash-image-3.1-lite",
       "name": "Gemini 3.1 Flash-Lite Image (Nano Banana 2 Lite)",
       "originProvider": "google",
       "inputs": [
@@ -105959,9 +105959,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "google/gemini-3-pro-image",
-      "canonicalId": "together/google/gemini-3-pro-image",
+      "canonicalId": "togetherai/google/gemini-3-pro-image",
       "name": "Gemini 3 (Nano Banana Pro)",
       "originProvider": "google",
       "inputs": [
@@ -106022,9 +106022,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "google/gemma-2-27b-it",
-      "canonicalId": "together/google/gemma-2-27b-it",
+      "canonicalId": "togetherai/google/gemma-2-27b-it",
       "name": "Gemma-2 Instruct (27B)",
       "originProvider": "google",
       "inputs": [
@@ -106065,9 +106065,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "google/gemma-2-9b-it",
-      "canonicalId": "together/google/gemma-2-9b-it",
+      "canonicalId": "togetherai/google/gemma-2-9b-it",
       "name": "Gemma 2 9B It",
       "originProvider": "google",
       "inputs": [
@@ -106108,9 +106108,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "google/gemma-2b-it",
-      "canonicalId": "together/google/gemma-2b-it",
+      "canonicalId": "togetherai/google/gemma-2b-it",
       "name": "Gemma 2B It",
       "originProvider": "google",
       "inputs": [
@@ -106151,9 +106151,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "google/gemma-3-1b-it",
-      "canonicalId": "together/google/gemma-3-1b-it",
+      "canonicalId": "togetherai/google/gemma-3-1b-it",
       "name": "Gemma 3 1b it",
       "originProvider": "google",
       "inputs": [
@@ -106194,9 +106194,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "google/gemma-3-1b-pt",
-      "canonicalId": "together/google/gemma-3-1b-pt",
+      "canonicalId": "togetherai/google/gemma-3-1b-pt",
       "name": "Gemma 3 1B Pt",
       "originProvider": "google",
       "inputs": [
@@ -106236,9 +106236,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "google/gemma-3-270m-it",
-      "canonicalId": "together/google/gemma-3-270m-it",
+      "canonicalId": "togetherai/google/gemma-3-270m-it",
       "name": "Gemma 3 270M It",
       "originProvider": "google",
       "inputs": [
@@ -106279,9 +106279,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "google/gemma-3-270m-it-lora",
-      "canonicalId": "together/google/gemma-3-270m-it-lora",
+      "canonicalId": "togetherai/google/gemma-3-270m-it-lora",
       "name": "Gemma 3 270M It Lora",
       "originProvider": "google",
       "inputs": [
@@ -106322,9 +106322,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "google/gemma-3-27b-it",
-      "canonicalId": "together/google/gemma-3-27b-it",
+      "canonicalId": "togetherai/google/gemma-3-27b-it",
       "name": "Gemma 3 27B It",
       "originProvider": "google",
       "inputs": [
@@ -106365,9 +106365,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "google/gemma-3-27b-it-lora",
-      "canonicalId": "together/google/gemma-3-27b-it-lora",
+      "canonicalId": "togetherai/google/gemma-3-27b-it-lora",
       "name": "Gemma 3 27B It Lora",
       "originProvider": "google",
       "inputs": [
@@ -106408,9 +106408,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "google/gemma-3-27b-pt",
-      "canonicalId": "together/google/gemma-3-27b-pt",
+      "canonicalId": "togetherai/google/gemma-3-27b-pt",
       "name": "Gemma 3 27B Pt",
       "originProvider": "google",
       "inputs": [
@@ -106450,9 +106450,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "google/gemma-3-4b-it",
-      "canonicalId": "together/google/gemma-3-4b-it",
+      "canonicalId": "togetherai/google/gemma-3-4b-it",
       "name": "Gemma 3 4b it",
       "originProvider": "google",
       "inputs": [
@@ -106493,9 +106493,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "google/gemma-4-12B-it",
-      "canonicalId": "together/google/gemma-4-12B-it",
+      "canonicalId": "togetherai/google/gemma-4-12B-it",
       "name": "Gemma 4 12B It",
       "originProvider": "google",
       "inputs": [
@@ -106541,9 +106541,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "google/gemma-4-26B-A4B-it",
-      "canonicalId": "together/google/gemma-4-26B-A4B-it",
+      "canonicalId": "togetherai/google/gemma-4-26B-A4B-it",
       "name": "Gemma 4 26B A4b It",
       "originProvider": "google",
       "inputs": [
@@ -106589,9 +106589,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "google/gemma-4-31B-it",
-      "canonicalId": "together/google/gemma-4-31B-it",
+      "canonicalId": "togetherai/google/gemma-4-31B-it",
       "name": "Gemma 4 31B-it FP8",
       "originProvider": "google",
       "inputs": [
@@ -106632,9 +106632,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "google/gemma-4-31B-it-lora",
-      "canonicalId": "together/google/gemma-4-31B-it-lora",
+      "canonicalId": "togetherai/google/gemma-4-31B-it-lora",
       "name": "Gemma 4 31B It Lora",
       "originProvider": "google",
       "inputs": [
@@ -106675,9 +106675,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "google/gemma-4-E2B-it",
-      "canonicalId": "together/google/gemma-4-E2B-it",
+      "canonicalId": "togetherai/google/gemma-4-E2B-it",
       "name": "Gemma 4 E2B-it",
       "originProvider": "google",
       "inputs": [
@@ -106718,9 +106718,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "google/gemma-4-E4B-it",
-      "canonicalId": "together/google/gemma-4-E4B-it",
+      "canonicalId": "togetherai/google/gemma-4-E4B-it",
       "name": "Gemma 4 E4B-it",
       "originProvider": "google",
       "inputs": [
@@ -106766,9 +106766,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "google/medgemma-27b-text-it",
-      "canonicalId": "together/google/medgemma-27b-text-it",
+      "canonicalId": "togetherai/google/medgemma-27b-text-it",
       "name": "Medgemma 27B Text It",
       "originProvider": "google",
       "inputs": [
@@ -106809,9 +106809,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "google/veo-3.1",
-      "canonicalId": "together/google/veo-3.1",
+      "canonicalId": "togetherai/google/veo-3.1",
       "name": "Veo 3.1",
       "originProvider": "google",
       "inputs": [
@@ -106867,9 +106867,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "google/veo-3.1-lite",
-      "canonicalId": "together/google/veo-3.1-lite",
+      "canonicalId": "togetherai/google/veo-3.1-lite",
       "name": "Veo 3.1 Lite",
       "originProvider": "google",
       "inputs": [
@@ -106925,9 +106925,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "HappyHorse/HappyHorse-1.0-T2V",
-      "canonicalId": "together/HappyHorse/HappyHorse-1.0-T2V",
+      "canonicalId": "togetherai/HappyHorse/HappyHorse-1.0-T2V",
       "name": "HappyHorse 1.0 T2V",
       "originProvider": "dashscope",
       "inputs": [
@@ -106983,9 +106983,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Hcompany/Holo3-35B-A3B",
-      "canonicalId": "together/Hcompany/Holo3-35B-A3B",
+      "canonicalId": "togetherai/Hcompany/Holo3-35B-A3B",
       "name": "Holo3 35B A3b",
       "originProvider": "hcompany",
       "inputs": [
@@ -107026,9 +107026,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "hexgrad/Kokoro-82M",
-      "canonicalId": "together/hexgrad/Kokoro-82M",
+      "canonicalId": "togetherai/hexgrad/Kokoro-82M",
       "name": "Kokoro 82M",
       "originProvider": "hexgrad",
       "inputs": [
@@ -107069,9 +107069,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "ideogram/ideogram-3.0",
-      "canonicalId": "together/ideogram/ideogram-3.0",
+      "canonicalId": "togetherai/ideogram/ideogram-3.0",
       "name": "Ideogram 3.0",
       "originProvider": "ideogram",
       "inputs": [
@@ -107132,9 +107132,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "ideogram/ideogram-4.0",
-      "canonicalId": "together/ideogram/ideogram-4.0",
+      "canonicalId": "togetherai/ideogram/ideogram-4.0",
       "name": "Ideogram 4.0",
       "originProvider": "ideogram",
       "inputs": [
@@ -107195,9 +107195,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "meta-llama/Llama-2-7b-chat-hf",
-      "canonicalId": "together/meta-llama/Llama-2-7b-chat-hf",
+      "canonicalId": "togetherai/meta-llama/Llama-2-7b-chat-hf",
       "name": "meta-llama/Llama-2-7b-chat-hf",
       "originProvider": "meta",
       "inputs": [
@@ -107238,9 +107238,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "meta-llama/Llama-3-8b-chat-hf",
-      "canonicalId": "together/meta-llama/Llama-3-8b-chat-hf",
+      "canonicalId": "togetherai/meta-llama/Llama-3-8b-chat-hf",
       "name": "Meta Llama 3 8B Instruct Reference",
       "originProvider": "meta",
       "inputs": [
@@ -107281,9 +107281,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "meta-llama/Llama-3.1-405B",
-      "canonicalId": "together/meta-llama/Llama-3.1-405B",
+      "canonicalId": "togetherai/meta-llama/Llama-3.1-405B",
       "name": "Llama 3.1 405B",
       "originProvider": "meta",
       "inputs": [
@@ -107324,9 +107324,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "meta-llama/Llama-3.1-405B-Instruct",
-      "canonicalId": "together/meta-llama/Llama-3.1-405B-Instruct",
+      "canonicalId": "togetherai/meta-llama/Llama-3.1-405B-Instruct",
       "name": "Meta Llama 3.1 405B Instruct",
       "originProvider": "meta",
       "inputs": [
@@ -107367,9 +107367,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "meta-llama/Llama-3.2-1B",
-      "canonicalId": "together/meta-llama/Llama-3.2-1B",
+      "canonicalId": "togetherai/meta-llama/Llama-3.2-1B",
       "name": "Llama 3.2 1B",
       "originProvider": "meta",
       "inputs": [
@@ -107410,9 +107410,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "meta-llama/Llama-3.2-1B-Instruct",
-      "canonicalId": "together/meta-llama/Llama-3.2-1B-Instruct",
+      "canonicalId": "togetherai/meta-llama/Llama-3.2-1B-Instruct",
       "name": "Meta Llama 3.2 1B Instruct",
       "originProvider": "meta",
       "inputs": [
@@ -107453,9 +107453,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "meta-llama/Llama-3.2-3B",
-      "canonicalId": "together/meta-llama/Llama-3.2-3B",
+      "canonicalId": "togetherai/meta-llama/Llama-3.2-3B",
       "name": "Meta Llama 3.2 3B",
       "originProvider": "meta",
       "inputs": [
@@ -107496,9 +107496,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "meta-llama/Llama-3.2-3B-Instruct",
-      "canonicalId": "together/meta-llama/Llama-3.2-3B-Instruct",
+      "canonicalId": "togetherai/meta-llama/Llama-3.2-3B-Instruct",
       "name": "Meta Llama 3.2 3B Instruct",
       "originProvider": "meta",
       "inputs": [
@@ -107539,9 +107539,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "meta-llama/Llama-3.3-70B-Instruct",
-      "canonicalId": "together/meta-llama/Llama-3.3-70B-Instruct",
+      "canonicalId": "togetherai/meta-llama/Llama-3.3-70B-Instruct",
       "name": "Meta Llama 3.3 70B Instruct",
       "originProvider": "meta",
       "inputs": [
@@ -107582,9 +107582,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "meta-llama/Llama-3.3-70B-Instruct-FP8-Lora",
-      "canonicalId": "together/meta-llama/Llama-3.3-70B-Instruct-FP8-Lora",
+      "canonicalId": "togetherai/meta-llama/Llama-3.3-70B-Instruct-FP8-Lora",
       "name": "Llama 3.3 70B Instruct FP8 Lora",
       "originProvider": "meta",
       "inputs": [
@@ -107625,9 +107625,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "meta-llama/Llama-3.3-70B-Instruct-Turbo",
-      "canonicalId": "together/meta-llama/Llama-3.3-70B-Instruct-Turbo",
+      "canonicalId": "togetherai/meta-llama/Llama-3.3-70B-Instruct-Turbo",
       "name": "Meta Llama 3.3 70B Instruct Turbo",
       "originProvider": "meta",
       "inputs": [
@@ -107668,9 +107668,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP4",
-      "canonicalId": "together/meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP4",
+      "canonicalId": "togetherai/meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP4",
       "name": "Llama 4 Maverick 17B 128E Instruct Nvfp4",
       "originProvider": "meta",
       "inputs": [
@@ -107711,9 +107711,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "meta-llama/Llama-4-Scout-17B-16E",
-      "canonicalId": "together/meta-llama/Llama-4-Scout-17B-16E",
+      "canonicalId": "togetherai/meta-llama/Llama-4-Scout-17B-16E",
       "name": "Llama 4 Scout (17Bx16E)",
       "originProvider": "meta",
       "inputs": [
@@ -107756,9 +107756,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
-      "canonicalId": "together/meta-llama/Llama-4-Scout-17B-16E-Instruct",
+      "canonicalId": "togetherai/meta-llama/Llama-4-Scout-17B-16E-Instruct",
       "name": "Llama 4 Scout Instruct (17Bx16E)",
       "originProvider": "meta",
       "inputs": [
@@ -107799,9 +107799,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "meta-llama/Llama-4-Scout-17B-16E-Instruct-FP8-Lora",
-      "canonicalId": "together/meta-llama/Llama-4-Scout-17B-16E-Instruct-FP8-Lora",
+      "canonicalId": "togetherai/meta-llama/Llama-4-Scout-17B-16E-Instruct-FP8-Lora",
       "name": "Llama 4 Scout 17B 16E Instruct Fp8 Lora",
       "originProvider": "meta",
       "inputs": [
@@ -107842,9 +107842,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "meta-llama/Meta-Llama-3-70B-Instruct-Turbo",
-      "canonicalId": "together/meta-llama/Meta-Llama-3-70B-Instruct-Turbo",
+      "canonicalId": "togetherai/meta-llama/Meta-Llama-3-70B-Instruct-Turbo",
       "name": "Meta Llama 3 70B Instruct Turbo",
       "originProvider": "meta",
       "inputs": [
@@ -107885,9 +107885,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "meta-llama/Meta-Llama-3-8B-Instruct",
-      "canonicalId": "together/meta-llama/Meta-Llama-3-8B-Instruct",
+      "canonicalId": "togetherai/meta-llama/Meta-Llama-3-8B-Instruct",
       "name": "Meta Llama 3 8B Instruct",
       "originProvider": "meta",
       "inputs": [
@@ -107928,9 +107928,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "meta-llama/Meta-Llama-3.1-70B",
-      "canonicalId": "together/meta-llama/Meta-Llama-3.1-70B",
+      "canonicalId": "togetherai/meta-llama/Meta-Llama-3.1-70B",
       "name": "Llama 3.1 70B",
       "originProvider": "meta",
       "inputs": [
@@ -107971,9 +107971,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
-      "canonicalId": "together/meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
+      "canonicalId": "togetherai/meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo",
       "name": "Meta Llama 3.1 70B Instruct Turbo",
       "originProvider": "meta",
       "inputs": [
@@ -108014,9 +108014,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "meta-llama/Meta-Llama-3.1-8B",
-      "canonicalId": "together/meta-llama/Meta-Llama-3.1-8B",
+      "canonicalId": "togetherai/meta-llama/Meta-Llama-3.1-8B",
       "name": "Meta Llama 3.1 8B",
       "originProvider": "meta",
       "inputs": [
@@ -108056,9 +108056,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
-      "canonicalId": "together/meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
+      "canonicalId": "togetherai/meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
       "name": "Meta Llama 3.1 8B Instruct Turbo",
       "originProvider": "meta",
       "inputs": [
@@ -108099,9 +108099,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "meta-models/Muse-Glimmer-30B",
-      "canonicalId": "together/meta-models/Muse-Glimmer-30B",
+      "canonicalId": "togetherai/meta-models/Muse-Glimmer-30B",
       "name": "Muse Glimmer 30B",
       "originProvider": "meta",
       "inputs": [
@@ -108142,9 +108142,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "meta-models/Muse-Spark-Open-816B-A42B",
-      "canonicalId": "together/meta-models/Muse-Spark-Open-816B-A42B",
+      "canonicalId": "togetherai/meta-models/Muse-Spark-Open-816B-A42B",
       "name": "Muse Spark Open 816B A42B",
       "originProvider": "meta",
       "inputs": [
@@ -108185,9 +108185,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "minimax/hailuo-02",
-      "canonicalId": "together/minimax/hailuo-02",
+      "canonicalId": "togetherai/minimax/hailuo-02",
       "name": "MiniMax Hailuo 02",
       "originProvider": "minimaxai",
       "inputs": [
@@ -108243,9 +108243,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "minimax/speech-2.6-turbo",
-      "canonicalId": "together/minimax/speech-2.6-turbo",
+      "canonicalId": "togetherai/minimax/speech-2.6-turbo",
       "name": "Minimax Speech 2.6 Turbo",
       "originProvider": "minimaxai",
       "inputs": [
@@ -108286,9 +108286,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "minimax/speech-2.8-turbo",
-      "canonicalId": "together/minimax/speech-2.8-turbo",
+      "canonicalId": "togetherai/minimax/speech-2.8-turbo",
       "name": "Minimax Speech 2.8 Turbo",
       "originProvider": "minimaxai",
       "inputs": [
@@ -108329,9 +108329,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "minimax/video-01-director",
-      "canonicalId": "together/minimax/video-01-director",
+      "canonicalId": "togetherai/minimax/video-01-director",
       "name": "MiniMax 01 Director",
       "originProvider": "minimaxai",
       "inputs": [
@@ -108387,9 +108387,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "MiniMaxAI/MiniMax-H3",
-      "canonicalId": "together/MiniMaxAI/MiniMax-H3",
+      "canonicalId": "togetherai/MiniMaxAI/MiniMax-H3",
       "name": "MiniMax H3",
       "originProvider": "minimaxai",
       "inputs": [
@@ -108445,9 +108445,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "MiniMaxAI/MiniMax-M1-40k",
-      "canonicalId": "together/MiniMaxAI/MiniMax-M1-40k",
+      "canonicalId": "togetherai/MiniMaxAI/MiniMax-M1-40k",
       "name": "Minimax M1 40K",
       "originProvider": "minimaxai",
       "inputs": [
@@ -108488,9 +108488,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "MiniMaxAI/MiniMax-M1-80k",
-      "canonicalId": "together/MiniMaxAI/MiniMax-M1-80k",
+      "canonicalId": "togetherai/MiniMaxAI/MiniMax-M1-80k",
       "name": "Minimax M1 80K",
       "originProvider": "minimaxai",
       "inputs": [
@@ -108536,9 +108536,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "MiniMaxAI/MiniMax-M2",
-      "canonicalId": "together/MiniMaxAI/MiniMax-M2",
+      "canonicalId": "togetherai/MiniMaxAI/MiniMax-M2",
       "name": "MiniMax M2",
       "originProvider": "minimaxai",
       "inputs": [
@@ -108579,9 +108579,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "MiniMaxAI/MiniMax-M2.5-FP4",
-      "canonicalId": "together/MiniMaxAI/MiniMax-M2.5-FP4",
+      "canonicalId": "togetherai/MiniMaxAI/MiniMax-M2.5-FP4",
       "name": "MiniMax M2.5 FP4",
       "originProvider": "minimaxai",
       "inputs": [
@@ -108622,9 +108622,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "MiniMaxAI/MiniMax-M2.7",
-      "canonicalId": "together/MiniMaxAI/MiniMax-M2.7",
+      "canonicalId": "togetherai/MiniMaxAI/MiniMax-M2.7",
       "name": "MiniMax M2.7 FP4",
       "originProvider": "minimaxai",
       "inputs": [
@@ -108665,9 +108665,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "MiniMaxAI/MiniMax-M3.1-Flash",
-      "canonicalId": "together/MiniMaxAI/MiniMax-M3.1-Flash",
+      "canonicalId": "togetherai/MiniMaxAI/MiniMax-M3.1-Flash",
       "name": "MiniMax M3.1 Flash",
       "originProvider": "minimaxai",
       "inputs": [
@@ -108708,9 +108708,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "mistralai/Devstral-Small-2505",
-      "canonicalId": "together/mistralai/Devstral-Small-2505",
+      "canonicalId": "togetherai/mistralai/Devstral-Small-2505",
       "name": "Devstral Small 2505",
       "originProvider": "mistralai",
       "inputs": [
@@ -108751,9 +108751,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "mistralai/Magistral-Small-2506",
-      "canonicalId": "together/mistralai/Magistral-Small-2506",
+      "canonicalId": "togetherai/mistralai/Magistral-Small-2506",
       "name": "Magistral Small 2506",
       "originProvider": "mistralai",
       "inputs": [
@@ -108794,9 +108794,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "mistralai/Ministral-3-14B-Instruct-2512",
-      "canonicalId": "together/mistralai/Ministral-3-14B-Instruct-2512",
+      "canonicalId": "togetherai/mistralai/Ministral-3-14B-Instruct-2512",
       "name": "Ministral 3 14B Instruct 2512",
       "originProvider": "mistralai",
       "inputs": [
@@ -108837,9 +108837,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "mistralai/Mistral-7B-Instruct-v0.1",
-      "canonicalId": "together/mistralai/Mistral-7B-Instruct-v0.1",
+      "canonicalId": "togetherai/mistralai/Mistral-7B-Instruct-v0.1",
       "name": "Mistral (7B) Instruct v0.1",
       "originProvider": "mistralai",
       "inputs": [
@@ -108880,9 +108880,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "mistralai/Mistral-7B-Instruct-v0.3",
-      "canonicalId": "together/mistralai/Mistral-7B-Instruct-v0.3",
+      "canonicalId": "togetherai/mistralai/Mistral-7B-Instruct-v0.3",
       "name": "Mistral (7B) Instruct v0.3",
       "originProvider": "mistralai",
       "inputs": [
@@ -108923,9 +108923,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "mistralai/Mistral-7B-v0.1",
-      "canonicalId": "together/mistralai/Mistral-7B-v0.1",
+      "canonicalId": "togetherai/mistralai/Mistral-7B-v0.1",
       "name": "Mistral 7B v0.1",
       "originProvider": "mistralai",
       "inputs": [
@@ -108966,9 +108966,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "mistralai/Mistral-Small-24B-Instruct-2501",
-      "canonicalId": "together/mistralai/Mistral-Small-24B-Instruct-2501",
+      "canonicalId": "togetherai/mistralai/Mistral-Small-24B-Instruct-2501",
       "name": "Mistral Small (24B) Instruct 25.01",
       "originProvider": "mistralai",
       "inputs": [
@@ -109009,9 +109009,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "mistralai/Mixtral-8x22B-Instruct-v0.1",
-      "canonicalId": "together/mistralai/Mixtral-8x22B-Instruct-v0.1",
+      "canonicalId": "togetherai/mistralai/Mixtral-8x22B-Instruct-v0.1",
       "name": "Mixtral 8X22b Instruct V0.1",
       "originProvider": "mistralai",
       "inputs": [
@@ -109052,9 +109052,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "mistralai/Mixtral-8x7B-Instruct-v0.1",
-      "canonicalId": "together/mistralai/Mixtral-8x7B-Instruct-v0.1",
+      "canonicalId": "togetherai/mistralai/Mixtral-8x7B-Instruct-v0.1",
       "name": "Mixtral-8x7B Instruct v0.1",
       "originProvider": "mistralai",
       "inputs": [
@@ -109095,9 +109095,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "mistralai/Mixtral-8x7B-Instruct-v0.1-FP8-Lora",
-      "canonicalId": "together/mistralai/Mixtral-8x7B-Instruct-v0.1-FP8-Lora",
+      "canonicalId": "togetherai/mistralai/Mixtral-8x7B-Instruct-v0.1-FP8-Lora",
       "name": "Mixtral 8x7B Instruct V0.1 FP8 Lora",
       "originProvider": "mistral ai",
       "inputs": [
@@ -109138,9 +109138,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "mistralai/Mixtral-8x7B-v0.1",
-      "canonicalId": "together/mistralai/Mixtral-8x7B-v0.1",
+      "canonicalId": "togetherai/mistralai/Mixtral-8x7B-v0.1",
       "name": "Mixtral 8X7b V0.1",
       "originProvider": "mistralai",
       "inputs": [
@@ -109180,9 +109180,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "mixedbread-ai/mxbai-rerank-large-v2",
-      "canonicalId": "together/mixedbread-ai/mxbai-rerank-large-v2",
+      "canonicalId": "togetherai/mixedbread-ai/mxbai-rerank-large-v2",
       "name": "Mxbai Rerank Large V2",
       "originProvider": "mixedbread ai",
       "inputs": [
@@ -109222,9 +109222,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "moonshotai/Kimi-K2.5-fp4",
-      "canonicalId": "together/moonshotai/Kimi-K2.5-fp4",
+      "canonicalId": "togetherai/moonshotai/Kimi-K2.5-fp4",
       "name": "Kimi K2.5 Fp4",
       "originProvider": "togethercomputer",
       "inputs": [
@@ -109265,9 +109265,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "moonshotai/Kimi-K2.6",
-      "canonicalId": "together/moonshotai/Kimi-K2.6",
+      "canonicalId": "togetherai/moonshotai/Kimi-K2.6",
       "name": "Kimi K2.6 Fp4",
       "originProvider": "moonshot ai",
       "inputs": [
@@ -109308,9 +109308,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "moonshotai/Kimi-K2.7-Code",
-      "canonicalId": "together/moonshotai/Kimi-K2.7-Code",
+      "canonicalId": "togetherai/moonshotai/Kimi-K2.7-Code",
       "name": "Kimi K2.7 Code",
       "originProvider": "moonshot ai",
       "inputs": [
@@ -109351,9 +109351,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "moonshotai/Kimi-K3",
-      "canonicalId": "together/moonshotai/Kimi-K3",
+      "canonicalId": "togetherai/moonshotai/Kimi-K3",
       "name": "Kimi K3",
       "originProvider": "moonshot ai",
       "inputs": [
@@ -109401,9 +109401,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "moonshotai/Kimi-K3.1-Pro",
-      "canonicalId": "together/moonshotai/Kimi-K3.1-Pro",
+      "canonicalId": "togetherai/moonshotai/Kimi-K3.1-Pro",
       "name": "Kimi K3.1 Pro",
       "originProvider": "moonshot ai",
       "inputs": [
@@ -109451,9 +109451,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "nim/meta/llama-3.1-70b-instruct",
-      "canonicalId": "together/nim/meta/llama-3.1-70b-instruct",
+      "canonicalId": "togetherai/nim/meta/llama-3.1-70b-instruct",
       "name": "nim/meta/llama-3.1-70b-instruct",
       "originProvider": "llama",
       "inputs": [
@@ -109494,9 +109494,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "nim/meta/llama-3.1-8b-instruct",
-      "canonicalId": "together/nim/meta/llama-3.1-8b-instruct",
+      "canonicalId": "togetherai/nim/meta/llama-3.1-8b-instruct",
       "name": "nim/meta/llama-3.1-8b-instruct",
       "originProvider": "meta",
       "inputs": [
@@ -109537,9 +109537,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "nim/meta/llama-3.2-11b-vision-instruct",
-      "canonicalId": "together/nim/meta/llama-3.2-11b-vision-instruct",
+      "canonicalId": "togetherai/nim/meta/llama-3.2-11b-vision-instruct",
       "name": "nim/meta/llama-3.2-11b-vision-instruct",
       "originProvider": "nvidia",
       "inputs": [
@@ -109582,9 +109582,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "nim/meta/llama-3.2-90b-vision-instruct",
-      "canonicalId": "together/nim/meta/llama-3.2-90b-vision-instruct",
+      "canonicalId": "togetherai/nim/meta/llama-3.2-90b-vision-instruct",
       "name": "nim/meta/llama-3.2-90b-vision-instruct",
       "originProvider": "meta",
       "inputs": [
@@ -109627,9 +109627,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "nim/meta/llama-3.3-70b-instruct",
-      "canonicalId": "together/nim/meta/llama-3.3-70b-instruct",
+      "canonicalId": "togetherai/nim/meta/llama-3.3-70b-instruct",
       "name": "nim/meta/llama-3.3-70b-instruct",
       "originProvider": "meta",
       "inputs": [
@@ -109670,9 +109670,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "nim/mistralai/mixtral-8x22b-instruct-v01",
-      "canonicalId": "together/nim/mistralai/mixtral-8x22b-instruct-v01",
+      "canonicalId": "togetherai/nim/mistralai/mixtral-8x22b-instruct-v01",
       "name": "nim/mistralai/mixtral-8x22b-instruct-v01",
       "originProvider": "mistral",
       "inputs": [
@@ -109713,9 +109713,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "nim/mistralai/mixtral-8x7b-instruct-v01",
-      "canonicalId": "together/nim/mistralai/mixtral-8x7b-instruct-v01",
+      "canonicalId": "togetherai/nim/mistralai/mixtral-8x7b-instruct-v01",
       "name": "nim/mistralai/mixtral-8x7b-instruct-v01",
       "originProvider": "mistralai",
       "inputs": [
@@ -109756,9 +109756,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "nim/nv-mistralai/mistral-nemo-12b-instruct",
-      "canonicalId": "together/nim/nv-mistralai/mistral-nemo-12b-instruct",
+      "canonicalId": "togetherai/nim/nv-mistralai/mistral-nemo-12b-instruct",
       "name": "nim/nv-mistralai/mistral-nemo-12b-instruct",
       "originProvider": "nvidia",
       "inputs": [
@@ -109799,9 +109799,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "nim/nvidia/llama-3.1-nemotron-70b-instruct",
-      "canonicalId": "together/nim/nvidia/llama-3.1-nemotron-70b-instruct",
+      "canonicalId": "togetherai/nim/nvidia/llama-3.1-nemotron-70b-instruct",
       "name": "nim/nvidia/llama-3.1-nemotron-70b-instruct",
       "originProvider": "nvidia",
       "inputs": [
@@ -109842,9 +109842,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "nim/nvidia/llama-3.3-nemotron-super-49b-v1",
-      "canonicalId": "together/nim/nvidia/llama-3.3-nemotron-super-49b-v1",
+      "canonicalId": "togetherai/nim/nvidia/llama-3.3-nemotron-super-49b-v1",
       "name": "nim/nvidia/llama-3.3-nemotron-super-49b-v1",
       "originProvider": "nvidia",
       "inputs": [
@@ -109885,9 +109885,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "NousResearch/Nous-Hermes-2-Mixtral-8x7B-DPO",
-      "canonicalId": "together/NousResearch/Nous-Hermes-2-Mixtral-8x7B-DPO",
+      "canonicalId": "togetherai/NousResearch/Nous-Hermes-2-Mixtral-8x7B-DPO",
       "name": "Nous Hermes 2 Mixtral 8X7B Dpo",
       "originProvider": "nousresearch",
       "inputs": [
@@ -109928,9 +109928,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "nvidia/Llama-3.1-Nemotron-70B-Instruct-HF",
-      "canonicalId": "together/nvidia/Llama-3.1-Nemotron-70B-Instruct-HF",
+      "canonicalId": "togetherai/nvidia/Llama-3.1-Nemotron-70B-Instruct-HF",
       "name": "Llama 3.1 Nemotron 70B Instruct HF",
       "originProvider": "nvidia",
       "inputs": [
@@ -109971,9 +109971,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "nvidia/nemotron-3-asr-streaming-0.6b",
-      "canonicalId": "together/nvidia/nemotron-3-asr-streaming-0.6b",
+      "canonicalId": "togetherai/nvidia/nemotron-3-asr-streaming-0.6b",
       "name": "Nvidia Nemotron 3 ASR Streaming 0.6B",
       "originProvider": "nvidia",
       "inputs": [
@@ -110014,9 +110014,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-fp8",
-      "canonicalId": "together/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-fp8",
+      "canonicalId": "togetherai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-fp8",
       "name": "Nemotron 3 Nano Omni 30B A3b Reasoning Fp8",
       "originProvider": "nvidia",
       "inputs": [
@@ -110062,9 +110062,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "nvidia/nemotron-3-ultra-550b-a55b",
-      "canonicalId": "together/nvidia/nemotron-3-ultra-550b-a55b",
+      "canonicalId": "togetherai/nvidia/nemotron-3-ultra-550b-a55b",
       "name": "NVIDIA Nemotron 3 Ultra 550B A55B NVFP4",
       "originProvider": "nvidia",
       "inputs": [
@@ -110105,9 +110105,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "nvidia/nemotron-3.5-asr-streaming-0.6b",
-      "canonicalId": "together/nvidia/nemotron-3.5-asr-streaming-0.6b",
+      "canonicalId": "togetherai/nvidia/nemotron-3.5-asr-streaming-0.6b",
       "name": "Nvidia Nemotron 3.5 ASR Streaming 0.6B",
       "originProvider": "nvidia",
       "inputs": [
@@ -110148,9 +110148,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
-      "canonicalId": "together/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
+      "canonicalId": "togetherai/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
       "name": "Nvidia Nemotron 3 Nano 30B A3b Bf16",
       "originProvider": "nvidia",
       "inputs": [
@@ -110191,9 +110191,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16",
-      "canonicalId": "together/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16",
+      "canonicalId": "togetherai/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16",
       "name": "Nvidia Nemotron 3 Super 120B A12b Bf16",
       "originProvider": "nvidia",
       "inputs": [
@@ -110234,9 +110234,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-FP8",
-      "canonicalId": "together/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-FP8",
+      "canonicalId": "togetherai/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-FP8",
       "name": "Nvidia Nemotron 3 Super 120B A12b Fp8",
       "originProvider": "nvidia",
       "inputs": [
@@ -110277,9 +110277,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL",
-      "canonicalId": "together/nvidia/NVIDIA-Nemotron-3.5-Super-VL",
+      "canonicalId": "togetherai/nvidia/NVIDIA-Nemotron-3.5-Super-VL",
       "name": "NVIDIA Nemotron 3.5 Super VL",
       "originProvider": "nvidia",
       "inputs": [
@@ -110327,9 +110327,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "nvidia/NVIDIA-Nemotron-Nano-9B-v2",
-      "canonicalId": "together/nvidia/NVIDIA-Nemotron-Nano-9B-v2",
+      "canonicalId": "togetherai/nvidia/NVIDIA-Nemotron-Nano-9B-v2",
       "name": "Nvidia Nemotron Nano 9B V2",
       "originProvider": "nvidia",
       "inputs": [
@@ -110370,9 +110370,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "nvidia/parakeet-tdt-0.6b-v3",
-      "canonicalId": "together/nvidia/parakeet-tdt-0.6b-v3",
+      "canonicalId": "togetherai/nvidia/parakeet-tdt-0.6b-v3",
       "name": "Nvidia Parakeet TDT 0.6B V3",
       "originProvider": "nvidia",
       "inputs": [
@@ -110413,9 +110413,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "openai/gpt-image-1.5",
-      "canonicalId": "together/openai/gpt-image-1.5",
+      "canonicalId": "togetherai/openai/gpt-image-1.5",
       "name": "GPT Image 1.5",
       "originProvider": "openai",
       "inputs": [
@@ -110476,9 +110476,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "openai/gpt-image-2",
-      "canonicalId": "together/openai/gpt-image-2",
+      "canonicalId": "togetherai/openai/gpt-image-2",
       "name": "GPT Image 2",
       "originProvider": "openai",
       "inputs": [
@@ -110539,9 +110539,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "openai/gpt-oss-120b",
-      "canonicalId": "together/openai/gpt-oss-120b",
+      "canonicalId": "togetherai/openai/gpt-oss-120b",
       "name": "OpenAI GPT-OSS 120B",
       "originProvider": "openai",
       "inputs": [
@@ -110587,9 +110587,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "openai/gpt-oss-20b",
-      "canonicalId": "together/openai/gpt-oss-20b",
+      "canonicalId": "togetherai/openai/gpt-oss-20b",
       "name": "OpenAI GPT-OSS 20B",
       "originProvider": "openai",
       "inputs": [
@@ -110630,9 +110630,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "openai/whisper-large-v3",
-      "canonicalId": "together/openai/whisper-large-v3",
+      "canonicalId": "togetherai/openai/whisper-large-v3",
       "name": "Whisper large-v3",
       "originProvider": "openai",
       "inputs": [
@@ -110673,9 +110673,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "pixverse/pixverse-v5",
-      "canonicalId": "together/pixverse/pixverse-v5",
+      "canonicalId": "togetherai/pixverse/pixverse-v5",
       "name": "PixVerse v5",
       "originProvider": "pixverse",
       "inputs": [
@@ -110731,9 +110731,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "pixverse/pixverse-v5.6",
-      "canonicalId": "together/pixverse/pixverse-v5.6",
+      "canonicalId": "togetherai/pixverse/pixverse-v5.6",
       "name": "PixVerse v5.6",
       "originProvider": "pixverse",
       "inputs": [
@@ -110789,9 +110789,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "pixverse/pixverse-v6",
-      "canonicalId": "together/pixverse/pixverse-v6",
+      "canonicalId": "togetherai/pixverse/pixverse-v6",
       "name": "PixVerse v6",
       "originProvider": "pixverse",
       "inputs": [
@@ -110847,9 +110847,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Prism-ML/Ternary-Bonsai-27B",
-      "canonicalId": "together/Prism-ML/Ternary-Bonsai-27B",
+      "canonicalId": "togetherai/Prism-ML/Ternary-Bonsai-27B",
       "name": "Ternary Bonsai 27B",
       "originProvider": "prism ml",
       "inputs": [
@@ -110890,9 +110890,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "prunaai/p-image-ideogram",
-      "canonicalId": "together/prunaai/p-image-ideogram",
+      "canonicalId": "togetherai/prunaai/p-image-ideogram",
       "name": "P-Image-Ideogram",
       "originProvider": "pruna ai",
       "inputs": [
@@ -110953,9 +110953,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen-Image",
-      "canonicalId": "together/Qwen/Qwen-Image",
+      "canonicalId": "togetherai/Qwen/Qwen-Image",
       "name": "Qwen Image",
       "originProvider": "qwen",
       "inputs": [
@@ -111016,9 +111016,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen-Image-2.0",
-      "canonicalId": "together/Qwen/Qwen-Image-2.0",
+      "canonicalId": "togetherai/Qwen/Qwen-Image-2.0",
       "name": "Qwen Image 2.0",
       "originProvider": "qwen",
       "inputs": [
@@ -111079,9 +111079,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen-Image-2.0-Pro",
-      "canonicalId": "together/Qwen/Qwen-Image-2.0-Pro",
+      "canonicalId": "togetherai/Qwen/Qwen-Image-2.0-Pro",
       "name": "Qwen Image 2.0 Pro",
       "originProvider": "qwen",
       "inputs": [
@@ -111142,9 +111142,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen2-1.5B",
-      "canonicalId": "together/Qwen/Qwen2-1.5B",
+      "canonicalId": "togetherai/Qwen/Qwen2-1.5B",
       "name": "Qwen 2 (1.5B)",
       "originProvider": "qwen",
       "inputs": [
@@ -111184,9 +111184,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen2-1.5B-Instruct",
-      "canonicalId": "together/Qwen/Qwen2-1.5B-Instruct",
+      "canonicalId": "togetherai/Qwen/Qwen2-1.5B-Instruct",
       "name": "Qwen 2 Instruct (1.5B)",
       "originProvider": "qwen",
       "inputs": [
@@ -111227,9 +111227,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen2-72B",
-      "canonicalId": "together/Qwen/Qwen2-72B",
+      "canonicalId": "togetherai/Qwen/Qwen2-72B",
       "name": "Qwen 2 (72B)",
       "originProvider": "qwen",
       "inputs": [
@@ -111269,9 +111269,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen2-72B-Instruct",
-      "canonicalId": "together/Qwen/Qwen2-72B-Instruct",
+      "canonicalId": "togetherai/Qwen/Qwen2-72B-Instruct",
       "name": "Qwen2 72B Instruct",
       "originProvider": "togethercomputer",
       "inputs": [
@@ -111311,9 +111311,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen2-7B",
-      "canonicalId": "together/Qwen/Qwen2-7B",
+      "canonicalId": "togetherai/Qwen/Qwen2-7B",
       "name": "Qwen 2 (7B)",
       "originProvider": "qwen",
       "inputs": [
@@ -111353,9 +111353,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen2-VL-72B-Instruct",
-      "canonicalId": "together/Qwen/Qwen2-VL-72B-Instruct",
+      "canonicalId": "togetherai/Qwen/Qwen2-VL-72B-Instruct",
       "name": "Qwen2-VL (72B) Instruct",
       "originProvider": "qwen",
       "inputs": [
@@ -111398,9 +111398,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen2.5-1.5B",
-      "canonicalId": "together/Qwen/Qwen2.5-1.5B",
+      "canonicalId": "togetherai/Qwen/Qwen2.5-1.5B",
       "name": "Qwen2.5 1.5B",
       "originProvider": "qwen",
       "inputs": [
@@ -111441,9 +111441,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen2.5-1.5B-Instruct",
-      "canonicalId": "together/Qwen/Qwen2.5-1.5B-Instruct",
+      "canonicalId": "togetherai/Qwen/Qwen2.5-1.5B-Instruct",
       "name": "Qwen2.5 1.5B Instruct",
       "originProvider": "qwen",
       "inputs": [
@@ -111484,9 +111484,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen2.5-14B",
-      "canonicalId": "together/Qwen/Qwen2.5-14B",
+      "canonicalId": "togetherai/Qwen/Qwen2.5-14B",
       "name": "Qwen2.5 14B",
       "originProvider": "qwen",
       "inputs": [
@@ -111527,9 +111527,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen2.5-14B-Instruct",
-      "canonicalId": "together/Qwen/Qwen2.5-14B-Instruct",
+      "canonicalId": "togetherai/Qwen/Qwen2.5-14B-Instruct",
       "name": "Qwen 2.5 14B Instruct",
       "originProvider": "qwen",
       "inputs": [
@@ -111570,9 +111570,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen2.5-32B",
-      "canonicalId": "together/Qwen/Qwen2.5-32B",
+      "canonicalId": "togetherai/Qwen/Qwen2.5-32B",
       "name": "Qwen2.5 32B",
       "originProvider": "qwen",
       "inputs": [
@@ -111613,9 +111613,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen2.5-32B-Instruct",
-      "canonicalId": "together/Qwen/Qwen2.5-32B-Instruct",
+      "canonicalId": "togetherai/Qwen/Qwen2.5-32B-Instruct",
       "name": "Qwen2.5 32B Instruct",
       "originProvider": "qwen",
       "inputs": [
@@ -111656,9 +111656,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen2.5-3B-Instruct",
-      "canonicalId": "together/Qwen/Qwen2.5-3B-Instruct",
+      "canonicalId": "togetherai/Qwen/Qwen2.5-3B-Instruct",
       "name": "Qwen2.5 3B Instruct",
       "originProvider": "qwen",
       "inputs": [
@@ -111699,9 +111699,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen2.5-72B",
-      "canonicalId": "together/Qwen/Qwen2.5-72B",
+      "canonicalId": "togetherai/Qwen/Qwen2.5-72B",
       "name": "Qwen2.5 72B",
       "originProvider": "qwen",
       "inputs": [
@@ -111742,9 +111742,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen2.5-72B-Instruct",
-      "canonicalId": "together/Qwen/Qwen2.5-72B-Instruct",
+      "canonicalId": "togetherai/Qwen/Qwen2.5-72B-Instruct",
       "name": "Qwen2.5 72B Instruct",
       "originProvider": "qwen",
       "inputs": [
@@ -111785,9 +111785,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen2.5-72B-Instruct-Turbo",
-      "canonicalId": "together/Qwen/Qwen2.5-72B-Instruct-Turbo",
+      "canonicalId": "togetherai/Qwen/Qwen2.5-72B-Instruct-Turbo",
       "name": "Qwen2.5 72B Instruct Turbo",
       "originProvider": "qwen",
       "inputs": [
@@ -111828,9 +111828,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen2.5-7B",
-      "canonicalId": "together/Qwen/Qwen2.5-7B",
+      "canonicalId": "togetherai/Qwen/Qwen2.5-7B",
       "name": "Qwen2.5 7B",
       "originProvider": "qwen",
       "inputs": [
@@ -111871,9 +111871,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen2.5-7B-Instruct",
-      "canonicalId": "together/Qwen/Qwen2.5-7B-Instruct",
+      "canonicalId": "togetherai/Qwen/Qwen2.5-7B-Instruct",
       "name": "Qwen2.5 7B Instruct",
       "originProvider": "qwen",
       "inputs": [
@@ -111914,9 +111914,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen2.5-7B-Instruct-Turbo",
-      "canonicalId": "together/Qwen/Qwen2.5-7B-Instruct-Turbo",
+      "canonicalId": "togetherai/Qwen/Qwen2.5-7B-Instruct-Turbo",
       "name": "Qwen2.5 7B Instruct Turbo",
       "originProvider": "qwen",
       "inputs": [
@@ -111957,9 +111957,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen2.5-Coder-32B-Instruct",
-      "canonicalId": "together/Qwen/Qwen2.5-Coder-32B-Instruct",
+      "canonicalId": "togetherai/Qwen/Qwen2.5-Coder-32B-Instruct",
       "name": "Qwen 2.5 Coder 32B Instruct",
       "originProvider": "qwen",
       "inputs": [
@@ -112000,9 +112000,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen2.5-VL-72B-Instruct",
-      "canonicalId": "together/Qwen/Qwen2.5-VL-72B-Instruct",
+      "canonicalId": "togetherai/Qwen/Qwen2.5-VL-72B-Instruct",
       "name": "Qwen2.5-VL (72B) Instruct",
       "originProvider": "qwen",
       "inputs": [
@@ -112045,9 +112045,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen3-0.6B",
-      "canonicalId": "together/Qwen/Qwen3-0.6B",
+      "canonicalId": "togetherai/Qwen/Qwen3-0.6B",
       "name": "Qwen3 0.6B",
       "originProvider": "qwen",
       "inputs": [
@@ -112088,9 +112088,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen3-0.6B-Base",
-      "canonicalId": "together/Qwen/Qwen3-0.6B-Base",
+      "canonicalId": "togetherai/Qwen/Qwen3-0.6B-Base",
       "name": "Qwen3 0.6B Base",
       "originProvider": "qwen",
       "inputs": [
@@ -112130,9 +112130,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen3-1.7B",
-      "canonicalId": "together/Qwen/Qwen3-1.7B",
+      "canonicalId": "togetherai/Qwen/Qwen3-1.7B",
       "name": "Qwen3 1.7B",
       "originProvider": "qwen",
       "inputs": [
@@ -112173,9 +112173,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen3-1.7B-Base",
-      "canonicalId": "together/Qwen/Qwen3-1.7B-Base",
+      "canonicalId": "togetherai/Qwen/Qwen3-1.7B-Base",
       "name": "Qwen3 1.7B Base",
       "originProvider": "qwen",
       "inputs": [
@@ -112215,9 +112215,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen3-14B",
-      "canonicalId": "together/Qwen/Qwen3-14B",
+      "canonicalId": "togetherai/Qwen/Qwen3-14B",
       "name": "Qwen3 14B",
       "originProvider": "qwen",
       "inputs": [
@@ -112258,9 +112258,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen3-14B-Base",
-      "canonicalId": "together/Qwen/Qwen3-14B-Base",
+      "canonicalId": "togetherai/Qwen/Qwen3-14B-Base",
       "name": "Qwen3 14B Base",
       "originProvider": "qwen",
       "inputs": [
@@ -112300,9 +112300,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen3-235B-A22B-Instruct-2507-FP8",
-      "canonicalId": "together/Qwen/Qwen3-235B-A22B-Instruct-2507-FP8",
+      "canonicalId": "togetherai/Qwen/Qwen3-235B-A22B-Instruct-2507-FP8",
       "name": "Qwen3 235B A22b Instruct 2507 Fp8",
       "originProvider": "gmi",
       "inputs": [
@@ -112343,9 +112343,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen3-30B-A3B",
-      "canonicalId": "together/Qwen/Qwen3-30B-A3B",
+      "canonicalId": "togetherai/Qwen/Qwen3-30B-A3B",
       "name": "Qwen3 30B A3b",
       "originProvider": "qwen",
       "inputs": [
@@ -112386,9 +112386,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen3-30B-A3B-Base",
-      "canonicalId": "together/Qwen/Qwen3-30B-A3B-Base",
+      "canonicalId": "togetherai/Qwen/Qwen3-30B-A3B-Base",
       "name": "Qwen3 30B A3b Base",
       "originProvider": "qwen",
       "inputs": [
@@ -112428,9 +112428,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen3-30B-A3B-Instruct-2507-Lora",
-      "canonicalId": "together/Qwen/Qwen3-30B-A3B-Instruct-2507-Lora",
+      "canonicalId": "togetherai/Qwen/Qwen3-30B-A3B-Instruct-2507-Lora",
       "name": "Qwen3 30B A3B Instruct 2507 Lora",
       "originProvider": "qwen",
       "inputs": [
@@ -112471,9 +112471,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen3-32B",
-      "canonicalId": "together/Qwen/Qwen3-32B",
+      "canonicalId": "togetherai/Qwen/Qwen3-32B",
       "name": "Qwen3 32B",
       "originProvider": "qwen",
       "inputs": [
@@ -112514,9 +112514,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen3-4B-Base",
-      "canonicalId": "together/Qwen/Qwen3-4B-Base",
+      "canonicalId": "togetherai/Qwen/Qwen3-4B-Base",
       "name": "Qwen3 4B Base",
       "originProvider": "qwen",
       "inputs": [
@@ -112556,9 +112556,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen3-4B-Instruct-2507",
-      "canonicalId": "together/Qwen/Qwen3-4B-Instruct-2507",
+      "canonicalId": "togetherai/Qwen/Qwen3-4B-Instruct-2507",
       "name": "Qwen3 4B Instruct 2507",
       "originProvider": "qwen",
       "inputs": [
@@ -112599,9 +112599,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen3-8B",
-      "canonicalId": "together/Qwen/Qwen3-8B",
+      "canonicalId": "togetherai/Qwen/Qwen3-8B",
       "name": "Qwen3 8B",
       "originProvider": "qwen",
       "inputs": [
@@ -112647,9 +112647,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen3-8B-Base",
-      "canonicalId": "together/Qwen/Qwen3-8B-Base",
+      "canonicalId": "togetherai/Qwen/Qwen3-8B-Base",
       "name": "Qwen3 8B Base",
       "originProvider": "qwen",
       "inputs": [
@@ -112689,9 +112689,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen3-8B-Lora",
-      "canonicalId": "together/Qwen/Qwen3-8B-Lora",
+      "canonicalId": "togetherai/Qwen/Qwen3-8B-Lora",
       "name": "Qwen3 8B Lora",
       "originProvider": "qwen",
       "inputs": [
@@ -112732,9 +112732,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
-      "canonicalId": "together/Qwen/Qwen3-Coder-30B-A3B-Instruct",
+      "canonicalId": "togetherai/Qwen/Qwen3-Coder-30B-A3B-Instruct",
       "name": "Qwen3 Coder 30B A3b Instruct",
       "originProvider": "qwen",
       "inputs": [
@@ -112775,9 +112775,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen3-Coder-480B-A35B-Instruct-FP8",
-      "canonicalId": "together/Qwen/Qwen3-Coder-480B-A35B-Instruct-FP8",
+      "canonicalId": "togetherai/Qwen/Qwen3-Coder-480B-A35B-Instruct-FP8",
       "name": "Qwen3 Coder 480B A35B Instruct Fp8",
       "originProvider": "qwen",
       "inputs": [
@@ -112818,9 +112818,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen3-Coder-Next-FP8",
-      "canonicalId": "together/Qwen/Qwen3-Coder-Next-FP8",
+      "canonicalId": "togetherai/Qwen/Qwen3-Coder-Next-FP8",
       "name": "Qwen3 Coder Next Fp8",
       "originProvider": "qwen",
       "inputs": [
@@ -112861,9 +112861,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen3-Next-80B-A3B-Instruct",
-      "canonicalId": "together/Qwen/Qwen3-Next-80B-A3B-Instruct",
+      "canonicalId": "togetherai/Qwen/Qwen3-Next-80B-A3B-Instruct",
       "name": "Qwen3 Next 80B A3b Instruct",
       "originProvider": "qwen",
       "inputs": [
@@ -112904,9 +112904,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen3-Next-80B-A3B-Instruct-FP8",
-      "canonicalId": "together/Qwen/Qwen3-Next-80B-A3B-Instruct-FP8",
+      "canonicalId": "togetherai/Qwen/Qwen3-Next-80B-A3B-Instruct-FP8",
       "name": "Qwen3 Next 80B A3b Instruct Fp8",
       "originProvider": "qwen",
       "inputs": [
@@ -112947,9 +112947,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen3-Next-80B-A3B-Thinking",
-      "canonicalId": "together/Qwen/Qwen3-Next-80B-A3B-Thinking",
+      "canonicalId": "togetherai/Qwen/Qwen3-Next-80B-A3B-Thinking",
       "name": "Qwen3 Next 80B A3b Thinking",
       "originProvider": "qwen",
       "inputs": [
@@ -112990,9 +112990,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen3-TTS-12Hz-1.7B",
-      "canonicalId": "together/Qwen/Qwen3-TTS-12Hz-1.7B",
+      "canonicalId": "togetherai/Qwen/Qwen3-TTS-12Hz-1.7B",
       "name": "Qwen3 TTS 12Hz 1.7B",
       "originProvider": "qwen",
       "inputs": [
@@ -113033,9 +113033,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen3-VL-235B-A22B-Instruct-FP8",
-      "canonicalId": "together/Qwen/Qwen3-VL-235B-A22B-Instruct-FP8",
+      "canonicalId": "togetherai/Qwen/Qwen3-VL-235B-A22B-Instruct-FP8",
       "name": "Qwen3-VL-235B-A22B-Instruct-FP8",
       "originProvider": "qwen",
       "inputs": [
@@ -113078,9 +113078,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen3-VL-32B-Instruct",
-      "canonicalId": "together/Qwen/Qwen3-VL-32B-Instruct",
+      "canonicalId": "togetherai/Qwen/Qwen3-VL-32B-Instruct",
       "name": "Qwen3-VL-32B-Instruct",
       "originProvider": "qwen",
       "inputs": [
@@ -113123,9 +113123,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen3-VL-8B-Instruct",
-      "canonicalId": "together/Qwen/Qwen3-VL-8B-Instruct",
+      "canonicalId": "togetherai/Qwen/Qwen3-VL-8B-Instruct",
       "name": "Qwen3-VL-8B-Instruct",
       "originProvider": "qwen",
       "inputs": [
@@ -113168,9 +113168,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen3.5-122B-A10B-FP8",
-      "canonicalId": "together/Qwen/Qwen3.5-122B-A10B-FP8",
+      "canonicalId": "togetherai/Qwen/Qwen3.5-122B-A10B-FP8",
       "name": "Qwen3.5 122B A10b Fp8",
       "originProvider": "qwen",
       "inputs": [
@@ -113211,9 +113211,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen3.5-2B-Lora",
-      "canonicalId": "together/Qwen/Qwen3.5-2B-Lora",
+      "canonicalId": "togetherai/Qwen/Qwen3.5-2B-Lora",
       "name": "Qwen3.5 2B Lora",
       "originProvider": "qwen",
       "inputs": [
@@ -113254,9 +113254,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen3.5-35B-A3B",
-      "canonicalId": "together/Qwen/Qwen3.5-35B-A3B",
+      "canonicalId": "togetherai/Qwen/Qwen3.5-35B-A3B",
       "name": "Qwen3.5 35B A3b",
       "originProvider": "qwen",
       "inputs": [
@@ -113304,9 +113304,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen3.5-35B-A3B-Lora",
-      "canonicalId": "together/Qwen/Qwen3.5-35B-A3B-Lora",
+      "canonicalId": "togetherai/Qwen/Qwen3.5-35B-A3B-Lora",
       "name": "Qwen3.5 35B A3B Lora",
       "originProvider": "qwen",
       "inputs": [
@@ -113347,9 +113347,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen3.5-397B-A17B",
-      "canonicalId": "together/Qwen/Qwen3.5-397B-A17B",
+      "canonicalId": "togetherai/Qwen/Qwen3.5-397B-A17B",
       "name": "Qwen3.5 397B A17b",
       "originProvider": "qwen",
       "inputs": [
@@ -113390,9 +113390,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen3.5-9B",
-      "canonicalId": "together/Qwen/Qwen3.5-9B",
+      "canonicalId": "togetherai/Qwen/Qwen3.5-9B",
       "name": "Qwen3.5 9B FP8",
       "originProvider": "qwen",
       "inputs": [
@@ -113440,9 +113440,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen3.5-9B-FP8",
-      "canonicalId": "together/Qwen/Qwen3.5-9B-FP8",
+      "canonicalId": "togetherai/Qwen/Qwen3.5-9B-FP8",
       "name": "Qwen3.5 9B Fp8",
       "originProvider": "qwen",
       "inputs": [
@@ -113483,9 +113483,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen3.6-35B-A3B-FP8",
-      "canonicalId": "together/Qwen/Qwen3.6-35B-A3B-FP8",
+      "canonicalId": "togetherai/Qwen/Qwen3.6-35B-A3B-FP8",
       "name": "Qwen3.6 35B A3b Fp8",
       "originProvider": "qwen",
       "inputs": [
@@ -113526,9 +113526,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen3.6-35B-A3B-Lora",
-      "canonicalId": "together/Qwen/Qwen3.6-35B-A3B-Lora",
+      "canonicalId": "togetherai/Qwen/Qwen3.6-35B-A3B-Lora",
       "name": "Qwen3.6 35B A3B Lora",
       "originProvider": "qwen",
       "inputs": [
@@ -113569,9 +113569,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen3.6-Plus",
-      "canonicalId": "together/Qwen/Qwen3.6-Plus",
+      "canonicalId": "togetherai/Qwen/Qwen3.6-Plus",
       "name": "Qwen3.6 Plus",
       "originProvider": "qwen",
       "inputs": [
@@ -113617,9 +113617,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen3.7-Max",
-      "canonicalId": "together/Qwen/Qwen3.7-Max",
+      "canonicalId": "togetherai/Qwen/Qwen3.7-Max",
       "name": "Qwen3.7 Max",
       "originProvider": "qwen",
       "inputs": [
@@ -113660,9 +113660,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen3.7-Plus",
-      "canonicalId": "together/Qwen/Qwen3.7-Plus",
+      "canonicalId": "togetherai/Qwen/Qwen3.7-Plus",
       "name": "Qwen3.7 Plus",
       "originProvider": "qwen",
       "inputs": [
@@ -113703,9 +113703,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen3.8-Flash",
-      "canonicalId": "together/Qwen/Qwen3.8-Flash",
+      "canonicalId": "togetherai/Qwen/Qwen3.8-Flash",
       "name": "Qwen3.8 Flash",
       "originProvider": "qwen",
       "inputs": [
@@ -113746,9 +113746,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/Qwen4-Max",
-      "canonicalId": "together/Qwen/Qwen4-Max",
+      "canonicalId": "togetherai/Qwen/Qwen4-Max",
       "name": "Qwen4 Max",
       "originProvider": "qwen",
       "inputs": [
@@ -113796,9 +113796,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Qwen/QwQ-32B",
-      "canonicalId": "together/Qwen/QwQ-32B",
+      "canonicalId": "togetherai/Qwen/QwQ-32B",
       "name": "Qwen QwQ-32B",
       "originProvider": "qwen",
       "inputs": [
@@ -113844,9 +113844,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "reflection/Beam-1.0-501B-A23B",
-      "canonicalId": "together/reflection/Beam-1.0-501B-A23B",
+      "canonicalId": "togetherai/reflection/Beam-1.0-501B-A23B",
       "name": "Beam 1.0 501B A23B",
       "originProvider": "reflection",
       "inputs": [
@@ -113887,9 +113887,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "ricursive-ai/Ripple-65B-Preview",
-      "canonicalId": "together/ricursive-ai/Ripple-65B-Preview",
+      "canonicalId": "togetherai/ricursive-ai/Ripple-65B-Preview",
       "name": "Ripple 65B Preview",
       "originProvider": "ricursive",
       "inputs": [
@@ -113930,9 +113930,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "rime-labs/rime-arcana-v2",
-      "canonicalId": "together/rime-labs/rime-arcana-v2",
+      "canonicalId": "togetherai/rime-labs/rime-arcana-v2",
       "name": "Rime Labs Arcana v2",
       "originProvider": "rime labs",
       "inputs": [
@@ -113973,9 +113973,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "rime-labs/rime-arcana-v3",
-      "canonicalId": "together/rime-labs/rime-arcana-v3",
+      "canonicalId": "togetherai/rime-labs/rime-arcana-v3",
       "name": "Rime Labs Arcana v3",
       "originProvider": "rime labs",
       "inputs": [
@@ -114016,9 +114016,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "rime-labs/rime-arcana-v3-turbo",
-      "canonicalId": "together/rime-labs/rime-arcana-v3-turbo",
+      "canonicalId": "togetherai/rime-labs/rime-arcana-v3-turbo",
       "name": "Rime Labs Arcana v3 Turbo",
       "originProvider": "rime labs",
       "inputs": [
@@ -114059,9 +114059,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "rime-labs/rime-mist-v2",
-      "canonicalId": "together/rime-labs/rime-mist-v2",
+      "canonicalId": "togetherai/rime-labs/rime-mist-v2",
       "name": "Rime Labs Mist v2",
       "originProvider": "rime labs",
       "inputs": [
@@ -114102,9 +114102,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "rime-labs/rime-mist-v3",
-      "canonicalId": "together/rime-labs/rime-mist-v3",
+      "canonicalId": "togetherai/rime-labs/rime-mist-v3",
       "name": "Rime Labs Mist v3",
       "originProvider": "rime labs",
       "inputs": [
@@ -114145,9 +114145,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "rime-labs/rime-mist-v3-omni",
-      "canonicalId": "together/rime-labs/rime-mist-v3-omni",
+      "canonicalId": "togetherai/rime-labs/rime-mist-v3-omni",
       "name": "Rime Labs Mist v3 Omni",
       "originProvider": "rime labs",
       "inputs": [
@@ -114188,9 +114188,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Rundiffusion/Juggernaut-Lightning-Flux",
-      "canonicalId": "together/Rundiffusion/Juggernaut-Lightning-Flux",
+      "canonicalId": "togetherai/Rundiffusion/Juggernaut-Lightning-Flux",
       "name": "Juggernaut Lightning Flux by RunDiffusion",
       "originProvider": "rundiffusion",
       "inputs": [
@@ -114251,9 +114251,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "RunDiffusion/Juggernaut-pro-flux",
-      "canonicalId": "together/RunDiffusion/Juggernaut-pro-flux",
+      "canonicalId": "togetherai/RunDiffusion/Juggernaut-pro-flux",
       "name": "Juggernaut Pro Flux by RunDiffusion 1.0.0",
       "originProvider": "rundiffusion",
       "inputs": [
@@ -114314,9 +114314,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Salesforce/Llama-Rank-V1",
-      "canonicalId": "together/Salesforce/Llama-Rank-V1",
+      "canonicalId": "togetherai/Salesforce/Llama-Rank-V1",
       "name": "Salesforce Llama Rank V1 (8B)",
       "originProvider": "salesforce",
       "inputs": [
@@ -114356,9 +114356,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "sarvamai/sarvam-m",
-      "canonicalId": "together/sarvamai/sarvam-m",
+      "canonicalId": "togetherai/sarvamai/sarvam-m",
       "name": "Sarvam M",
       "originProvider": "sarvamai",
       "inputs": [
@@ -114404,9 +114404,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "stabilityai/stable-diffusion-xl-base-1.0",
-      "canonicalId": "together/stabilityai/stable-diffusion-xl-base-1.0",
+      "canonicalId": "togetherai/stabilityai/stable-diffusion-xl-base-1.0",
       "name": "SD XL",
       "originProvider": "stabilityai",
       "inputs": [
@@ -114467,9 +114467,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "tencent/Hy4",
-      "canonicalId": "together/tencent/Hy4",
+      "canonicalId": "togetherai/tencent/Hy4",
       "name": "Tencent Hy4",
       "originProvider": "tencent",
       "inputs": [
@@ -114517,9 +114517,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "thinkingmachines/Inkling",
-      "canonicalId": "together/thinkingmachines/Inkling",
+      "canonicalId": "togetherai/thinkingmachines/Inkling",
       "name": "Inkling FP4",
       "originProvider": "thinking machines",
       "inputs": [
@@ -114567,9 +114567,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "thinkingmachines/Inkling-2-Small",
-      "canonicalId": "together/thinkingmachines/Inkling-2-Small",
+      "canonicalId": "togetherai/thinkingmachines/Inkling-2-Small",
       "name": "Inkling 2 Small",
       "originProvider": "thinking machines",
       "inputs": [
@@ -114617,9 +114617,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "together/Tev1-4B-experimental",
-      "canonicalId": "together/together/Tev1-4B-experimental",
+      "canonicalId": "togetherai/together/Tev1-4B-experimental",
       "name": "Tev1 4B Experimental",
       "originProvider": "together ai",
       "inputs": [
@@ -114660,9 +114660,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "togethercomputer/EssentialAI-RNJ-1-Instruct",
-      "canonicalId": "together/togethercomputer/EssentialAI-RNJ-1-Instruct",
+      "canonicalId": "togetherai/togethercomputer/EssentialAI-RNJ-1-Instruct",
       "name": "EssentialAI Rnj-1 Instruct",
       "originProvider": "essential ai",
       "inputs": [
@@ -114703,9 +114703,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "togethercomputer/meta-llama-3.1-8B-Instruct-AWQ-INT4",
-      "canonicalId": "together/togethercomputer/meta-llama-3.1-8B-Instruct-AWQ-INT4",
+      "canonicalId": "togetherai/togethercomputer/meta-llama-3.1-8B-Instruct-AWQ-INT4",
       "name": "Meta Llama 3.1 8B Instruct Awq Int4",
       "originProvider": "meta",
       "inputs": [
@@ -114746,9 +114746,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "vidu/vidu-q1",
-      "canonicalId": "together/vidu/vidu-q1",
+      "canonicalId": "togetherai/vidu/vidu-q1",
       "name": "Vidu Q1",
       "originProvider": "vidu",
       "inputs": [
@@ -114804,9 +114804,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "vidu/vidu-q3",
-      "canonicalId": "together/vidu/vidu-q3",
+      "canonicalId": "togetherai/vidu/vidu-q3",
       "name": "Vidu Q3",
       "originProvider": "vidu",
       "inputs": [
@@ -114862,9 +114862,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "vidu/vidu-q3-turbo",
-      "canonicalId": "together/vidu/vidu-q3-turbo",
+      "canonicalId": "togetherai/vidu/vidu-q3-turbo",
       "name": "Vidu Q3 Turbo",
       "originProvider": "vidu",
       "inputs": [
@@ -114920,9 +114920,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Wan-AI/Wan2.6-image",
-      "canonicalId": "together/Wan-AI/Wan2.6-image",
+      "canonicalId": "togetherai/Wan-AI/Wan2.6-image",
       "name": "Wan 2.6 Image",
       "originProvider": "wan-ai",
       "inputs": [
@@ -114983,9 +114983,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Wan-AI/wan2.7-i2v",
-      "canonicalId": "together/Wan-AI/wan2.7-i2v",
+      "canonicalId": "togetherai/Wan-AI/wan2.7-i2v",
       "name": "Wan 2.7 I2V",
       "originProvider": "wan-ai",
       "inputs": [
@@ -115041,9 +115041,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Wan-AI/wan2.7-r2v",
-      "canonicalId": "together/Wan-AI/wan2.7-r2v",
+      "canonicalId": "togetherai/Wan-AI/wan2.7-r2v",
       "name": "Wan 2.7 R2V",
       "originProvider": "wan-ai",
       "inputs": [
@@ -115099,9 +115099,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "Wan-AI/wan2.7-t2v",
-      "canonicalId": "together/Wan-AI/wan2.7-t2v",
+      "canonicalId": "togetherai/Wan-AI/wan2.7-t2v",
       "name": "Wan 2.7 T2V",
       "originProvider": "wan-ai",
       "inputs": [
@@ -115157,9 +115157,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "zai-org/GLM-4.5-Air-FP8",
-      "canonicalId": "together/zai-org/GLM-4.5-Air-FP8",
+      "canonicalId": "togetherai/zai-org/GLM-4.5-Air-FP8",
       "name": "Glm 4.5 Air Fp8",
       "originProvider": "zai org",
       "inputs": [
@@ -115200,9 +115200,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "zai-org/GLM-4.5V",
-      "canonicalId": "together/zai-org/GLM-4.5V",
+      "canonicalId": "togetherai/zai-org/GLM-4.5V",
       "name": "GLM 4.5V",
       "originProvider": "zai org",
       "inputs": [
@@ -115250,9 +115250,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "zai-org/GLM-4.6",
-      "canonicalId": "together/zai-org/GLM-4.6",
+      "canonicalId": "togetherai/zai-org/GLM-4.6",
       "name": "GLM 4.6 Fp8",
       "originProvider": "zai org",
       "inputs": [
@@ -115298,9 +115298,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "zai-org/GLM-4.7",
-      "canonicalId": "together/zai-org/GLM-4.7",
+      "canonicalId": "togetherai/zai-org/GLM-4.7",
       "name": "GLM 4.7 FP8",
       "originProvider": "zai org",
       "inputs": [
@@ -115341,9 +115341,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "zai-org/GLM-4.7-fp4",
-      "canonicalId": "together/zai-org/GLM-4.7-fp4",
+      "canonicalId": "togetherai/zai-org/GLM-4.7-fp4",
       "name": "GLM 4.7 FP4",
       "originProvider": "zai org",
       "inputs": [
@@ -115384,9 +115384,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "zai-org/GLM-4.7-FP8",
-      "canonicalId": "together/zai-org/GLM-4.7-FP8",
+      "canonicalId": "togetherai/zai-org/GLM-4.7-FP8",
       "name": "Glm 4.7 Fp8",
       "originProvider": "zai org",
       "inputs": [
@@ -115427,9 +115427,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "zai-org/GLM-5",
-      "canonicalId": "together/zai-org/GLM-5",
+      "canonicalId": "togetherai/zai-org/GLM-5",
       "name": "GLM 5 Fp4",
       "originProvider": "zai org",
       "inputs": [
@@ -115470,9 +115470,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "zai-org/GLM-5-FP4",
-      "canonicalId": "together/zai-org/GLM-5-FP4",
+      "canonicalId": "togetherai/zai-org/GLM-5-FP4",
       "name": "GLM 5 Fp4",
       "originProvider": "zai org",
       "inputs": [
@@ -115513,9 +115513,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "zai-org/GLM-5.1",
-      "canonicalId": "together/zai-org/GLM-5.1",
+      "canonicalId": "togetherai/zai-org/GLM-5.1",
       "name": "GLM 5.1 FP4",
       "originProvider": "zai org",
       "inputs": [
@@ -115556,9 +115556,9 @@
       "isDeprecated": true
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "zai-org/GLM-5.2",
-      "canonicalId": "together/zai-org/GLM-5.2",
+      "canonicalId": "togetherai/zai-org/GLM-5.2",
       "name": "GLM 5.2",
       "originProvider": "zai org",
       "inputs": [
@@ -115604,9 +115604,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "zai-org/GLM-5.2-FP8",
-      "canonicalId": "together/zai-org/GLM-5.2-FP8",
+      "canonicalId": "togetherai/zai-org/GLM-5.2-FP8",
       "name": "GLM 5.2 FP8",
       "originProvider": "zai org",
       "inputs": [
@@ -115647,9 +115647,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "zai-org/GLM-5.2-FP8-Lora",
-      "canonicalId": "together/zai-org/GLM-5.2-FP8-Lora",
+      "canonicalId": "togetherai/zai-org/GLM-5.2-FP8-Lora",
       "name": "GLM 5.2 FP8 Lora",
       "originProvider": "zai org",
       "inputs": [
@@ -115690,9 +115690,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "zai-org/GLM-5.3",
-      "canonicalId": "together/zai-org/GLM-5.3",
+      "canonicalId": "togetherai/zai-org/GLM-5.3",
       "name": "GLM 5.3",
       "originProvider": "zai-org",
       "inputs": [
@@ -115738,9 +115738,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "zai-org/GLM-5.3-Flash",
-      "canonicalId": "together/zai-org/GLM-5.3-Flash",
+      "canonicalId": "togetherai/zai-org/GLM-5.3-Flash",
       "name": "GLM 5.3 Flash",
       "originProvider": "zai-org",
       "inputs": [
@@ -115788,9 +115788,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "zai-org/GLM-5.3-FP8",
-      "canonicalId": "together/zai-org/GLM-5.3-FP8",
+      "canonicalId": "togetherai/zai-org/GLM-5.3-FP8",
       "name": "GLM 5.3 FP8",
       "originProvider": "zai org",
       "inputs": [
@@ -115831,9 +115831,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "zai-org/GLM-5.3-FP8-Lora",
-      "canonicalId": "together/zai-org/GLM-5.3-FP8-Lora",
+      "canonicalId": "togetherai/zai-org/GLM-5.3-FP8-Lora",
       "name": "GLM 5.3 FP8 Lora",
       "originProvider": "zai org",
       "inputs": [
@@ -115874,9 +115874,9 @@
       "isDeprecated": false
     },
     {
-      "providerId": "together",
+      "providerId": "togetherai",
       "id": "zai-org/GLM-OCR",
-      "canonicalId": "together/zai-org/GLM-OCR",
+      "canonicalId": "togetherai/zai-org/GLM-OCR",
       "name": "GLM OCR",
       "originProvider": "zai org",
       "inputs": [

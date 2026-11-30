@@ -127,9 +127,9 @@ export async function getFireworksCatalog(): Promise<CatalogModel[]> {
     }
 
     const catalogModel: CatalogModel = {
-      providerId: "fireworks",
+      providerId: "fireworks-ai",
       id: modelId,
-      canonicalId: `fireworks/${modelId}`,
+      canonicalId: `fireworks-ai/${modelId}`,
       name: cleanDisplayName(slug),
       originProvider: extractOriginProvider(slug, lite?.litellm_provider),
       inputs,
