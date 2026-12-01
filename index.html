@@ -229,6 +229,7 @@
     .cap-badge.tts { background: #451a30; border-color: #9d174d; color: #f472b6; }
     .cap-badge.stt { background: #1c2e3d; border-color: #0284c7; color: #38bdf8; }
     .cap-badge.search { background: #1b3838; border-color: #0d9488; color: #5eead4; }
+    .cap-badge.realtime { background: #18333b; border-color: #0e7490; color: #67e8f9; }
 
     /* Pagination */
     .pagination-bar {
@@ -368,6 +369,7 @@
       <div class="pill" data-filter="video">🎬 Video Gen</div>
       <div class="pill" data-filter="tts">🔊 TTS</div>
       <div class="pill" data-filter="whisper">🎙️ STT</div>
+      <div class="pill" data-filter="realtime">⚡ Realtime</div>
     </div>
 
     <div class="table-card">
@@ -480,6 +482,7 @@
         if (currentFilter === 'video' && !m.outputs?.includes('video')) return false;
         if (currentFilter === 'tts' && !m.outputs?.includes('audio')) return false;
         if (currentFilter === 'whisper' && !m.inputs?.includes('audio')) return false;
+        if (currentFilter === 'realtime' && !m.capabilities?.realtime) return false;
 
         // Search text
         if (search) {
@@ -532,8 +535,9 @@
         const badges = [];
         if (m.outputs?.includes('video')) badges.push(`<span class="cap-badge video">🎬 Video Gen</span>`);
         if (m.outputs?.includes('image')) badges.push(`<span class="cap-badge image">🎨 Image Gen</span>`);
-        if (m.outputs?.includes('audio')) badges.push(`<span class="cap-badge tts">🔊 TTS</span>`);
-        if (m.inputs?.includes('audio')) badges.push(`<span class="cap-badge stt">🎙️ STT</span>`);
+        if (m.outputs?.includes('audio') && !m.capabilities?.realtime) badges.push(`<span class="cap-badge tts">🔊 TTS</span>`);
+        if (m.inputs?.includes('audio') && !m.capabilities?.realtime) badges.push(`<span class="cap-badge stt">🎙️ STT</span>`);
+        if (m.capabilities?.realtime) badges.push(`<span class="cap-badge realtime">⚡ Realtime</span>`);
         if (m.capabilities?.vision) badges.push(`<span class="cap-badge vision">👁 Vision</span>`);
         if (m.capabilities?.reasoning?.supported) {
           const levels = m.capabilities.reasoning.effortLevels ? ` (${m.capabilities.reasoning.effortLevels.join('/')})` : '';

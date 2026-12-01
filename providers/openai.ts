@@ -77,6 +77,23 @@ export const OPENAI_TTS_OPTIONS: TtsOptions = {
   speeds: { min: 0.25, max: 4.0 },
 };
 
+const KNOWN_MODALITIES: ReadonlySet<string> = new Set([
+  "text",
+  "image",
+  "audio",
+  "video",
+  "file",
+  "embedding",
+]);
+
+function getKnownModalities(modalities: string[] | undefined): Modality[] {
+  return (
+    modalities?.filter((modality): modality is Modality =>
+      KNOWN_MODALITIES.has(modality),
+    ) ?? []
+  );
+}
+
 // utils -------------------------------------
 export function isCanonicalOpenAiModel(id: string): boolean {
   // Exclude dated snapshots: e.g. -2024-05-13, -2024-08-06, -0613, -0314, -0125, -1106
@@ -141,7 +158,10 @@ export async function getOpenAiCatalog(): Promise<CatalogModel[]> {
     const isEmbedding = mode === "embedding";
     const isRealtime = mode === "realtime";
 
-    const isVision = Boolean(lite?.supports_vision);
+    const isVision = Boolean(
+      lite?.supports_vision ||
+        (isRealtime && lite?.supported_modalities?.includes("image")),
+    );
     const isReasoning = Boolean(lite?.supports_reasoning);
     const hasTools = Boolean(
       lite?.supports_function_calling ?? (!isImage && !isTts && !isEmbedding),
@@ -149,11 +169,18 @@ export async function getOpenAiCatalog(): Promise<CatalogModel[]> {
     const hasFileInput = Boolean(lite?.supports_pdf_input);
 
     // Build inputs and outputs directly from metadata
-    const inputs: Modality[] = ["text"];
-    const outputs: Modality[] = ["text"];
+    const inputs: Modality[] = isRealtime
+      ? getKnownModalities(lite?.supported_modalities)
+      : ["text"];
+    const outputs: Modality[] = isRealtime
+      ? getKnownModalities(lite?.supported_output_modalities)
+      : ["text"];
 
-    if (isVision) inputs.push("image");
-    if (hasFileInput) inputs.push("file");
+    if (inputs.length === 0) inputs.push("text");
+    if (outputs.length === 0) outputs.push("text");
+
+    if (isVision && !inputs.includes("image")) inputs.push("image");
+    if (hasFileInput && !inputs.includes("file")) inputs.push("file");
 
     if (isWhisper) {
       inputs.length = 0;
@@ -179,6 +206,7 @@ export async function getOpenAiCatalog(): Promise<CatalogModel[]> {
     if (isEmbedding) tags.push("embedding");
     if (isReasoning) tags.push("reasoning");
     if (isVision) tags.push("vision");
+    if (isRealtime) tags.push("realtime");
     if (!isImage && !isTts && !isEmbedding && !isWhisper) tags.push("chat");
 
     const catalogModel: CatalogModel = {
