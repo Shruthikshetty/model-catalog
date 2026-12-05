@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T06:52:36.671Z",
-  "totalModels": 3069,
+  "updatedAt": "2026-12-05T07:08:46.849Z",
+  "totalModels": 3068,
   "models": [
     {
       "providerId": "alibaba",
@@ -15295,7 +15295,29 @@
           "defaultState": "disabled"
         }
       },
-      "imageOptions": null,
+      "imageOptions": {
+        "sizes": [],
+        "aspectRatios": [
+          "1:1",
+          "1:4",
+          "1:8",
+          "2:3",
+          "3:2",
+          "3:4",
+          "4:1",
+          "4:3",
+          "4:5",
+          "5:4",
+          "8:1",
+          "9:16",
+          "16:9",
+          "21:9"
+        ],
+        "qualities": null,
+        "styles": null,
+        "supportsSeed": false,
+        "providerParamKey": "google"
+      },
       "ttsOptions": null,
       "videoOptions": null,
       "contextLength": 32768,
@@ -15633,7 +15655,29 @@
           "defaultState": "disabled"
         }
       },
-      "imageOptions": null,
+      "imageOptions": {
+        "sizes": [],
+        "aspectRatios": [
+          "1:1",
+          "1:4",
+          "1:8",
+          "2:3",
+          "3:2",
+          "3:4",
+          "4:1",
+          "4:3",
+          "4:5",
+          "5:4",
+          "8:1",
+          "9:16",
+          "16:9",
+          "21:9"
+        ],
+        "qualities": null,
+        "styles": null,
+        "supportsSeed": false,
+        "providerParamKey": "google"
+      },
       "ttsOptions": null,
       "videoOptions": null,
       "contextLength": 131072,
@@ -15677,7 +15721,29 @@
           "defaultState": "disabled"
         }
       },
-      "imageOptions": null,
+      "imageOptions": {
+        "sizes": [],
+        "aspectRatios": [
+          "1:1",
+          "1:4",
+          "1:8",
+          "2:3",
+          "3:2",
+          "3:4",
+          "4:1",
+          "4:3",
+          "4:5",
+          "5:4",
+          "8:1",
+          "9:16",
+          "16:9",
+          "21:9"
+        ],
+        "qualities": null,
+        "styles": null,
+        "supportsSeed": false,
+        "providerParamKey": "google"
+      },
       "ttsOptions": null,
       "videoOptions": null,
       "contextLength": 131072,
@@ -15721,7 +15787,29 @@
           "defaultState": "disabled"
         }
       },
-      "imageOptions": null,
+      "imageOptions": {
+        "sizes": [],
+        "aspectRatios": [
+          "1:1",
+          "1:4",
+          "1:8",
+          "2:3",
+          "3:2",
+          "3:4",
+          "4:1",
+          "4:3",
+          "4:5",
+          "5:4",
+          "8:1",
+          "9:16",
+          "16:9",
+          "21:9"
+        ],
+        "qualities": null,
+        "styles": null,
+        "supportsSeed": false,
+        "providerParamKey": "google"
+      },
       "ttsOptions": null,
       "videoOptions": null,
       "contextLength": 65536,
@@ -15765,7 +15853,29 @@
           "defaultState": "disabled"
         }
       },
-      "imageOptions": null,
+      "imageOptions": {
+        "sizes": [],
+        "aspectRatios": [
+          "1:1",
+          "1:4",
+          "1:8",
+          "2:3",
+          "3:2",
+          "3:4",
+          "4:1",
+          "4:3",
+          "4:5",
+          "5:4",
+          "8:1",
+          "9:16",
+          "16:9",
+          "21:9"
+        ],
+        "qualities": null,
+        "styles": null,
+        "supportsSeed": false,
+        "providerParamKey": "google"
+      },
       "ttsOptions": null,
       "videoOptions": null,
       "contextLength": 65536,
@@ -15865,7 +15975,29 @@
           "defaultState": "disabled"
         }
       },
-      "imageOptions": null,
+      "imageOptions": {
+        "sizes": [],
+        "aspectRatios": [
+          "1:1",
+          "1:4",
+          "1:8",
+          "2:3",
+          "3:2",
+          "3:4",
+          "4:1",
+          "4:3",
+          "4:5",
+          "5:4",
+          "8:1",
+          "9:16",
+          "16:9",
+          "21:9"
+        ],
+        "qualities": null,
+        "styles": null,
+        "supportsSeed": false,
+        "providerParamKey": "google"
+      },
       "ttsOptions": null,
       "videoOptions": null,
       "contextLength": 65536,
@@ -19449,7 +19581,7 @@
       "imageOptions": null,
       "ttsOptions": null,
       "videoOptions": null,
-      "contextLength": 1048576,
+      "contextLength": 262144,
       "maxOutputTokens": null,
       "description": null,
       "tags": [
@@ -20706,6 +20838,48 @@
     },
     {
       "providerId": "huggingface",
+      "id": "Qwen/Qwen3-Coder-480B-A35B-Instruct",
+      "canonicalId": "huggingface/Qwen/Qwen3-Coder-480B-A35B-Instruct",
+      "name": "Qwen3 Coder 480B A35B Instruct",
+      "originProvider": "qwen",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 262144,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
       "id": "Qwen/Qwen3-Next-80B-A3B-Instruct",
       "canonicalId": "huggingface/Qwen/Qwen3-Next-80B-A3B-Instruct",
       "name": "Qwen3 Next 80B A3B Instruct",
@@ -21056,50 +21230,6 @@
     },
     {
       "providerId": "huggingface",
-      "id": "Qwen/Qwen3.6-35B-A3B",
-      "canonicalId": "huggingface/Qwen/Qwen3.6-35B-A3B",
-      "name": "Qwen3.6 35B A3B",
-      "originProvider": "qwen",
-      "inputs": [
-        "text",
-        "image"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "capabilities": {
-        "vision": true,
-        "functionCalling": true,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": false,
-        "fileInput": false,
-        "supportsStreaming": true,
-        "supportsSystemPrompt": true,
-        "reasoning": {
-          "supported": false,
-          "type": null,
-          "effortLevels": null,
-          "budgetTokens": null,
-          "canToggleOff": true,
-          "defaultState": "disabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": 262144,
-      "maxOutputTokens": null,
-      "description": null,
-      "tags": [
-        "chat",
-        "vision"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "huggingface",
       "id": "Qwen/Qwen3.8-2.4T-A95B",
       "canonicalId": "huggingface/Qwen/Qwen3.8-2.4T-A95B",
       "name": "Qwen3.8 2.4T A95B",
@@ -21176,50 +21306,6 @@
       "ttsOptions": null,
       "videoOptions": null,
       "contextLength": 65536,
-      "maxOutputTokens": null,
-      "description": null,
-      "tags": [
-        "chat",
-        "vision"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "huggingface",
-      "id": "Qwen/Qwen3.8-Flash-Next",
-      "canonicalId": "huggingface/Qwen/Qwen3.8-Flash-Next",
-      "name": "Qwen3.8 Flash Next",
-      "originProvider": "qwen",
-      "inputs": [
-        "text",
-        "image"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "capabilities": {
-        "vision": true,
-        "functionCalling": false,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": false,
-        "fileInput": false,
-        "supportsStreaming": true,
-        "supportsSystemPrompt": true,
-        "reasoning": {
-          "supported": false,
-          "type": null,
-          "effortLevels": null,
-          "budgetTokens": null,
-          "canToggleOff": true,
-          "defaultState": "disabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": 262144,
       "maxOutputTokens": null,
       "description": null,
       "tags": [
@@ -108327,21 +108413,11 @@
       "imageOptions": {
         "sizes": [
           "1024x1024",
-          "1024x768",
-          "768x1024",
-          "1280x720",
-          "720x1280"
+          "1344x768",
+          "768x1344"
         ],
-        "aspectRatios": [
-          "1:1",
-          "4:3",
-          "3:4",
-          "16:9",
-          "9:16"
-        ],
-        "qualities": [
-          "standard"
-        ],
+        "aspectRatios": null,
+        "qualities": null,
         "styles": null,
         "supportsSeed": true,
         "providerParamKey": "together"
@@ -108390,21 +108466,11 @@
       "imageOptions": {
         "sizes": [
           "1024x1024",
-          "1024x768",
-          "768x1024",
-          "1280x720",
-          "720x1280"
+          "1344x768",
+          "768x1344"
         ],
-        "aspectRatios": [
-          "1:1",
-          "4:3",
-          "3:4",
-          "16:9",
-          "9:16"
-        ],
-        "qualities": [
-          "standard"
-        ],
+        "aspectRatios": null,
+        "qualities": null,
         "styles": null,
         "supportsSeed": true,
         "providerParamKey": "together"
@@ -108453,21 +108519,11 @@
       "imageOptions": {
         "sizes": [
           "1024x1024",
-          "1024x768",
-          "768x1024",
-          "1280x720",
-          "720x1280"
+          "1344x768",
+          "768x1344"
         ],
-        "aspectRatios": [
-          "1:1",
-          "4:3",
-          "3:4",
-          "16:9",
-          "9:16"
-        ],
-        "qualities": [
-          "standard"
-        ],
+        "aspectRatios": null,
+        "qualities": null,
         "styles": null,
         "supportsSeed": true,
         "providerParamKey": "together"
@@ -108516,21 +108572,11 @@
       "imageOptions": {
         "sizes": [
           "1024x1024",
-          "1024x768",
-          "768x1024",
-          "1280x720",
-          "720x1280"
+          "1344x768",
+          "768x1344"
         ],
-        "aspectRatios": [
-          "1:1",
-          "4:3",
-          "3:4",
-          "16:9",
-          "9:16"
-        ],
-        "qualities": [
-          "standard"
-        ],
+        "aspectRatios": null,
+        "qualities": null,
         "styles": null,
         "supportsSeed": true,
         "providerParamKey": "together"
@@ -108579,21 +108625,11 @@
       "imageOptions": {
         "sizes": [
           "1024x1024",
-          "1024x768",
-          "768x1024",
-          "1280x720",
-          "720x1280"
+          "1344x768",
+          "768x1344"
         ],
-        "aspectRatios": [
-          "1:1",
-          "4:3",
-          "3:4",
-          "16:9",
-          "9:16"
-        ],
-        "qualities": [
-          "standard"
-        ],
+        "aspectRatios": null,
+        "qualities": null,
         "styles": null,
         "supportsSeed": true,
         "providerParamKey": "together"
@@ -108642,21 +108678,11 @@
       "imageOptions": {
         "sizes": [
           "1024x1024",
-          "1024x768",
-          "768x1024",
-          "1280x720",
-          "720x1280"
+          "1344x768",
+          "768x1344"
         ],
-        "aspectRatios": [
-          "1:1",
-          "4:3",
-          "3:4",
-          "16:9",
-          "9:16"
-        ],
-        "qualities": [
-          "standard"
-        ],
+        "aspectRatios": null,
+        "qualities": null,
         "styles": null,
         "supportsSeed": true,
         "providerParamKey": "together"
@@ -108705,21 +108731,11 @@
       "imageOptions": {
         "sizes": [
           "1024x1024",
-          "1024x768",
-          "768x1024",
-          "1280x720",
-          "720x1280"
+          "1344x768",
+          "768x1344"
         ],
-        "aspectRatios": [
-          "1:1",
-          "4:3",
-          "3:4",
-          "16:9",
-          "9:16"
-        ],
-        "qualities": [
-          "standard"
-        ],
+        "aspectRatios": null,
+        "qualities": null,
         "styles": null,
         "supportsSeed": true,
         "providerParamKey": "together"
@@ -108768,21 +108784,11 @@
       "imageOptions": {
         "sizes": [
           "1024x1024",
-          "1024x768",
-          "768x1024",
-          "1280x720",
-          "720x1280"
+          "1344x768",
+          "768x1344"
         ],
-        "aspectRatios": [
-          "1:1",
-          "4:3",
-          "3:4",
-          "16:9",
-          "9:16"
-        ],
-        "qualities": [
-          "standard"
-        ],
+        "aspectRatios": null,
+        "qualities": null,
         "styles": null,
         "supportsSeed": true,
         "providerParamKey": "together"
@@ -108831,21 +108837,11 @@
       "imageOptions": {
         "sizes": [
           "1024x1024",
-          "1024x768",
-          "768x1024",
-          "1280x720",
-          "720x1280"
+          "1344x768",
+          "768x1344"
         ],
-        "aspectRatios": [
-          "1:1",
-          "4:3",
-          "3:4",
-          "16:9",
-          "9:16"
-        ],
-        "qualities": [
-          "standard"
-        ],
+        "aspectRatios": null,
+        "qualities": null,
         "styles": null,
         "supportsSeed": true,
         "providerParamKey": "together"
@@ -109126,21 +109122,11 @@
       "imageOptions": {
         "sizes": [
           "1024x1024",
-          "1024x768",
-          "768x1024",
-          "1280x720",
-          "720x1280"
+          "1344x768",
+          "768x1344"
         ],
-        "aspectRatios": [
-          "1:1",
-          "4:3",
-          "3:4",
-          "16:9",
-          "9:16"
-        ],
-        "qualities": [
-          "standard"
-        ],
+        "aspectRatios": null,
+        "qualities": null,
         "styles": null,
         "supportsSeed": true,
         "providerParamKey": "together"
@@ -110398,21 +110384,11 @@
       "imageOptions": {
         "sizes": [
           "1024x1024",
-          "1024x768",
-          "768x1024",
-          "1280x720",
-          "720x1280"
+          "1344x768",
+          "768x1344"
         ],
-        "aspectRatios": [
-          "1:1",
-          "4:3",
-          "3:4",
-          "16:9",
-          "9:16"
-        ],
-        "qualities": [
-          "standard"
-        ],
+        "aspectRatios": null,
+        "qualities": null,
         "styles": null,
         "supportsSeed": true,
         "providerParamKey": "together"
@@ -110461,21 +110437,11 @@
       "imageOptions": {
         "sizes": [
           "1024x1024",
-          "1024x768",
-          "768x1024",
-          "1280x720",
-          "720x1280"
+          "1344x768",
+          "768x1344"
         ],
-        "aspectRatios": [
-          "1:1",
-          "4:3",
-          "3:4",
-          "16:9",
-          "9:16"
-        ],
-        "qualities": [
-          "standard"
-        ],
+        "aspectRatios": null,
+        "qualities": null,
         "styles": null,
         "supportsSeed": true,
         "providerParamKey": "together"
@@ -110524,21 +110490,11 @@
       "imageOptions": {
         "sizes": [
           "1024x1024",
-          "1024x768",
-          "768x1024",
-          "1280x720",
-          "720x1280"
+          "1344x768",
+          "768x1344"
         ],
-        "aspectRatios": [
-          "1:1",
-          "4:3",
-          "3:4",
-          "16:9",
-          "9:16"
-        ],
-        "qualities": [
-          "standard"
-        ],
+        "aspectRatios": null,
+        "qualities": null,
         "styles": null,
         "supportsSeed": true,
         "providerParamKey": "together"
@@ -110587,21 +110543,11 @@
       "imageOptions": {
         "sizes": [
           "1024x1024",
-          "1024x768",
-          "768x1024",
-          "1280x720",
-          "720x1280"
+          "1344x768",
+          "768x1344"
         ],
-        "aspectRatios": [
-          "1:1",
-          "4:3",
-          "3:4",
-          "16:9",
-          "9:16"
-        ],
-        "qualities": [
-          "standard"
-        ],
+        "aspectRatios": null,
+        "qualities": null,
         "styles": null,
         "supportsSeed": true,
         "providerParamKey": "together"
@@ -111697,21 +111643,11 @@
       "imageOptions": {
         "sizes": [
           "1024x1024",
-          "1024x768",
-          "768x1024",
-          "1280x720",
-          "720x1280"
+          "1344x768",
+          "768x1344"
         ],
-        "aspectRatios": [
-          "1:1",
-          "4:3",
-          "3:4",
-          "16:9",
-          "9:16"
-        ],
-        "qualities": [
-          "standard"
-        ],
+        "aspectRatios": null,
+        "qualities": null,
         "styles": null,
         "supportsSeed": true,
         "providerParamKey": "together"
@@ -111760,21 +111696,11 @@
       "imageOptions": {
         "sizes": [
           "1024x1024",
-          "1024x768",
-          "768x1024",
-          "1280x720",
-          "720x1280"
+          "1344x768",
+          "768x1344"
         ],
-        "aspectRatios": [
-          "1:1",
-          "4:3",
-          "3:4",
-          "16:9",
-          "9:16"
-        ],
-        "qualities": [
-          "standard"
-        ],
+        "aspectRatios": null,
+        "qualities": null,
         "styles": null,
         "supportsSeed": true,
         "providerParamKey": "together"
@@ -115041,21 +114967,11 @@
       "imageOptions": {
         "sizes": [
           "1024x1024",
-          "1024x768",
-          "768x1024",
-          "1280x720",
-          "720x1280"
+          "1344x768",
+          "768x1344"
         ],
-        "aspectRatios": [
-          "1:1",
-          "4:3",
-          "3:4",
-          "16:9",
-          "9:16"
-        ],
-        "qualities": [
-          "standard"
-        ],
+        "aspectRatios": null,
+        "qualities": null,
         "styles": null,
         "supportsSeed": true,
         "providerParamKey": "together"
@@ -115104,21 +115020,11 @@
       "imageOptions": {
         "sizes": [
           "1024x1024",
-          "1024x768",
-          "768x1024",
-          "1280x720",
-          "720x1280"
+          "1344x768",
+          "768x1344"
         ],
-        "aspectRatios": [
-          "1:1",
-          "4:3",
-          "3:4",
-          "16:9",
-          "9:16"
-        ],
-        "qualities": [
-          "standard"
-        ],
+        "aspectRatios": null,
+        "qualities": null,
         "styles": null,
         "supportsSeed": true,
         "providerParamKey": "together"
@@ -115518,21 +115424,11 @@
       "imageOptions": {
         "sizes": [
           "1024x1024",
-          "1024x768",
-          "768x1024",
-          "1280x720",
-          "720x1280"
+          "1344x768",
+          "768x1344"
         ],
-        "aspectRatios": [
-          "1:1",
-          "4:3",
-          "3:4",
-          "16:9",
-          "9:16"
-        ],
-        "qualities": [
-          "standard"
-        ],
+        "aspectRatios": null,
+        "qualities": null,
         "styles": null,
         "supportsSeed": true,
         "providerParamKey": "together"
@@ -115581,21 +115477,11 @@
       "imageOptions": {
         "sizes": [
           "1024x1024",
-          "1024x768",
-          "768x1024",
-          "1280x720",
-          "720x1280"
+          "1344x768",
+          "768x1344"
         ],
-        "aspectRatios": [
-          "1:1",
-          "4:3",
-          "3:4",
-          "16:9",
-          "9:16"
-        ],
-        "qualities": [
-          "standard"
-        ],
+        "aspectRatios": null,
+        "qualities": null,
         "styles": null,
         "supportsSeed": true,
         "providerParamKey": "together"
@@ -115644,21 +115530,11 @@
       "imageOptions": {
         "sizes": [
           "1024x1024",
-          "1024x768",
-          "768x1024",
-          "1280x720",
-          "720x1280"
+          "1344x768",
+          "768x1344"
         ],
-        "aspectRatios": [
-          "1:1",
-          "4:3",
-          "3:4",
-          "16:9",
-          "9:16"
-        ],
-        "qualities": [
-          "standard"
-        ],
+        "aspectRatios": null,
+        "qualities": null,
         "styles": null,
         "supportsSeed": true,
         "providerParamKey": "together"
@@ -115707,21 +115583,11 @@
       "imageOptions": {
         "sizes": [
           "1024x1024",
-          "1024x768",
-          "768x1024",
-          "1280x720",
-          "720x1280"
+          "1344x768",
+          "768x1344"
         ],
-        "aspectRatios": [
-          "1:1",
-          "4:3",
-          "3:4",
-          "16:9",
-          "9:16"
-        ],
-        "qualities": [
-          "standard"
-        ],
+        "aspectRatios": null,
+        "qualities": null,
         "styles": null,
         "supportsSeed": true,
         "providerParamKey": "together"
@@ -118816,21 +118682,11 @@
       "imageOptions": {
         "sizes": [
           "1024x1024",
-          "1024x768",
-          "768x1024",
-          "1280x720",
-          "720x1280"
+          "1344x768",
+          "768x1344"
         ],
-        "aspectRatios": [
-          "1:1",
-          "4:3",
-          "3:4",
-          "16:9",
-          "9:16"
-        ],
-        "qualities": [
-          "standard"
-        ],
+        "aspectRatios": null,
+        "qualities": null,
         "styles": null,
         "supportsSeed": true,
         "providerParamKey": "together"
@@ -118879,21 +118735,11 @@
       "imageOptions": {
         "sizes": [
           "1024x1024",
-          "1024x768",
-          "768x1024",
-          "1280x720",
-          "720x1280"
+          "1344x768",
+          "768x1344"
         ],
-        "aspectRatios": [
-          "1:1",
-          "4:3",
-          "3:4",
-          "16:9",
-          "9:16"
-        ],
-        "qualities": [
-          "standard"
-        ],
+        "aspectRatios": null,
+        "qualities": null,
         "styles": null,
         "supportsSeed": true,
         "providerParamKey": "together"
@@ -119032,21 +118878,11 @@
       "imageOptions": {
         "sizes": [
           "1024x1024",
-          "1024x768",
-          "768x1024",
-          "1280x720",
-          "720x1280"
+          "1344x768",
+          "768x1344"
         ],
-        "aspectRatios": [
-          "1:1",
-          "4:3",
-          "3:4",
-          "16:9",
-          "9:16"
-        ],
-        "qualities": [
-          "standard"
-        ],
+        "aspectRatios": null,
+        "qualities": null,
         "styles": null,
         "supportsSeed": true,
         "providerParamKey": "together"
@@ -119598,21 +119434,11 @@
       "imageOptions": {
         "sizes": [
           "1024x1024",
-          "1024x768",
-          "768x1024",
-          "1280x720",
-          "720x1280"
+          "1344x768",
+          "768x1344"
         ],
-        "aspectRatios": [
-          "1:1",
-          "4:3",
-          "3:4",
-          "16:9",
-          "9:16"
-        ],
-        "qualities": [
-          "standard"
-        ],
+        "aspectRatios": null,
+        "qualities": null,
         "styles": null,
         "supportsSeed": true,
         "providerParamKey": "together"
@@ -146545,7 +146371,9 @@
           "auto"
         ],
         "qualities": [
-          "standard"
+          "low",
+          "medium",
+          "auto"
         ],
         "styles": null,
         "supportsSeed": true,
@@ -146613,7 +146441,9 @@
           "auto"
         ],
         "qualities": [
-          "standard"
+          "low",
+          "medium",
+          "auto"
         ],
         "styles": null,
         "supportsSeed": true,

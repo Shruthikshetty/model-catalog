@@ -5,7 +5,7 @@ import {
   type TtsOptions,
 } from "../types";
 import { getLiteLlmModelDetails } from "../utils/litellm";
-import { NANO_BANANA_IMAGE_OPTIONS } from "./google-image-options";
+import { NANO_BANANA_IMAGE_OPTIONS } from "../constants/google-image-options";
 
 // types -------------------------------------
 

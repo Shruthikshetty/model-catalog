@@ -7,8 +7,8 @@ import {
   type CatalogModel,
   type Modality,
 } from "../types";
-import { NANO_BANANA_IMAGE_OPTIONS } from "./google-image-options";
-export { NANO_BANANA_IMAGE_OPTIONS } from "./google-image-options";
+import { NANO_BANANA_IMAGE_OPTIONS } from "../constants/google-image-options";
+export { NANO_BANANA_IMAGE_OPTIONS } from "../constants/google-image-options";
 
 // types -------------------------------------
 /**
@@ -94,6 +94,9 @@ export async function getGoogleCatalog(): Promise<CatalogModel[]> {
 
     const mode = lite?.mode ?? "chat";
     const isImage = mode === "image_generation";
+    const isBananaModel =
+      modelId.toLowerCase().includes("banana") ||
+      raw.displayName?.toLowerCase().includes("banana") === true;
     const isEmbedding = mode === "embedding";
     const isRealtime = mode === "realtime";
 
@@ -168,7 +171,7 @@ export async function getGoogleCatalog(): Promise<CatalogModel[]> {
         },
       },
       imageOptions:
-        isImage && modelId.toLowerCase().includes("banana")
+        isImage && isBananaModel
           ? NANO_BANANA_IMAGE_OPTIONS
           : null,
       ttsOptions: null,
