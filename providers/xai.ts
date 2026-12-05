@@ -51,7 +51,7 @@ export const XAI_IMAGE_OPTIONS: ImageOptions = {
     "5:2",
     "auto",
   ],
-  qualities: ["standard"],
+  qualities: ["low", "medium", "auto"],
   styles: null,
   supportsSeed: true,
   providerParamKey: "xai",
