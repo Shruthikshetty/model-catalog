@@ -30,10 +30,27 @@ type XAiModelsResponse = {
 };
 
 // constants ---------------------------------
-// Source: https://docs.x.ai/docs/guides/image-generation
+// Source: https://docs.grok.com/developers/model-capabilities/images/generation
 export const XAI_IMAGE_OPTIONS: ImageOptions = {
-  sizes: ["1024x1024"],
-  aspectRatios: ["1:1", "16:9", "9:16"],
+  sizes: [],
+  aspectRatios: [
+    "1:1",
+    "3:4",
+    "4:3",
+    "9:16",
+    "16:9",
+    "2:3",
+    "3:2",
+    "9:19.5",
+    "19.5:9",
+    "9:20",
+    "20:9",
+    "1:2",
+    "2:1",
+    "21:9",
+    "5:2",
+    "auto",
+  ],
   qualities: ["standard"],
   styles: null,
   supportsSeed: true,

@@ -60,12 +60,11 @@ export const OPENAI_TTS_VOICES: TtsVoice[] = [
 export const OPENAI_TTS_FORMATS = ["mp3", "opus", "aac", "flac", "wav", "pcm"];
 
 // OpenAI image generation options
-// Source: https://platform.openai.com/docs/guides/images/usage
-// API Reference: https://platform.openai.com/docs/api-reference/images/create
+// API Reference: https://developers.openai.com/api/reference/resources/images
 export const OPENAI_IMAGE_OPTIONS: ImageOptions = {
-  sizes: ["1024x1024", "1024x1792", "1792x1024", "512x512", "256x256"],
-  aspectRatios: ["1:1", "9:16", "16:9"],
-  qualities: ["standard", "hd"],
+  sizes: ["auto", "1024x1024", "1536x1024", "1024x1536"],
+  aspectRatios: null,
+  qualities: ["low", "medium" , "high" , "xhigh" , "max" , "auto"],
   styles: ["vivid", "natural"],
   supportsSeed: false,
   providerParamKey: "openai",
