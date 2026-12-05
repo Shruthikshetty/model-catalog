@@ -56,6 +56,7 @@ export type TogetherRawModel = {
 // constants ---------------------------------
 
 // Source: https://docs.together.ai/docs/inference/images/parameters
+//@TODO FIX THIS  issue 
 export const TOGETHER_IMAGE_OPTIONS: ImageOptions = {
   sizes: ["1024x1024", "1024x768", "768x1024", "1280x720", "720x1280"],
   aspectRatios: ["1:1", "4:3", "3:4", "16:9", "9:16"],

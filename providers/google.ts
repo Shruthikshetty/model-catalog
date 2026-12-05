@@ -5,9 +5,10 @@ import { cleanDisplayName } from "../utils/format";
 import {
   CatalogModelSchema,
   type CatalogModel,
-  type ImageOptions,
   type Modality,
 } from "../types";
+import { NANO_BANANA_IMAGE_OPTIONS } from "./google-image-options";
+export { NANO_BANANA_IMAGE_OPTIONS } from "./google-image-options";
 
 // types -------------------------------------
 /**
@@ -35,17 +36,6 @@ type GoogleModelsResponse = {
 };
 
 // constants ---------------------------------
-// Source: https://ai.google.dev/gemini-api/docs/imagen
-// API Reference: https://ai.google.dev/api/predict
-export const GOOGLE_IMAGE_OPTIONS: ImageOptions = {
-  sizes: ["1024x1024"],
-  aspectRatios: ["1:1", "3:4", "4:3", "9:16", "16:9"],
-  qualities: ["standard"],
-  styles: null,
-  supportsSeed: true,
-  providerParamKey: "google",
-};
-
 // Exclude legacy tuning checkpoints or obsolete embeddings if any
 export const EXCLUDED_GOOGLE_PREFIXES = [
   "tunedModels/",
@@ -177,7 +167,10 @@ export async function getGoogleCatalog(): Promise<CatalogModel[]> {
           defaultState: isReasoning ? "enabled" : "disabled",
         },
       },
-      imageOptions: isImage ? GOOGLE_IMAGE_OPTIONS : null,
+      imageOptions:
+        isImage && modelId.toLowerCase().includes("banana")
+          ? NANO_BANANA_IMAGE_OPTIONS
+          : null,
       ttsOptions: null,
       videoOptions: null,
       contextLength:

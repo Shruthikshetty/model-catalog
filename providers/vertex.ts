@@ -5,6 +5,7 @@ import {
   type TtsOptions,
 } from "../types";
 import { getLiteLlmModelDetails } from "../utils/litellm";
+import { NANO_BANANA_IMAGE_OPTIONS } from "./google-image-options";
 
 // types -------------------------------------
 
@@ -173,15 +174,11 @@ export async function getVertexCatalog(): Promise<CatalogModel[]> {
     if (outputs.includes("audio")) tags.push("tts");
 
     let imageOptions: ImageOptions | null = null;
-    if (outputs.includes("image")) {
-      imageOptions = {
-        sizes: ["1024x1024"],
-        aspectRatios: ["1:1", "3:4", "4:3", "9:16", "16:9"],
-        qualities: ["standard"],
-        styles: null,
-        supportsSeed: true,
-        providerParamKey: "google",
-      };
+    if (
+      outputs.includes("image") &&
+      raw.id.toLowerCase().includes("banana")
+    ) {
+      imageOptions = NANO_BANANA_IMAGE_OPTIONS;
     }
 
     let ttsOptions: TtsOptions | null = null;
