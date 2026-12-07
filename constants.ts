@@ -13,6 +13,7 @@ export const URL = {
   VERCEL_MODELS: "https://ai-gateway.vercel.sh/v1/models",
   GROQ_MODELS: "https://api.groq.com/openai/v1/models",
   TOGETHER_MODELS: "https://api.together.ai/v1/models",
+  TOGETHER_VOICES: "https://api.together.ai/v1/voices",
   FIREWORKS_MODELS: "https://api.fireworks.ai/inference/v1/models",
   POE_MODELS: "https://api.poe.com/v1/models",
   MISTRAL_MODELS: "https://api.mistral.ai/v1/models",

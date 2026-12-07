@@ -4,6 +4,9 @@ import {
   type CatalogModel,
   type ImageOptions,
   type Modality,
+  type TtsOptions,
+  type TtsVoice,
+  TtsVoiceSchema,
   type VideoOptions,
 } from "../types";
 import { getLiteLlmModelDetails } from "../utils/litellm";
@@ -53,10 +56,25 @@ export type TogetherRawModel = {
   pricing?: TogetherPricing;
 };
 
+type TogetherRawVoice =
+  | string
+  | {
+      id?: string;
+      name?: string;
+      gender?: string | null;
+    };
+
+type TogetherVoicesResponse = {
+  data?: Array<{
+    model?: string;
+    voices?: TogetherRawVoice[];
+  }>;
+};
+
 // constants ---------------------------------
 
 // Source: https://docs.together.ai/docs/inference/images/parameters
-//@TODO FIX THIS  issue 
+//@TODO FIX THIS  issue
 export const TOGETHER_IMAGE_OPTIONS: ImageOptions = {
   sizes: ["1024x1024", "1344x768", "768x1344"],
   aspectRatios: null,
@@ -75,6 +93,11 @@ export const TOGETHER_VIDEO_OPTIONS: VideoOptions = {
   defaultAspectRatio: "16:9",
   defaultResolution: "720p",
 };
+
+// Source: https://docs.together.ai/reference/audio-speech
+export const TOGETHER_TTS_FORMATS = ["wav", "mp3", "raw"];
+
+let voicesByModelPromise: Promise<Map<string, TtsVoice[]>> | null = null;
 
 // functions ---------------------------------
 
@@ -108,12 +131,117 @@ export async function fetchTogetherModels(): Promise<TogetherRawModel[]> {
   return Array.isArray(json) ? json : [];
 }
 
+function normalizeTogetherVoice(raw: TogetherRawVoice): TtsVoice | null {
+  if (typeof raw === "string") {
+    const id = raw.trim();
+    if (!id) return null;
+    return {
+      id,
+      label: id,
+      gender: null,
+    };
+  }
+
+  const id = (raw.id ?? raw.name ?? "").trim();
+  if (!id) return null;
+  const g = raw.gender?.toLowerCase();
+  const gender = g === "female" || g === "male" || g === "neutral" ? g : null;
+
+  return {
+    id,
+    label: (raw.name ?? id).trim(),
+    gender,
+  };
+}
+
+/**
+ * Fetches available TTS voices per model from Together AI `/v1/voices` (cached per build).
+ */
+export async function fetchTogetherVoices(): Promise<Map<string, TtsVoice[]>> {
+  if (voicesByModelPromise) {
+    return voicesByModelPromise;
+  }
+
+  voicesByModelPromise = (async () => {
+    const map = new Map<string, TtsVoice[]>();
+    const apiKey = env.TOGETHER_API_KEY;
+    if (!apiKey) {
+      return map;
+    }
+
+    try {
+      const response = await fetch(URL.TOGETHER_VOICES, {
+        method: "GET",
+        headers: {
+          Authorization: `Bearer ${apiKey}`,
+          "Content-Type": "application/json",
+        },
+      });
+
+      if (!response.ok) {
+        return map;
+      }
+
+      const json = (await response.json()) as TogetherVoicesResponse;
+      for (const entry of json.data ?? []) {
+        if (!entry.model || !Array.isArray(entry.voices)) continue;
+        const parsed = TtsVoiceSchema.array().parse(
+          entry.voices
+            .map(normalizeTogetherVoice)
+            .filter((v): v is TtsVoice => v !== null),
+        );
+        if (parsed.length > 0) {
+          map.set(entry.model.toLowerCase(), parsed);
+        }
+      }
+      return map;
+    } catch {
+      return map;
+    }
+  })();
+
+  return voicesByModelPromise;
+}
+
+function getTogetherTtsOptions(
+  modelId: string,
+  voicesByModel: Map<string, TtsVoice[]>,
+): TtsOptions | null {
+  const lower = modelId.toLowerCase();
+  let voices = voicesByModel.get(lower);
+
+  if (!voices) {
+    const orgPrefix = lower.split("/")[0];
+    if (orgPrefix) {
+      for (const [key, value] of voicesByModel.entries()) {
+        if (key.startsWith(`${orgPrefix}/`)) {
+          voices = value;
+          break;
+        }
+      }
+    }
+  }
+
+  if (!voices || voices.length === 0) {
+    return null;
+  }
+
+  return {
+    voices,
+    formats: TOGETHER_TTS_FORMATS,
+    speeds: null,
+  };
+}
+
 /**
  * Main generator that fetches Together AI models, extracts native attributes,
  * and hydrates capabilities and token limits using LiteLLM.
  */
 export async function getTogetherCatalog(): Promise<CatalogModel[]> {
-  const rawModels = await fetchTogetherModels();
+  const [rawModels, voicesByModel] = await Promise.all([
+    fetchTogetherModels(),
+    fetchTogetherVoices(),
+  ]);
   const catalogModels: CatalogModel[] = [];
 
   for (const raw of rawModels) {
@@ -230,7 +358,9 @@ export async function getTogetherCatalog(): Promise<CatalogModel[]> {
         },
       },
       imageOptions: isImage ? TOGETHER_IMAGE_OPTIONS : null,
-      ttsOptions: null,
+      ttsOptions: isAudioOutput
+        ? getTogetherTtsOptions(modelId, voicesByModel)
+        : null,
       videoOptions: isVideo ? TOGETHER_VIDEO_OPTIONS : null,
       contextLength:
         raw.context_length ??
