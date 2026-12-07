@@ -2,7 +2,9 @@ import env from "../env";
 import { URL } from "../constants";
 import {
   type CatalogModel,
+  type ImageOptions,
   type Modality,
+  type TtsOptions,
 } from "../types";
 import { getLiteLlmModelDetails } from "../utils/litellm";
 import { cleanDisplayName } from "../utils/format";
@@ -50,6 +52,57 @@ type AlibabaModelsResponse = {
     models: AlibabaRawModel[];
   };
 };
+
+// constants ---------------------------------
+
+// Source: https://www.alibabacloud.com/help/en/model-studio/qwen-image
+export const ALIBABA_IMAGE_OPTIONS: ImageOptions = {
+  sizes: ["1024x1024", "1328x1328", "1664x928", "928x1664"],
+  aspectRatios: null,
+  qualities: null,
+  styles: null,
+  supportsSeed: true,
+  providerParamKey: "alibaba",
+};
+
+// Source: https://www.alibabacloud.com/help/en/model-studio/qwen-tts
+export const ALIBABA_QWEN_TTS_OPTIONS: TtsOptions = {
+  voices: [
+    { id: "Cherry", label: "Cherry", gender: "female" },
+    { id: "Serena", label: "Serena", gender: "female" },
+    { id: "Ethan", label: "Ethan", gender: "male" },
+    { id: "Chelsie", label: "Chelsie", gender: "female" },
+    { id: "Jennifer", label: "Jennifer", gender: "female" },
+    { id: "Ryan", label: "Ryan", gender: "male" },
+    { id: "Maia", label: "Maia", gender: "female" },
+    { id: "Katerina", label: "Katerina", gender: "female" },
+  ],
+  formats: ["wav", "mp3", "pcm"],
+  speeds: null,
+};
+
+// Source: https://www.alibabacloud.com/help/en/model-studio/cosyvoice-java-sdk
+export const ALIBABA_COSYVOICE_TTS_OPTIONS: TtsOptions = {
+  voices: [
+    { id: "longanyang", label: "Longanyang", gender: "male" },
+    { id: "longanhuan", label: "Longanhuan", gender: "female" },
+    { id: "longxiaochun", label: "Longxiaochun", gender: "female" },
+    { id: "longwan", label: "Longwan", gender: "female" },
+    { id: "longcheng", label: "Longcheng", gender: "male" },
+    { id: "longhua", label: "Longhua", gender: "female" },
+    { id: "longshu", label: "Longshu", gender: "male" },
+    { id: "longfei", label: "Longfei", gender: "male" },
+  ],
+  formats: ["mp3", "wav", "pcm"],
+  speeds: { min: 0.5, max: 2.0 },
+};
+
+function getAlibabaTtsOptions(modelId: string): TtsOptions {
+  if (modelId.toLowerCase().startsWith("cosyvoice")) {
+    return ALIBABA_COSYVOICE_TTS_OPTIONS;
+  }
+  return ALIBABA_QWEN_TTS_OPTIONS;
+}
 
 // functions ---------------------------------
 
@@ -151,15 +204,21 @@ export async function getAlibabaCatalog(): Promise<CatalogModel[]> {
     if (outputs.length === 0) outputs.push("text");
 
     const isRealtime = rawCaps.some((c) => c.startsWith("Realtime-"));
+    const isImage = outputs.includes("image");
+    const isVideo = outputs.includes("video");
+    const isTts =
+      outputs.includes("audio") &&
+      !isVideo &&
+      modelId.toLowerCase() !== "voice-enrollment";
 
     const tags: string[] = [];
     if (outputs.includes("text") && !outputs.includes("embedding")) tags.push("chat");
     if (isVision) tags.push("vision");
     if (isReasoning) tags.push("reasoning");
     if (hasTools) tags.push("tools");
-    if (outputs.includes("image")) tags.push("image-generation");
-    if (outputs.includes("video")) tags.push("video-generation");
-    if (outputs.includes("audio")) tags.push("tts");
+    if (isImage) tags.push("image-generation");
+    if (isVideo) tags.push("video-generation");
+    if (isTts) tags.push("tts");
     if (inputs.includes("audio") && outputs.includes("text")) tags.push("stt");
     if (outputs.includes("embedding")) tags.push("embedding");
     if (tags.length === 0) tags.push("chat");
@@ -202,8 +261,8 @@ export async function getAlibabaCatalog(): Promise<CatalogModel[]> {
           defaultState: isReasoning ? "enabled" : "disabled",
         },
       },
-      imageOptions: null,
-      ttsOptions: null,
+      imageOptions: isImage ? ALIBABA_IMAGE_OPTIONS : null,
+      ttsOptions: isTts ? getAlibabaTtsOptions(modelId) : null,
       videoOptions: null,
       contextLength: contextLength,
       maxOutputTokens: maxOutputTokens,
