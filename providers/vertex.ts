@@ -6,6 +6,7 @@ import {
 } from "../types";
 import { getLiteLlmModelDetails } from "../utils/litellm";
 import { NANO_BANANA_IMAGE_OPTIONS } from "../constants/google-image-options";
+import { GOOGLE_TTS_OPTIONS } from "./google";
 
 // types -------------------------------------
 
@@ -161,9 +162,13 @@ export async function getVertexCatalog(): Promise<CatalogModel[]> {
     const inputs: Modality[] = [...raw.inputs];
     const outputs: Modality[] = [...raw.outputs];
 
-    const isVision = outputs.includes("text") && (raw.capabilities.vision || Boolean(lite?.supports_vision));
-    const hasTools = outputs.includes("text") && (lite?.supports_function_calling ?? true);
-    const isReasoning = outputs.includes("text") && Boolean(lite?.supports_reasoning);
+    const isVision =
+      outputs.includes("text") &&
+      (raw.capabilities.vision || Boolean(lite?.supports_vision));
+    const hasTools =
+      outputs.includes("text") && (lite?.supports_function_calling ?? true);
+    const isReasoning =
+      outputs.includes("text") && Boolean(lite?.supports_reasoning);
 
     const tags: string[] = [];
     if (outputs.includes("text")) tags.push("chat");
@@ -174,23 +179,13 @@ export async function getVertexCatalog(): Promise<CatalogModel[]> {
     if (outputs.includes("audio")) tags.push("tts");
 
     let imageOptions: ImageOptions | null = null;
-    if (
-      outputs.includes("image") &&
-      raw.id.toLowerCase().includes("banana")
-    ) {
+    if (outputs.includes("image") && raw.id.toLowerCase().includes("banana")) {
       imageOptions = NANO_BANANA_IMAGE_OPTIONS;
     }
 
     let ttsOptions: TtsOptions | null = null;
     if (outputs.includes("audio")) {
-      ttsOptions = {
-        voices: [],
-        formats: ["mp3", "wav", "pcm"],
-        speeds: {
-          min: 0.25,
-          max: 4.0,
-        },
-      };
+      ttsOptions = GOOGLE_TTS_OPTIONS;
     }
 
     const catalogModel: CatalogModel = {

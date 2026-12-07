@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T07:22:41.654Z",
-  "totalModels": 3053,
+  "updatedAt": "2026-12-07T07:46:16.172Z",
+  "totalModels": 3054,
   "models": [
     {
       "providerId": "alibaba",
@@ -15525,7 +15525,7 @@
         "text"
       ],
       "outputs": [
-        "text"
+        "audio"
       ],
       "capabilities": {
         "vision": false,
@@ -15547,13 +15547,51 @@
         }
       },
       "imageOptions": null,
-      "ttsOptions": null,
+      "ttsOptions": {
+        "voices": [
+          {
+            "id": "Zephyr",
+            "label": "Zephyr",
+            "gender": "female"
+          },
+          {
+            "id": "Puck",
+            "label": "Puck",
+            "gender": "male"
+          },
+          {
+            "id": "Charon",
+            "label": "Charon",
+            "gender": "male"
+          },
+          {
+            "id": "Kore",
+            "label": "Kore",
+            "gender": "female"
+          },
+          {
+            "id": "Fenrir",
+            "label": "Fenrir",
+            "gender": "male"
+          }
+        ],
+        "formats": [
+          "mp3",
+          "wav",
+          "pcm"
+        ],
+        "speeds": {
+          "min": 0.25,
+          "max": 4
+        }
+      },
       "videoOptions": null,
       "contextLength": 8192,
       "maxOutputTokens": 16384,
       "description": "Gemini 2.5 Flash Preview TTS",
       "tags": [
-        "chat"
+        "tts",
+        "audio"
       ],
       "isDeprecated": false
     },
@@ -15622,13 +15660,13 @@
         "image"
       ],
       "outputs": [
-        "text"
+        "audio"
       ],
       "capabilities": {
         "vision": true,
         "functionCalling": true,
         "webSearch": true,
-        "codeExecution": true,
+        "codeExecution": false,
         "realtime": false,
         "videoReasoning": false,
         "fileInput": false,
@@ -15644,14 +15682,52 @@
         }
       },
       "imageOptions": null,
-      "ttsOptions": null,
+      "ttsOptions": {
+        "voices": [
+          {
+            "id": "Zephyr",
+            "label": "Zephyr",
+            "gender": "female"
+          },
+          {
+            "id": "Puck",
+            "label": "Puck",
+            "gender": "male"
+          },
+          {
+            "id": "Charon",
+            "label": "Charon",
+            "gender": "male"
+          },
+          {
+            "id": "Kore",
+            "label": "Kore",
+            "gender": "female"
+          },
+          {
+            "id": "Fenrir",
+            "label": "Fenrir",
+            "gender": "male"
+          }
+        ],
+        "formats": [
+          "mp3",
+          "wav",
+          "pcm"
+        ],
+        "speeds": {
+          "min": 0.25,
+          "max": 4
+        }
+      },
       "videoOptions": null,
       "contextLength": 8192,
       "maxOutputTokens": 16384,
       "description": "Gemini 2.5 Pro Preview TTS",
       "tags": [
-        "vision",
-        "chat"
+        "tts",
+        "audio",
+        "vision"
       ],
       "isDeprecated": false
     },
@@ -16208,7 +16284,7 @@
         "text"
       ],
       "outputs": [
-        "text"
+        "audio"
       ],
       "capabilities": {
         "vision": false,
@@ -16230,13 +16306,51 @@
         }
       },
       "imageOptions": null,
-      "ttsOptions": null,
+      "ttsOptions": {
+        "voices": [
+          {
+            "id": "Zephyr",
+            "label": "Zephyr",
+            "gender": "female"
+          },
+          {
+            "id": "Puck",
+            "label": "Puck",
+            "gender": "male"
+          },
+          {
+            "id": "Charon",
+            "label": "Charon",
+            "gender": "male"
+          },
+          {
+            "id": "Kore",
+            "label": "Kore",
+            "gender": "female"
+          },
+          {
+            "id": "Fenrir",
+            "label": "Fenrir",
+            "gender": "male"
+          }
+        ],
+        "formats": [
+          "mp3",
+          "wav",
+          "pcm"
+        ],
+        "speeds": {
+          "min": 0.25,
+          "max": 4
+        }
+      },
       "videoOptions": null,
       "contextLength": 8192,
       "maxOutputTokens": 16384,
       "description": "Gemini 3.1 Flash TTS Preview",
       "tags": [
-        "chat"
+        "tts",
+        "audio"
       ],
       "isDeprecated": false
     },
@@ -16760,13 +16874,13 @@
         "text"
       ],
       "outputs": [
-        "text"
+        "audio"
       ],
       "capabilities": {
         "vision": false,
-        "functionCalling": true,
+        "functionCalling": false,
         "webSearch": false,
-        "codeExecution": true,
+        "codeExecution": false,
         "realtime": false,
         "videoReasoning": false,
         "fileInput": false,
@@ -16782,13 +16896,51 @@
         }
       },
       "imageOptions": null,
-      "ttsOptions": null,
+      "ttsOptions": {
+        "voices": [
+          {
+            "id": "Zephyr",
+            "label": "Zephyr",
+            "gender": "female"
+          },
+          {
+            "id": "Puck",
+            "label": "Puck",
+            "gender": "male"
+          },
+          {
+            "id": "Charon",
+            "label": "Charon",
+            "gender": "male"
+          },
+          {
+            "id": "Kore",
+            "label": "Kore",
+            "gender": "female"
+          },
+          {
+            "id": "Fenrir",
+            "label": "Fenrir",
+            "gender": "male"
+          }
+        ],
+        "formats": [
+          "mp3",
+          "wav",
+          "pcm"
+        ],
+        "speeds": {
+          "min": 0.25,
+          "max": 4
+        }
+      },
       "videoOptions": null,
       "contextLength": 8192,
       "maxOutputTokens": 16384,
       "description": "Gemini 3.8 Flash Lite TTS",
       "tags": [
-        "chat"
+        "tts",
+        "audio"
       ],
       "isDeprecated": false
     },
@@ -16802,13 +16954,13 @@
         "text"
       ],
       "outputs": [
-        "text"
+        "audio"
       ],
       "capabilities": {
         "vision": false,
-        "functionCalling": true,
+        "functionCalling": false,
         "webSearch": false,
-        "codeExecution": true,
+        "codeExecution": false,
         "realtime": false,
         "videoReasoning": false,
         "fileInput": false,
@@ -16824,13 +16976,51 @@
         }
       },
       "imageOptions": null,
-      "ttsOptions": null,
+      "ttsOptions": {
+        "voices": [
+          {
+            "id": "Zephyr",
+            "label": "Zephyr",
+            "gender": "female"
+          },
+          {
+            "id": "Puck",
+            "label": "Puck",
+            "gender": "male"
+          },
+          {
+            "id": "Charon",
+            "label": "Charon",
+            "gender": "male"
+          },
+          {
+            "id": "Kore",
+            "label": "Kore",
+            "gender": "female"
+          },
+          {
+            "id": "Fenrir",
+            "label": "Fenrir",
+            "gender": "male"
+          }
+        ],
+        "formats": [
+          "mp3",
+          "wav",
+          "pcm"
+        ],
+        "speeds": {
+          "min": 0.25,
+          "max": 4
+        }
+      },
       "videoOptions": null,
       "contextLength": 8192,
       "maxOutputTokens": 16384,
       "description": "Gemini 3.8 Flash TTS",
       "tags": [
-        "chat"
+        "tts",
+        "audio"
       ],
       "isDeprecated": false
     },
@@ -24737,6 +24927,55 @@
       "contextLength": 1048576,
       "maxOutputTokens": 943718,
       "description": "Kolibri 1 is Aleph Alpha’s open-weight reasoning model for German and English, hosted by Munito in the EU. It supports a one-million-token context, tool calling, structured output, and adjustable reasoning.",
+      "tags": [
+        "chat",
+        "reasoning",
+        "tools"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "nano-gpt",
+      "id": "alibaba/qwen-flash",
+      "canonicalId": "nano-gpt/alibaba/qwen-flash",
+      "name": "Qwen Flash",
+      "originProvider": "alibaba",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "effort",
+          "effortLevels": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ],
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 995904,
+      "maxOutputTokens": 32768,
+      "description": "Qwen Flash is Qwen's fast, low-cost 1M-context text model with selectable thinking and non-thinking modes, tool calling, and structured JSON output.",
       "tags": [
         "chat",
         "reasoning",
