@@ -6,6 +6,7 @@ import {
   CatalogModelSchema,
   type CatalogModel,
   type Modality,
+  type TtsOptions,
 } from "../types";
 import { NANO_BANANA_IMAGE_OPTIONS } from "../constants/google-image-options";
 export { NANO_BANANA_IMAGE_OPTIONS } from "../constants/google-image-options";
@@ -41,6 +42,23 @@ export const EXCLUDED_GOOGLE_PREFIXES = [
   "tunedModels/",
   "models/embedding-gecko",
 ] as const;
+
+// Gemini API prebuilt TTS voices & options
+// Source: https://ai.google.dev/gemini-api/docs/speech-generation
+export const GOOGLE_TTS_OPTIONS: TtsOptions = {
+  voices: [
+    { id: "Zephyr", label: "Zephyr", gender: "female" },
+    { id: "Puck", label: "Puck", gender: "male" },
+    { id: "Charon", label: "Charon", gender: "male" },
+    { id: "Kore", label: "Kore", gender: "female" },
+    { id: "Fenrir", label: "Fenrir", gender: "male" },
+  ],
+  formats: ["mp3", "wav", "pcm"],
+  speeds: {
+    min: 0.25,
+    max: 4.0,
+  },
+};
 
 // utils -------------------------------------
 export function isCanonicalGoogleModel(rawName: string): boolean {
@@ -97,13 +115,15 @@ export async function getGoogleCatalog(): Promise<CatalogModel[]> {
     const isBananaModel =
       modelId.toLowerCase().includes("banana") ||
       raw.displayName?.toLowerCase().includes("banana") === true;
+    const isTts =
+      mode === "audio_speech" || modelId.toLowerCase().includes("-tts");
     const isEmbedding = mode === "embedding";
     const isRealtime = mode === "realtime";
 
     const isVision = Boolean(lite?.supports_vision);
     const isReasoning = Boolean(lite?.supports_reasoning);
     const hasTools = Boolean(
-      lite?.supports_function_calling ?? (!isImage && !isEmbedding),
+      lite?.supports_function_calling ?? (!isImage && !isTts && !isEmbedding),
     );
     const hasFileInput = Boolean(lite?.supports_pdf_input);
     const hasAudio = Boolean(lite?.supported_modalities?.includes("audio"));
@@ -121,6 +141,9 @@ export async function getGoogleCatalog(): Promise<CatalogModel[]> {
     if (isImage) {
       outputs.length = 0;
       outputs.push("image");
+    } else if (isTts) {
+      outputs.length = 0;
+      outputs.push("audio");
     } else if (isEmbedding) {
       outputs.length = 0;
       outputs.push("embedding");
@@ -129,12 +152,13 @@ export async function getGoogleCatalog(): Promise<CatalogModel[]> {
     // Build descriptive tags
     const tags: string[] = [];
     if (isImage) tags.push("image");
+    if (isTts) tags.push("tts", "audio");
     if (isEmbedding) tags.push("embedding");
     if (isReasoning) tags.push("reasoning");
     if (isVision) tags.push("vision");
     if (inputs.includes("audio")) tags.push("audio");
     if (inputs.includes("video")) tags.push("video");
-    if (!isImage && !isEmbedding) tags.push("chat");
+    if (!isImage && !isTts && !isEmbedding) tags.push("chat");
 
     const catalogModel: CatalogModel = {
       providerId: "google",
@@ -148,7 +172,7 @@ export async function getGoogleCatalog(): Promise<CatalogModel[]> {
         vision: isVision,
         functionCalling: hasTools,
         webSearch: Boolean(lite?.supports_web_search),
-        codeExecution: hasTools && !isEmbedding && !isImage,
+        codeExecution: hasTools && !isEmbedding && !isImage && !isTts,
         realtime: isRealtime,
         videoReasoning: hasVideo,
         fileInput: hasFileInput,
@@ -174,7 +198,7 @@ export async function getGoogleCatalog(): Promise<CatalogModel[]> {
         isImage && isBananaModel
           ? NANO_BANANA_IMAGE_OPTIONS
           : null,
-      ttsOptions: null,
+      ttsOptions: isTts ? GOOGLE_TTS_OPTIONS : null,
       videoOptions: null,
       contextLength:
         raw.inputTokenLimit ??
