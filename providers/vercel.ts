@@ -1,5 +1,7 @@
 import { URL } from "../constants";
+import { getImageOptionsForOrigin } from "../utils/image-options";
 import { getTtsOptionsForOrigin } from "../utils/tts-options";
+import { getVideoOptionsForOrigin } from "../utils/video-options";
 import { cleanDisplayName } from "../utils/format";
 import {
   CatalogModelSchema,
@@ -190,7 +192,15 @@ export async function getVercelCatalog(): Promise<CatalogModel[]> {
       tags.push("chat");
 
     const originProvider = raw.owned_by || modelId.split("/")[0] || "unknown";
+    const imageOptions =
+      isImage || outputs.includes("image")
+        ? getImageOptionsForOrigin(originProvider)
+        : null;
     const ttsOptions = isTts ? await getTtsOptionsForOrigin(originProvider) : null;
+    const videoOptions =
+      isVideo || outputs.includes("video")
+        ? getVideoOptionsForOrigin(originProvider)
+        : null;
 
     const catalogModel: CatalogModel = {
       providerId: "vercel",
@@ -219,9 +229,9 @@ export async function getVercelCatalog(): Promise<CatalogModel[]> {
           defaultState: isReasoning ? "enabled" : "disabled",
         },
       },
-      imageOptions: null,
+      imageOptions,
       ttsOptions,
-      videoOptions: null,
+      videoOptions,
       contextLength: raw.context_window ?? null,
       maxOutputTokens: raw.max_tokens ?? null,
       description: raw.description || null,

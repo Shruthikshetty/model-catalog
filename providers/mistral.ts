@@ -71,6 +71,7 @@ type MistralVoicesResponse = {
 };
 
 // constants ---------------------------------
+// Source: https://docs.mistral.ai/api/endpoint/audio
 export const MISTRAL_TTS_FORMATS = ["mp3", "wav", "flac", "pcm", "aac", "opus"];
 
 let voicesPromise: Promise<TtsVoice[]> | null = null;

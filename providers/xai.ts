@@ -70,6 +70,7 @@ export const XAI_VIDEO_OPTIONS: VideoOptions = {
   defaultResolution: "720p",
 };
 
+// Source: https://docs.x.ai/docs/guides/audio/text-to-speech
 export const XAI_TTS_FORMATS = ["mp3", "wav", "pcm"];
 
 export const XAI_DEFAULT_TTS_VOICES: TtsVoice[] = [
