@@ -1,8 +1,11 @@
 import env from "../env";
 import { URL } from "../constants";
 import {
+  TtsVoiceSchema,
   type CatalogModel,
   type Modality,
+  type TtsOptions,
+  type TtsVoice,
 } from "../types";
 import { getLiteLlmModelDetails } from "../utils/litellm";
 import { cleanDisplayName } from "../utils/format";
@@ -54,6 +57,24 @@ type MistralModelsResponse = {
   data: MistralRawModel[];
 };
 
+type MistralRawVoice = {
+  id: string;
+  name: string;
+  slug?: string | null;
+  gender?: string | null;
+  type?: string;
+};
+
+type MistralVoicesResponse = {
+  items?: MistralRawVoice[];
+  total_pages?: number;
+};
+
+// constants ---------------------------------
+export const MISTRAL_TTS_FORMATS = ["mp3", "wav", "flac", "pcm", "aac", "opus"];
+
+let voicesPromise: Promise<TtsVoice[]> | null = null;
+
 // functions ---------------------------------
 
 /**
@@ -83,11 +104,64 @@ export async function fetchMistralModels(): Promise<MistralRawModel[]> {
 }
 
 /**
+ * Fetches available preset TTS voices from Mistral AI `/v1/audio/voices` (cached per build).
+ */
+export async function fetchMistralVoices(): Promise<TtsVoice[]> {
+  if (voicesPromise) {
+    return voicesPromise;
+  }
+
+  voicesPromise = (async () => {
+    try {
+      const response = await fetch(`${URL.MISTRAL_VOICES}?page_size=100`, {
+        method: "GET",
+        headers: {
+          Authorization: `Bearer ${env.MISTRAL_API_KEY}`,
+          "Content-Type": "application/json",
+        },
+      });
+
+      if (!response.ok) {
+        return [];
+      }
+
+      const json = (await response.json()) as MistralVoicesResponse;
+      const items = json.items || [];
+
+      return TtsVoiceSchema.array().parse(
+        items.map((v) => {
+          const g = v.gender?.toLowerCase();
+          const gender =
+            g === "female" || g === "male" || g === "neutral" ? g : null;
+          return {
+            id: v.slug || v.id,
+            label: v.name,
+            gender,
+          };
+        }),
+      );
+    } catch {
+      return [];
+    }
+  })();
+
+  return voicesPromise;
+}
+
+/**
  * Main generator that fetches Mistral models, prioritizes Mistral's native capabilities,
  * hydrates missing token limits with LiteLLM, and returns CatalogModel entries.
  */
 export async function getMistralCatalog(): Promise<CatalogModel[]> {
-  const rawModels = await fetchMistralModels();
+  const [rawModels, voices] = await Promise.all([
+    fetchMistralModels(),
+    fetchMistralVoices(),
+  ]);
+  const mistralTtsOptions: TtsOptions = {
+    voices,
+    formats: MISTRAL_TTS_FORMATS,
+    speeds: null,
+  };
   const catalogModels: CatalogModel[] = [];
 
   for (const raw of rawModels) {
@@ -138,6 +212,7 @@ export async function getMistralCatalog(): Promise<CatalogModel[]> {
     if (isReasoning) tags.push("reasoning");
     if (hasTools) tags.push("tools");
     if (hasAudioInput || isAudioOutput) tags.push("audio");
+    if (isAudioOutput) tags.push("tts");
     if (modelId.includes("code") || modelId.includes("codestral")) tags.push("code");
     if (!isEmbedding && !isAudioOutput) tags.push("chat");
 
@@ -169,7 +244,7 @@ export async function getMistralCatalog(): Promise<CatalogModel[]> {
         },
       },
       imageOptions: null,
-      ttsOptions: null,
+      ttsOptions: isAudioOutput ? mistralTtsOptions : null,
       videoOptions: null,
       contextLength:
         raw.max_context_length ??

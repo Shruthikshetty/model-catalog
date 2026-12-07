@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T07:56:29.983Z",
-  "totalModels": 3054,
+  "updatedAt": "2026-12-07T08:11:44.776Z",
+  "totalModels": 3056,
   "models": [
     {
       "providerId": "alibaba",
@@ -24000,14 +24000,77 @@
         }
       },
       "imageOptions": null,
-      "ttsOptions": null,
+      "ttsOptions": {
+        "voices": [
+          {
+            "id": "voice_3150",
+            "label": "James",
+            "gender": "male"
+          },
+          {
+            "id": "voice_478",
+            "label": "Sheila",
+            "gender": "female"
+          },
+          {
+            "id": "voice_447",
+            "label": "Margaret",
+            "gender": "female"
+          },
+          {
+            "id": "voice_485",
+            "label": "Rob",
+            "gender": "male"
+          },
+          {
+            "id": "en_paul_sad",
+            "label": "Paul - Sad",
+            "gender": "male"
+          },
+          {
+            "id": "en_paul_neutral",
+            "label": "Paul - Neutral",
+            "gender": "male"
+          },
+          {
+            "id": "en_paul_happy",
+            "label": "Paul - Happy",
+            "gender": "male"
+          },
+          {
+            "id": "en_paul_frustrated",
+            "label": "Paul - Frustrated",
+            "gender": "male"
+          },
+          {
+            "id": "en_paul_excited",
+            "label": "Paul - Excited",
+            "gender": "male"
+          },
+          {
+            "id": "en_paul_confident",
+            "label": "Paul - Confident",
+            "gender": "male"
+          }
+        ],
+        "formats": [
+          "mp3",
+          "wav",
+          "flac",
+          "pcm",
+          "aac",
+          "opus"
+        ],
+        "speeds": null
+      },
       "videoOptions": null,
       "contextLength": 4096,
       "maxOutputTokens": null,
       "description": "Official Text-to-Speech model",
       "tags": [
         "tools",
-        "audio"
+        "audio",
+        "tts"
       ],
       "isDeprecated": false
     },
@@ -24043,13 +24106,76 @@
         }
       },
       "imageOptions": null,
-      "ttsOptions": null,
+      "ttsOptions": {
+        "voices": [
+          {
+            "id": "voice_3150",
+            "label": "James",
+            "gender": "male"
+          },
+          {
+            "id": "voice_478",
+            "label": "Sheila",
+            "gender": "female"
+          },
+          {
+            "id": "voice_447",
+            "label": "Margaret",
+            "gender": "female"
+          },
+          {
+            "id": "voice_485",
+            "label": "Rob",
+            "gender": "male"
+          },
+          {
+            "id": "en_paul_sad",
+            "label": "Paul - Sad",
+            "gender": "male"
+          },
+          {
+            "id": "en_paul_neutral",
+            "label": "Paul - Neutral",
+            "gender": "male"
+          },
+          {
+            "id": "en_paul_happy",
+            "label": "Paul - Happy",
+            "gender": "male"
+          },
+          {
+            "id": "en_paul_frustrated",
+            "label": "Paul - Frustrated",
+            "gender": "male"
+          },
+          {
+            "id": "en_paul_excited",
+            "label": "Paul - Excited",
+            "gender": "male"
+          },
+          {
+            "id": "en_paul_confident",
+            "label": "Paul - Confident",
+            "gender": "male"
+          }
+        ],
+        "formats": [
+          "mp3",
+          "wav",
+          "flac",
+          "pcm",
+          "aac",
+          "opus"
+        ],
+        "speeds": null
+      },
       "videoOptions": null,
       "contextLength": 4096,
       "maxOutputTokens": null,
       "description": "Text-to-speech model that generates natural, expressive speech with controllable emotion and pace in 35+ languages and 50+ dialects.",
       "tags": [
-        "audio"
+        "audio",
+        "tts"
       ],
       "isDeprecated": false
     },
@@ -24085,13 +24211,76 @@
         }
       },
       "imageOptions": null,
-      "ttsOptions": null,
+      "ttsOptions": {
+        "voices": [
+          {
+            "id": "voice_3150",
+            "label": "James",
+            "gender": "male"
+          },
+          {
+            "id": "voice_478",
+            "label": "Sheila",
+            "gender": "female"
+          },
+          {
+            "id": "voice_447",
+            "label": "Margaret",
+            "gender": "female"
+          },
+          {
+            "id": "voice_485",
+            "label": "Rob",
+            "gender": "male"
+          },
+          {
+            "id": "en_paul_sad",
+            "label": "Paul - Sad",
+            "gender": "male"
+          },
+          {
+            "id": "en_paul_neutral",
+            "label": "Paul - Neutral",
+            "gender": "male"
+          },
+          {
+            "id": "en_paul_happy",
+            "label": "Paul - Happy",
+            "gender": "male"
+          },
+          {
+            "id": "en_paul_frustrated",
+            "label": "Paul - Frustrated",
+            "gender": "male"
+          },
+          {
+            "id": "en_paul_excited",
+            "label": "Paul - Excited",
+            "gender": "male"
+          },
+          {
+            "id": "en_paul_confident",
+            "label": "Paul - Confident",
+            "gender": "male"
+          }
+        ],
+        "formats": [
+          "mp3",
+          "wav",
+          "flac",
+          "pcm",
+          "aac",
+          "opus"
+        ],
+        "speeds": null
+      },
       "videoOptions": null,
       "contextLength": 4096,
       "maxOutputTokens": null,
       "description": "Text-to-speech model that generates natural, expressive speech with controllable emotion and pace in 35+ languages and 50+ dialects.",
       "tags": [
-        "audio"
+        "audio",
+        "tts"
       ],
       "isDeprecated": false
     },
@@ -24127,14 +24316,77 @@
         }
       },
       "imageOptions": null,
-      "ttsOptions": null,
+      "ttsOptions": {
+        "voices": [
+          {
+            "id": "voice_3150",
+            "label": "James",
+            "gender": "male"
+          },
+          {
+            "id": "voice_478",
+            "label": "Sheila",
+            "gender": "female"
+          },
+          {
+            "id": "voice_447",
+            "label": "Margaret",
+            "gender": "female"
+          },
+          {
+            "id": "voice_485",
+            "label": "Rob",
+            "gender": "male"
+          },
+          {
+            "id": "en_paul_sad",
+            "label": "Paul - Sad",
+            "gender": "male"
+          },
+          {
+            "id": "en_paul_neutral",
+            "label": "Paul - Neutral",
+            "gender": "male"
+          },
+          {
+            "id": "en_paul_happy",
+            "label": "Paul - Happy",
+            "gender": "male"
+          },
+          {
+            "id": "en_paul_frustrated",
+            "label": "Paul - Frustrated",
+            "gender": "male"
+          },
+          {
+            "id": "en_paul_excited",
+            "label": "Paul - Excited",
+            "gender": "male"
+          },
+          {
+            "id": "en_paul_confident",
+            "label": "Paul - Confident",
+            "gender": "male"
+          }
+        ],
+        "formats": [
+          "mp3",
+          "wav",
+          "flac",
+          "pcm",
+          "aac",
+          "opus"
+        ],
+        "speeds": null
+      },
       "videoOptions": null,
       "contextLength": 4096,
       "maxOutputTokens": null,
       "description": "Official Text-to-Speech model",
       "tags": [
         "tools",
-        "audio"
+        "audio",
+        "tts"
       ],
       "isDeprecated": false
     },
@@ -37771,7 +38023,7 @@
       ],
       "capabilities": {
         "vision": false,
-        "functionCalling": false,
+        "functionCalling": true,
         "webSearch": false,
         "codeExecution": false,
         "realtime": false,
@@ -37795,7 +38047,8 @@
       "maxOutputTokens": 16384,
       "description": "The latest iteration of Mistral Small, version 3.2 (2506) brings enhanced performance and capabilities. With 24 billion parameters, this model delivers state-of-the-art results across text generation tasks with improved efficiency.",
       "tags": [
-        "chat"
+        "chat",
+        "tools"
       ],
       "isDeprecated": false
     },
@@ -44493,7 +44746,7 @@
       ],
       "capabilities": {
         "vision": true,
-        "functionCalling": false,
+        "functionCalling": true,
         "webSearch": false,
         "codeExecution": false,
         "realtime": false,
@@ -44518,7 +44771,8 @@
       "description": "Routed across multiple providers, which may include Alibaba, a Chinese entity; provider-specific privacy and logging guarantees may vary. Qwen3 Vision‑Language model (235B MoE, ≈22B active) tuned for instruction following and grounded visual QA. Excels at image understanding, dense OCR, charts/diagrams, and multi‑image context.",
       "tags": [
         "chat",
-        "vision"
+        "vision",
+        "tools"
       ],
       "isDeprecated": false
     },
@@ -134305,7 +134559,69 @@
         }
       },
       "imageOptions": null,
-      "ttsOptions": null,
+      "ttsOptions": {
+        "voices": [
+          {
+            "id": "voice_3150",
+            "label": "James",
+            "gender": "male"
+          },
+          {
+            "id": "voice_478",
+            "label": "Sheila",
+            "gender": "female"
+          },
+          {
+            "id": "voice_447",
+            "label": "Margaret",
+            "gender": "female"
+          },
+          {
+            "id": "voice_485",
+            "label": "Rob",
+            "gender": "male"
+          },
+          {
+            "id": "en_paul_sad",
+            "label": "Paul - Sad",
+            "gender": "male"
+          },
+          {
+            "id": "en_paul_neutral",
+            "label": "Paul - Neutral",
+            "gender": "male"
+          },
+          {
+            "id": "en_paul_happy",
+            "label": "Paul - Happy",
+            "gender": "male"
+          },
+          {
+            "id": "en_paul_frustrated",
+            "label": "Paul - Frustrated",
+            "gender": "male"
+          },
+          {
+            "id": "en_paul_excited",
+            "label": "Paul - Excited",
+            "gender": "male"
+          },
+          {
+            "id": "en_paul_confident",
+            "label": "Paul - Confident",
+            "gender": "male"
+          }
+        ],
+        "formats": [
+          "mp3",
+          "wav",
+          "flac",
+          "pcm",
+          "aac",
+          "opus"
+        ],
+        "speeds": null
+      },
       "videoOptions": null,
       "contextLength": null,
       "maxOutputTokens": null,
@@ -143795,7 +144111,41 @@
         }
       },
       "imageOptions": null,
-      "ttsOptions": null,
+      "ttsOptions": {
+        "voices": [
+          {
+            "id": "eve",
+            "label": "Eve",
+            "gender": "female"
+          },
+          {
+            "id": "ara",
+            "label": "Ara",
+            "gender": "female"
+          },
+          {
+            "id": "rex",
+            "label": "Rex",
+            "gender": "male"
+          },
+          {
+            "id": "sal",
+            "label": "Sal",
+            "gender": "neutral"
+          },
+          {
+            "id": "leo",
+            "label": "Leo",
+            "gender": "male"
+          }
+        ],
+        "formats": [
+          "mp3",
+          "wav",
+          "pcm"
+        ],
+        "speeds": null
+      },
       "videoOptions": null,
       "contextLength": null,
       "maxOutputTokens": null,
@@ -147158,7 +147508,7 @@
         "realtime": false,
         "videoReasoning": false,
         "fileInput": false,
-        "supportsStreaming": true,
+        "supportsStreaming": false,
         "supportsSystemPrompt": true,
         "reasoning": {
           "supported": false,
@@ -147217,7 +147567,7 @@
         "realtime": false,
         "videoReasoning": false,
         "fileInput": false,
-        "supportsStreaming": true,
+        "supportsStreaming": false,
         "supportsSystemPrompt": true,
         "reasoning": {
           "supported": false,
@@ -147276,7 +147626,7 @@
         "realtime": false,
         "videoReasoning": false,
         "fileInput": false,
-        "supportsStreaming": true,
+        "supportsStreaming": false,
         "supportsSystemPrompt": true,
         "reasoning": {
           "supported": false,
@@ -147312,6 +147662,128 @@
       "description": null,
       "tags": [
         "video"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "xai",
+      "id": "grok-tts",
+      "canonicalId": "xai/grok-tts",
+      "name": "grok tts",
+      "originProvider": "xai",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "audio"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": false,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": false,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": {
+        "voices": [
+          {
+            "id": "eve",
+            "label": "Eve",
+            "gender": "female"
+          },
+          {
+            "id": "ara",
+            "label": "Ara",
+            "gender": "female"
+          },
+          {
+            "id": "rex",
+            "label": "Rex",
+            "gender": "male"
+          },
+          {
+            "id": "sal",
+            "label": "Sal",
+            "gender": "neutral"
+          },
+          {
+            "id": "leo",
+            "label": "Leo",
+            "gender": "male"
+          }
+        ],
+        "formats": [
+          "mp3",
+          "wav",
+          "pcm"
+        ],
+        "speeds": null
+      },
+      "videoOptions": null,
+      "contextLength": null,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "tts",
+        "audio"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "xai",
+      "id": "grok-voice-latest",
+      "canonicalId": "xai/grok-voice-latest",
+      "name": "grok voice latest",
+      "originProvider": "xai",
+      "inputs": [
+        "text",
+        "audio"
+      ],
+      "outputs": [
+        "text",
+        "audio"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": true,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": null,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "realtime",
+        "chat"
       ],
       "isDeprecated": false
     }

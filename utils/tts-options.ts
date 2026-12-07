@@ -9,6 +9,10 @@ import {
   XAI_TTS_FORMATS,
   fetchXAiVoices,
 } from "../providers/xai";
+import {
+  MISTRAL_TTS_FORMATS,
+  fetchMistralVoices,
+} from "../providers/mistral";
 import type { TtsOptions } from "../types";
 
 /**
@@ -39,6 +43,14 @@ export async function getTtsOptionsForOrigin(
         voices,
         formats: ELEVENLABS_TTS_FORMATS,
         speeds: ELEVENLABS_TTS_SPEEDS,
+      };
+    }
+    case "mistral": {
+      const voices = await fetchMistralVoices();
+      return {
+        voices,
+        formats: MISTRAL_TTS_FORMATS,
+        speeds: null,
       };
     }
     default:
