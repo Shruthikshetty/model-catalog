@@ -1,6 +1,6 @@
 import env from "../env";
 import { URL } from "../constants";
-import { type CatalogModel, type Modality } from "../types";
+import { type CatalogModel, type Modality, type TtsOptions } from "../types";
 import { getLiteLlmModelDetails } from "../utils/litellm";
 import { cleanDisplayName } from "../utils/format";
 
@@ -39,7 +39,47 @@ type GroqModelResponse = {
   data: GroqModel[];
 };
 
+// constants ----------------
+
+// Source: https://console.groq.com/docs/text-to-speech
+export const GROQ_ORPHEUS_ENGLISH_TTS_OPTIONS: TtsOptions = {
+  voices: [
+    { id: "autumn", label: "Autumn", gender: "female" },
+    { id: "diana", label: "Diana", gender: "female" },
+    { id: "hannah", label: "Hannah", gender: "female" },
+    { id: "austin", label: "Austin", gender: "male" },
+    { id: "daniel", label: "Daniel", gender: "male" },
+    { id: "troy", label: "Troy", gender: "male" },
+  ],
+  formats: ["wav"],
+  speeds: null,
+};
+
+export const GROQ_ORPHEUS_ARABIC_TTS_OPTIONS: TtsOptions = {
+  voices: [
+    { id: "abdullah", label: "Abdullah", gender: "male" },
+    { id: "fahad", label: "Fahad", gender: "male" },
+    { id: "sultan", label: "Sultan", gender: "male" },
+    { id: "lulwa", label: "Lulwa", gender: "female" },
+    { id: "noura", label: "Noura", gender: "female" },
+    { id: "aisha", label: "Aisha", gender: "female" },
+  ],
+  formats: ["wav"],
+  speeds: null,
+};
+
 // helpers ------------------
+
+function getGroqTtsOptions(modelId: string): TtsOptions | null {
+  const lower = modelId.toLowerCase();
+  if (lower.includes("orpheus-arabic-saudi")) {
+    return GROQ_ORPHEUS_ARABIC_TTS_OPTIONS;
+  }
+  if (lower.includes("orpheus")) {
+    return GROQ_ORPHEUS_ENGLISH_TTS_OPTIONS;
+  }
+  return null;
+}
 
 function mapGroqModality(m: string): Modality | null {
   if (m === "text" || m === "transcription") return "text";
@@ -113,10 +153,9 @@ export async function getGroqCatalog(): Promise<CatalogModel[]> {
       raw.supported_features?.includes("reasoning") ??
       Boolean(lite?.supports_reasoning);
 
+    const isTts = outputs.includes("audio");
     const isAudio =
-      inputs.includes("audio") ||
-      outputs.includes("audio") ||
-      lite?.mode === "audio_transcription";
+      inputs.includes("audio") || isTts || lite?.mode === "audio_transcription";
 
     // Descriptive tags
     const tags: string[] = [];
@@ -157,7 +196,7 @@ export async function getGroqCatalog(): Promise<CatalogModel[]> {
         },
       },
       imageOptions: null,
-      ttsOptions: null,
+      ttsOptions: isTts ? getGroqTtsOptions(modelId) : null,
       videoOptions: null,
       contextLength:
         raw.context_length ??
