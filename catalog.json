@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T07:08:46.849Z",
-  "totalModels": 3068,
+  "updatedAt": "2026-12-07T07:22:41.654Z",
+  "totalModels": 3053,
   "models": [
     {
       "providerId": "alibaba",
@@ -9930,6 +9930,92 @@
     },
     {
       "providerId": "cohere",
+      "id": "cohere-transcribe-2.0",
+      "canonicalId": "cohere/cohere-transcribe-2.0",
+      "name": "cohere transcribe 2.0",
+      "originProvider": "cohere",
+      "inputs": [
+        "audio"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": false,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": null,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "audio",
+        "stt"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "cohere",
+      "id": "cohere-transcribe-2.0-nano",
+      "canonicalId": "cohere/cohere-transcribe-2.0-nano",
+      "name": "cohere transcribe 2.0 nano",
+      "originProvider": "cohere",
+      "inputs": [
+        "audio"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": false,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": null,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "audio",
+        "stt"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "cohere",
       "id": "command-a-03-2025",
       "canonicalId": "cohere/command-a-03-2025",
       "name": "command a 03 2025",
@@ -11426,7 +11512,7 @@
         "functionCalling": false,
         "webSearch": false,
         "codeExecution": false,
-        "realtime": true,
+        "realtime": false,
         "videoReasoning": false,
         "fileInput": false,
         "supportsStreaming": true,
@@ -11594,7 +11680,7 @@
         "functionCalling": false,
         "webSearch": false,
         "codeExecution": false,
-        "realtime": true,
+        "realtime": false,
         "videoReasoning": false,
         "fileInput": false,
         "supportsStreaming": true,
@@ -11760,7 +11846,7 @@
         "functionCalling": false,
         "webSearch": false,
         "codeExecution": false,
-        "realtime": true,
+        "realtime": false,
         "videoReasoning": false,
         "fileInput": false,
         "supportsStreaming": true,
@@ -11927,7 +12013,7 @@
         "functionCalling": false,
         "webSearch": false,
         "codeExecution": false,
-        "realtime": true,
+        "realtime": false,
         "videoReasoning": false,
         "fileInput": false,
         "supportsStreaming": true,
@@ -12095,7 +12181,7 @@
         "functionCalling": false,
         "webSearch": false,
         "codeExecution": false,
-        "realtime": true,
+        "realtime": false,
         "videoReasoning": false,
         "fileInput": false,
         "supportsStreaming": true,
@@ -12261,7 +12347,7 @@
         "functionCalling": false,
         "webSearch": false,
         "codeExecution": false,
-        "realtime": true,
+        "realtime": false,
         "videoReasoning": false,
         "fileInput": false,
         "supportsStreaming": true,
@@ -12427,7 +12513,7 @@
         "functionCalling": false,
         "webSearch": false,
         "codeExecution": false,
-        "realtime": true,
+        "realtime": false,
         "videoReasoning": false,
         "fileInput": false,
         "supportsStreaming": true,
@@ -12593,7 +12679,7 @@
         "functionCalling": false,
         "webSearch": false,
         "codeExecution": false,
-        "realtime": true,
+        "realtime": false,
         "videoReasoning": false,
         "fileInput": false,
         "supportsStreaming": true,
@@ -12759,7 +12845,7 @@
         "functionCalling": false,
         "webSearch": false,
         "codeExecution": false,
-        "realtime": true,
+        "realtime": false,
         "videoReasoning": false,
         "fileInput": false,
         "supportsStreaming": true,
@@ -12925,7 +13011,7 @@
         "functionCalling": false,
         "webSearch": false,
         "codeExecution": false,
-        "realtime": true,
+        "realtime": false,
         "videoReasoning": false,
         "fileInput": false,
         "supportsStreaming": true,
@@ -13091,7 +13177,7 @@
         "functionCalling": false,
         "webSearch": false,
         "codeExecution": false,
-        "realtime": true,
+        "realtime": false,
         "videoReasoning": false,
         "fileInput": false,
         "supportsStreaming": true,
@@ -20682,7 +20768,7 @@
       ],
       "capabilities": {
         "vision": false,
-        "functionCalling": false,
+        "functionCalling": true,
         "webSearch": false,
         "codeExecution": false,
         "realtime": false,
@@ -21189,6 +21275,50 @@
       "id": "Qwen/Qwen3.6-27B",
       "canonicalId": "huggingface/Qwen/Qwen3.6-27B",
       "name": "Qwen3.6 27B",
+      "originProvider": "qwen",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 262144,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "Qwen/Qwen3.6-35B-A3B",
+      "canonicalId": "huggingface/Qwen/Qwen3.6-35B-A3B",
+      "name": "Qwen3.6 35B A3B",
       "originProvider": "qwen",
       "inputs": [
         "text",
@@ -26652,6 +26782,58 @@
       "contextLength": 1048576,
       "maxOutputTokens": 131072,
       "description": "Astorias' uncensored version of Moonshot AI's Kimi K3.1 Pro, tuned to remove unnecessary refusals. It always reasons, with low to max effort, and supports tool calling, structured output and image input. Its behavior and response quality may differ from Kimi K3.1 Pro.",
+      "tags": [
+        "chat",
+        "vision",
+        "reasoning",
+        "tools"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "nano-gpt",
+      "id": "astorias/kimi-k3.1-pro-uncensored:non-zdr",
+      "canonicalId": "nano-gpt/astorias/kimi-k3.1-pro-uncensored:non-zdr",
+      "name": "Kimi K3.1 Pro Uncensored (Astorias, Non-ZDR)",
+      "originProvider": "astorias",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "effort",
+          "effortLevels": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1048576,
+      "maxOutputTokens": 131072,
+      "description": "The non-zero-retention option for Astorias' uncensored Kimi K3.1 Pro checkpoint. It is separate from the zero-retention offering and cannot serve requests that require zero data retention. It always reasons, with low to max effort, and supports tool calling, structured output and image input. Context and output limits are supplier-stated: supplier email + ZDR row (same model per supplier). This non-ZDR deployment passed a test with 899,107 input tokens; the full 1M context and maximum output were not tested.",
       "tags": [
         "chat",
         "vision",
@@ -32692,7 +32874,8 @@
       "originProvider": "google",
       "inputs": [
         "text",
-        "image"
+        "image",
+        "file"
       ],
       "outputs": [
         "text"
@@ -32704,7 +32887,7 @@
         "codeExecution": false,
         "realtime": false,
         "videoReasoning": false,
-        "fileInput": false,
+        "fileInput": true,
         "supportsStreaming": true,
         "supportsSystemPrompt": true,
         "reasoning": {
@@ -32726,7 +32909,7 @@
       "videoOptions": null,
       "contextLength": 983040,
       "maxOutputTokens": 65536,
-      "description": "Google's Gemini 4 Neon is a reasoning model for complex coding, document analysis, scientific problem solving, and multi-step tasks that use tools. It accepts text and images and produces text, with tool calling and structured outputs. Its 1,048,576-token context is shared across input, thinking, and output, with up to 983,040 input tokens and 65,536 combined thinking and output tokens per response. Choose low, medium, high, or extra-high thinking; high is the default.",
+      "description": "Google's Gemini 4 Neon is a reasoning model for complex coding, document analysis, scientific problem solving, and multi-step tasks that use tools. It accepts text, images, and PDFs and produces text, with tool calling and structured outputs. Its 1,048,576-token context is shared across input, thinking, and output, with up to 983,040 input tokens and 65,536 combined thinking and output tokens per response. Choose low, medium, high, or extra-high thinking; high is the default.",
       "tags": [
         "chat",
         "vision",
@@ -34191,100 +34374,6 @@
       "contextLength": 262144,
       "maxOutputTokens": 32768,
       "description": "Ling-3.0-flash Thinking enables visible reasoning on inclusionAI's token-efficient 124B-parameter Mixture-of-Experts model for harder coding, tool use, planning, and production-scale agent workflows.",
-      "tags": [
-        "chat",
-        "reasoning",
-        "tools"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "nano-gpt",
-      "id": "inclusionai/ling-3.0-tiny",
-      "canonicalId": "nano-gpt/inclusionai/ling-3.0-tiny",
-      "name": "Ling 3.0 Tiny",
-      "originProvider": "inclusionai",
-      "inputs": [
-        "text"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "capabilities": {
-        "vision": false,
-        "functionCalling": true,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": false,
-        "fileInput": false,
-        "supportsStreaming": true,
-        "supportsSystemPrompt": true,
-        "reasoning": {
-          "supported": false,
-          "type": null,
-          "effortLevels": null,
-          "budgetTokens": null,
-          "canToggleOff": true,
-          "defaultState": "disabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": 262144,
-      "maxOutputTokens": 32768,
-      "description": "Ling 3.0 Tiny is a compact 7.9B-parameter Mixture-of-Experts model with 1.3B parameters active per token. It is designed for responsive agents, reliable instruction following, natural multi-turn conversations, long-context work, and function calling at low inference cost.",
-      "tags": [
-        "chat",
-        "tools"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "nano-gpt",
-      "id": "inclusionai/ling-3.0-tiny:thinking",
-      "canonicalId": "nano-gpt/inclusionai/ling-3.0-tiny:thinking",
-      "name": "Ling 3.0 Tiny Thinking",
-      "originProvider": "inclusionai",
-      "inputs": [
-        "text"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "capabilities": {
-        "vision": false,
-        "functionCalling": true,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": false,
-        "fileInput": false,
-        "supportsStreaming": true,
-        "supportsSystemPrompt": true,
-        "reasoning": {
-          "supported": true,
-          "type": "effort",
-          "effortLevels": [
-            "none",
-            "minimal",
-            "low",
-            "medium",
-            "high",
-            "xhigh"
-          ],
-          "budgetTokens": null,
-          "canToggleOff": true,
-          "defaultState": "enabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": 262144,
-      "maxOutputTokens": 32768,
-      "description": "Ling 3.0 Tiny Thinking enables visible reasoning on inclusionAI's compact 7.9B-parameter Mixture-of-Experts model for harder agent tasks, coding, planning, function calling, and long-context workflows.",
       "tags": [
         "chat",
         "reasoning",
@@ -37883,7 +37972,7 @@
       "imageOptions": null,
       "ttsOptions": null,
       "videoOptions": null,
-      "contextLength": 262144,
+      "contextLength": 256000,
       "maxOutputTokens": 65536,
       "description": "Kimi K2.6 is an open-source, native multimodal agentic model built for long-horizon coding, coding-driven design, and large-scale task orchestration. It can turn simple prompts and visual inputs into production-ready interfaces and full-stack workflows, and is designed to coordinate complex multi-agent plans with thousands of steps across code, documents, and spreadsheets.",
       "tags": [
@@ -37929,7 +38018,7 @@
       "imageOptions": null,
       "ttsOptions": null,
       "videoOptions": null,
-      "contextLength": 262144,
+      "contextLength": 256000,
       "maxOutputTokens": 65536,
       "description": "Kimi K2.6 Thinking is the reasoning-optimized K2.6 variant for deeper multi-step planning and execution. It is tuned for long-horizon coding and design workflows, including complex orchestration across many specialized sub-agents and autonomous end-to-end output generation.",
       "tags": [
@@ -41833,6 +41922,56 @@
       "tags": [
         "chat",
         "reasoning"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "nano-gpt",
+      "id": "orca/orcacyber-ergo-1.0",
+      "canonicalId": "nano-gpt/orca/orcacyber-ergo-1.0",
+      "name": "OrcaCyber Ergo 1.0",
+      "originProvider": "orca",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "effort",
+          "effortLevels": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1048064,
+      "maxOutputTokens": 131072,
+      "description": "An OrcaCyber model built on Amazon Ergo 1.0 for authorized security research, vulnerability analysis, code auditing, and tool use. Accepts text input, with reasoning kept enabled. Supports a 1,048,576-token context window and up to 131,072 output tokens. Offensive work is permitted only within an authorized security engagement.",
+      "tags": [
+        "chat",
+        "reasoning",
+        "tools"
       ],
       "isDeprecated": false
     },
@@ -46466,6 +46605,55 @@
     },
     {
       "providerId": "nano-gpt",
+      "id": "qwen/qwen4-35b-a3b-abliterated",
+      "canonicalId": "nano-gpt/qwen/qwen4-35b-a3b-abliterated",
+      "name": "Qwen4 35B A3B Abliterated",
+      "originProvider": "qwen",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "effort",
+          "effortLevels": [
+            "none",
+            "low",
+            "medium",
+            "high"
+          ],
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 524288,
+      "maxOutputTokens": 32768,
+      "description": "An abliterated (refusal-removed) edit of Qwen's open-weight Qwen4 35B A3B mixture-of-experts model (35B total, 3B active parameters) by slugger2333, served in FP8. It handles chat, coding and tool calling on text input. Reasoning is off by default; set a reasoning effort to turn it on. It has a 524,288-token context window shared by input and output. Zero data retention is available when your request requires it.",
+      "tags": [
+        "chat",
+        "reasoning",
+        "tools"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "nano-gpt",
       "id": "qwen/qwen4-35b-a3b-uncensored",
       "canonicalId": "nano-gpt/qwen/qwen4-35b-a3b-uncensored",
       "name": "Qwen4 35B A3B Uncensored",
@@ -47277,6 +47465,49 @@
     },
     {
       "providerId": "nano-gpt",
+      "id": "scaledown/toolcall",
+      "canonicalId": "nano-gpt/scaledown/toolcall",
+      "name": "ScaleDown Toolcall",
+      "originProvider": "scaledown",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1000000,
+      "maxOutputTokens": null,
+      "description": "ScaleDown's tool-selection model. Given a conversation and up to 64 function tools, it returns exactly one tool call, chosen from the tools you supply, with arguments that match that tool's JSON schema. It never writes text, so every request must include tools. One tool call per response; tool_choice can be auto, required or a named function. Text input, 1M-token context. Developed by ScaleDown (scaledown.ai).",
+      "tags": [
+        "chat",
+        "tools"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "nano-gpt",
       "id": "shisa-ai/shisa-v2-llama3.3-70b",
       "canonicalId": "nano-gpt/shisa-ai/shisa-v2-llama3.3-70b",
       "name": "Shisa V2 Llama 3.3 70B",
@@ -47983,7 +48214,7 @@
       "providerId": "nano-gpt",
       "id": "TEE/deepseek-v4.1-flash",
       "canonicalId": "nano-gpt/TEE/deepseek-v4.1-flash",
-      "name": "DeepSeek V4.1 Flash 1017 TEE",
+      "name": "DeepSeek V4.1 Flash 1017 TEE (Tinfoil)",
       "originProvider": "tee",
       "inputs": [
         "text",
@@ -48035,7 +48266,7 @@
       "providerId": "nano-gpt",
       "id": "TEE/deepseek-v4.1-flash-1017",
       "canonicalId": "nano-gpt/TEE/deepseek-v4.1-flash-1017",
-      "name": "DeepSeek V4.1 Flash 1017 TEE",
+      "name": "DeepSeek V4.1 Flash 1017 TEE (Chutes)",
       "originProvider": "tee",
       "inputs": [
         "text",
@@ -49385,54 +49616,6 @@
       "tags": [
         "chat",
         "vision",
-        "reasoning",
-        "tools"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "nano-gpt",
-      "id": "tencent/hy4-preview",
-      "canonicalId": "nano-gpt/tencent/hy4-preview",
-      "name": "Tencent Hy4 Preview",
-      "originProvider": "tencent",
-      "inputs": [
-        "text"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "capabilities": {
-        "vision": false,
-        "functionCalling": true,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": false,
-        "fileInput": false,
-        "supportsStreaming": true,
-        "supportsSystemPrompt": true,
-        "reasoning": {
-          "supported": true,
-          "type": "effort",
-          "effortLevels": [
-            "none",
-            "low",
-            "high"
-          ],
-          "budgetTokens": null,
-          "canToggleOff": true,
-          "defaultState": "enabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": 1048576,
-      "maxOutputTokens": 64000,
-      "description": "Hy4 Preview is Tencent's 770B-parameter mixture-of-experts model with 49B active parameters. It is designed for coding agents, complex tool-use workflows, and productivity tasks, with a 1M-token context window and configurable reasoning effort.",
-      "tags": [
-        "chat",
         "reasoning",
         "tools"
       ],
@@ -53218,48 +53401,6 @@
     },
     {
       "providerId": "ninjachat",
-      "id": "bria-3.2",
-      "canonicalId": "ninjachat/bria-3.2",
-      "name": "Bria 3.2",
-      "originProvider": "bria",
-      "inputs": [
-        "text"
-      ],
-      "outputs": [
-        "image"
-      ],
-      "capabilities": {
-        "vision": false,
-        "functionCalling": false,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": false,
-        "fileInput": false,
-        "supportsStreaming": false,
-        "supportsSystemPrompt": true,
-        "reasoning": {
-          "supported": false,
-          "type": null,
-          "effortLevels": null,
-          "budgetTokens": null,
-          "canToggleOff": true,
-          "defaultState": "disabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": null,
-      "maxOutputTokens": null,
-      "description": "Bria's 3.2 licensed-data text-to-image model.",
-      "tags": [
-        "image-generation"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "ninjachat",
       "id": "claude-fable-5",
       "canonicalId": "ninjachat/claude-fable-5",
       "name": "Claude Fable 5",
@@ -53746,56 +53887,6 @@
       "contextLength": 1000000,
       "maxOutputTokens": 128000,
       "description": "Anthropic's Claude Opus 5.5 for the hardest reasoning and long-running agent work, with a native 1M context window.",
-      "tags": [
-        "chat",
-        "vision",
-        "reasoning",
-        "tools"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "ninjachat",
-      "id": "claude-sonnet-4.5",
-      "canonicalId": "ninjachat/claude-sonnet-4.5",
-      "name": "Claude Sonnet 4.5",
-      "originProvider": "anthropic",
-      "inputs": [
-        "text",
-        "image"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "capabilities": {
-        "vision": true,
-        "functionCalling": true,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": false,
-        "fileInput": false,
-        "supportsStreaming": true,
-        "supportsSystemPrompt": true,
-        "reasoning": {
-          "supported": true,
-          "type": "effort",
-          "effortLevels": [
-            "low",
-            "medium",
-            "high"
-          ],
-          "budgetTokens": null,
-          "canToggleOff": true,
-          "defaultState": "enabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": 200000,
-      "maxOutputTokens": 8192,
-      "description": "Anthropic's Sonnet 4.5 — strong at code and analysis.",
       "tags": [
         "chat",
         "vision",
@@ -55929,12 +56020,16 @@
         "supportsStreaming": true,
         "supportsSystemPrompt": true,
         "reasoning": {
-          "supported": false,
-          "type": null,
-          "effortLevels": null,
+          "supported": true,
+          "type": "effort",
+          "effortLevels": [
+            "low",
+            "medium",
+            "high"
+          ],
           "budgetTokens": null,
           "canToggleOff": true,
-          "defaultState": "disabled"
+          "defaultState": "enabled"
         }
       },
       "imageOptions": null,
@@ -55946,6 +56041,7 @@
       "tags": [
         "chat",
         "vision",
+        "reasoning",
         "tools"
       ],
       "isDeprecated": false
@@ -55974,12 +56070,16 @@
         "supportsStreaming": true,
         "supportsSystemPrompt": true,
         "reasoning": {
-          "supported": false,
-          "type": null,
-          "effortLevels": null,
+          "supported": true,
+          "type": "effort",
+          "effortLevels": [
+            "low",
+            "medium",
+            "high"
+          ],
           "budgetTokens": null,
           "canToggleOff": true,
-          "defaultState": "disabled"
+          "defaultState": "enabled"
         }
       },
       "imageOptions": null,
@@ -55991,6 +56091,7 @@
       "tags": [
         "chat",
         "vision",
+        "reasoning",
         "tools"
       ],
       "isDeprecated": false
@@ -56019,12 +56120,16 @@
         "supportsStreaming": true,
         "supportsSystemPrompt": true,
         "reasoning": {
-          "supported": false,
-          "type": null,
-          "effortLevels": null,
+          "supported": true,
+          "type": "effort",
+          "effortLevels": [
+            "low",
+            "medium",
+            "high"
+          ],
           "budgetTokens": null,
           "canToggleOff": true,
-          "defaultState": "disabled"
+          "defaultState": "enabled"
         }
       },
       "imageOptions": null,
@@ -56036,6 +56141,7 @@
       "tags": [
         "chat",
         "vision",
+        "reasoning",
         "tools"
       ],
       "isDeprecated": false
@@ -56547,54 +56653,6 @@
       "contextLength": 200000,
       "maxOutputTokens": 131072,
       "description": "Z.ai's full GLM 4.7 reasoning model for coding and multi-step agent work.",
-      "tags": [
-        "chat",
-        "reasoning",
-        "tools"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "ninjachat",
-      "id": "glm-4.7-flash",
-      "canonicalId": "ninjachat/glm-4.7-flash",
-      "name": "GLM 4.7 Flash",
-      "originProvider": "z.ai",
-      "inputs": [
-        "text"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "capabilities": {
-        "vision": false,
-        "functionCalling": true,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": false,
-        "fileInput": false,
-        "supportsStreaming": true,
-        "supportsSystemPrompt": true,
-        "reasoning": {
-          "supported": true,
-          "type": "effort",
-          "effortLevels": [
-            "low",
-            "medium",
-            "high"
-          ],
-          "budgetTokens": null,
-          "canToggleOff": true,
-          "defaultState": "enabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": 202752,
-      "maxOutputTokens": 131072,
-      "description": "Z.ai's extremely low-cost GLM reasoning model for fast coding and tool workflows.",
       "tags": [
         "chat",
         "reasoning",
@@ -59002,56 +59060,6 @@
     },
     {
       "providerId": "ninjachat",
-      "id": "inkling",
-      "canonicalId": "ninjachat/inkling",
-      "name": "Inkling",
-      "originProvider": "thinking-machines-lab",
-      "inputs": [
-        "text",
-        "image"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "capabilities": {
-        "vision": true,
-        "functionCalling": true,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": false,
-        "fileInput": false,
-        "supportsStreaming": true,
-        "supportsSystemPrompt": true,
-        "reasoning": {
-          "supported": true,
-          "type": "effort",
-          "effortLevels": [
-            "low",
-            "medium",
-            "high"
-          ],
-          "budgetTokens": null,
-          "canToggleOff": true,
-          "defaultState": "enabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": 1048576,
-      "maxOutputTokens": 131072,
-      "description": "Thinking Machines Lab's 975B multimodal open-weight generalist with 1M context.",
-      "tags": [
-        "chat",
-        "vision",
-        "reasoning",
-        "tools"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "ninjachat",
       "id": "inkling-small",
       "canonicalId": "ninjachat/inkling-small",
       "name": "Inkling Small",
@@ -59942,54 +59950,6 @@
       "tags": [
         "chat",
         "vision",
-        "reasoning",
-        "tools"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "ninjachat",
-      "id": "minimax-m2.5",
-      "canonicalId": "ninjachat/minimax-m2.5",
-      "name": "MiniMax M2.5",
-      "originProvider": "minimax",
-      "inputs": [
-        "text"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "capabilities": {
-        "vision": false,
-        "functionCalling": true,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": false,
-        "fileInput": false,
-        "supportsStreaming": true,
-        "supportsSystemPrompt": true,
-        "reasoning": {
-          "supported": true,
-          "type": "effort",
-          "effortLevels": [
-            "low",
-            "medium",
-            "high"
-          ],
-          "budgetTokens": null,
-          "canToggleOff": true,
-          "defaultState": "enabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": 196608,
-      "maxOutputTokens": 131072,
-      "description": "MiniMax's efficient M2.5 reasoning model for budget agents, coding, and multilingual tool use.",
-      "tags": [
-        "chat",
         "reasoning",
         "tools"
       ],
@@ -60999,54 +60959,6 @@
     },
     {
       "providerId": "ninjachat",
-      "id": "o3-mini",
-      "canonicalId": "ninjachat/o3-mini",
-      "name": "o3-mini",
-      "originProvider": "openai",
-      "inputs": [
-        "text"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "capabilities": {
-        "vision": false,
-        "functionCalling": true,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": false,
-        "fileInput": false,
-        "supportsStreaming": true,
-        "supportsSystemPrompt": true,
-        "reasoning": {
-          "supported": true,
-          "type": "effort",
-          "effortLevels": [
-            "low",
-            "medium",
-            "high"
-          ],
-          "budgetTokens": null,
-          "canToggleOff": true,
-          "defaultState": "enabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": 200000,
-      "maxOutputTokens": 100000,
-      "description": "OpenAI's o3-mini reasoning model for math, logic, and step-by-step problems.",
-      "tags": [
-        "chat",
-        "reasoning",
-        "tools"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "ninjachat",
       "id": "phi-4",
       "canonicalId": "ninjachat/phi-4",
       "name": "Phi-4",
@@ -61430,56 +61342,6 @@
     },
     {
       "providerId": "ninjachat",
-      "id": "qwen-3.5-flash",
-      "canonicalId": "ninjachat/qwen-3.5-flash",
-      "name": "Qwen 3.5 Flash",
-      "originProvider": "qwen",
-      "inputs": [
-        "text",
-        "image"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "capabilities": {
-        "vision": true,
-        "functionCalling": true,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": false,
-        "fileInput": false,
-        "supportsStreaming": true,
-        "supportsSystemPrompt": true,
-        "reasoning": {
-          "supported": true,
-          "type": "effort",
-          "effortLevels": [
-            "low",
-            "medium",
-            "high"
-          ],
-          "budgetTokens": null,
-          "canToggleOff": true,
-          "defaultState": "enabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": 1000000,
-      "maxOutputTokens": 65536,
-      "description": "Qwen's low-latency vision-language MoE for million-token multimodal analysis, portable tool use, and production agents.",
-      "tags": [
-        "chat",
-        "vision",
-        "reasoning",
-        "tools"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "ninjachat",
       "id": "qwen-3.6-27b",
       "canonicalId": "ninjachat/qwen-3.6-27b",
       "name": "Qwen 3.6 27B",
@@ -61570,156 +61432,6 @@
       "contextLength": 262144,
       "maxOutputTokens": 131072,
       "description": "Qwen's sparse 35B/3B-active multimodal model for efficient coding and agents.",
-      "tags": [
-        "chat",
-        "vision",
-        "reasoning",
-        "tools"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "ninjachat",
-      "id": "qwen-3.6-flash",
-      "canonicalId": "ninjachat/qwen-3.6-flash",
-      "name": "Qwen 3.6 Flash",
-      "originProvider": "qwen",
-      "inputs": [
-        "text",
-        "image"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "capabilities": {
-        "vision": true,
-        "functionCalling": true,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": false,
-        "fileInput": false,
-        "supportsStreaming": true,
-        "supportsSystemPrompt": true,
-        "reasoning": {
-          "supported": true,
-          "type": "effort",
-          "effortLevels": [
-            "low",
-            "medium",
-            "high"
-          ],
-          "budgetTokens": null,
-          "canToggleOff": true,
-          "defaultState": "enabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": 1000000,
-      "maxOutputTokens": 65536,
-      "description": "Qwen's fast native vision-language model for million-token multimodal reasoning, coding, and production agents.",
-      "tags": [
-        "chat",
-        "vision",
-        "reasoning",
-        "tools"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "ninjachat",
-      "id": "qwen-3.6-plus",
-      "canonicalId": "ninjachat/qwen-3.6-plus",
-      "name": "Qwen 3.6 Plus",
-      "originProvider": "qwen",
-      "inputs": [
-        "text",
-        "image"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "capabilities": {
-        "vision": true,
-        "functionCalling": true,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": false,
-        "fileInput": false,
-        "supportsStreaming": true,
-        "supportsSystemPrompt": true,
-        "reasoning": {
-          "supported": true,
-          "type": "effort",
-          "effortLevels": [
-            "low",
-            "medium",
-            "high"
-          ],
-          "budgetTokens": null,
-          "canToggleOff": true,
-          "defaultState": "enabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": 1000000,
-      "maxOutputTokens": 65536,
-      "description": "Qwen's native vision-language Plus model for million-token multimodal reasoning, coding, and structured agent work.",
-      "tags": [
-        "chat",
-        "vision",
-        "reasoning",
-        "tools"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "ninjachat",
-      "id": "qwen-3.7-flash",
-      "canonicalId": "ninjachat/qwen-3.7-flash",
-      "name": "Qwen 3.7 Flash",
-      "originProvider": "qwen",
-      "inputs": [
-        "text",
-        "image"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "capabilities": {
-        "vision": true,
-        "functionCalling": true,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": false,
-        "fileInput": false,
-        "supportsStreaming": true,
-        "supportsSystemPrompt": true,
-        "reasoning": {
-          "supported": true,
-          "type": "effort",
-          "effortLevels": [
-            "low",
-            "medium",
-            "high"
-          ],
-          "budgetTokens": null,
-          "canToggleOff": true,
-          "defaultState": "enabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": 1000000,
-      "maxOutputTokens": 65536,
-      "description": "Qwen's low-cost million-token multimodal model for fast reasoning, coding, video understanding, tools, and structured output.",
       "tags": [
         "chat",
         "vision",
@@ -62633,51 +62345,6 @@
       "contextLength": 262144,
       "maxOutputTokens": 32768,
       "description": "Qwen's efficient 3B-active vision-language model for image-aware agents, OCR, coding, and structured tool use.",
-      "tags": [
-        "chat",
-        "vision",
-        "tools"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "ninjachat",
-      "id": "qwen3-vl-32b-instruct",
-      "canonicalId": "ninjachat/qwen3-vl-32b-instruct",
-      "name": "Qwen3 VL 32B Instruct",
-      "originProvider": "qwen",
-      "inputs": [
-        "text",
-        "image"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "capabilities": {
-        "vision": true,
-        "functionCalling": true,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": false,
-        "fileInput": false,
-        "supportsStreaming": true,
-        "supportsSystemPrompt": true,
-        "reasoning": {
-          "supported": false,
-          "type": null,
-          "effortLevels": null,
-          "budgetTokens": null,
-          "canToggleOff": true,
-          "defaultState": "disabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": 131072,
-      "maxOutputTokens": 32768,
-      "description": "Qwen's dense 32B vision-language model for high-precision document recognition, spatial understanding, and image-aware agents.",
       "tags": [
         "chat",
         "vision",
@@ -63791,48 +63458,6 @@
         "chat",
         "reasoning",
         "tools"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "ninjachat",
-      "id": "stable-diffusion-3.5-large",
-      "canonicalId": "ninjachat/stable-diffusion-3.5-large",
-      "name": "Stable Diffusion 3.5 Large",
-      "originProvider": "stability-ai",
-      "inputs": [
-        "text"
-      ],
-      "outputs": [
-        "image"
-      ],
-      "capabilities": {
-        "vision": false,
-        "functionCalling": false,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": false,
-        "fileInput": false,
-        "supportsStreaming": false,
-        "supportsSystemPrompt": true,
-        "reasoning": {
-          "supported": false,
-          "type": null,
-          "effortLevels": null,
-          "budgetTokens": null,
-          "canToggleOff": true,
-          "defaultState": "disabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": null,
-      "maxOutputTokens": null,
-      "description": "Stability AI's Stable Diffusion 3.5 Large.",
-      "tags": [
-        "image-generation"
       ],
       "isDeprecated": false
     },
@@ -66197,6 +65822,48 @@
       "description": null,
       "tags": [
         "tools",
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "nvidia",
+      "id": "perplexity-ai/pplx-decider-v1.3",
+      "canonicalId": "nvidia/perplexity-ai/pplx-decider-v1.3",
+      "name": "pplx decider v1.3",
+      "originProvider": "perplexity-ai",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": false,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 262144,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
         "chat"
       ],
       "isDeprecated": false
@@ -79828,9 +79495,9 @@
     },
     {
       "providerId": "openrouter",
-      "id": "baidu/ernie-5.5-flash-preview:free",
-      "canonicalId": "openrouter/baidu/ernie-5.5-flash-preview:free",
-      "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
+      "id": "baidu/ernie-5.5-flash-preview",
+      "canonicalId": "openrouter/baidu/ernie-5.5-flash-preview",
+      "name": "Baidu: ERNIE-5.5-Flash-Preview",
       "originProvider": "baidu",
       "inputs": [
         "text"
@@ -80416,7 +80083,7 @@
       "ttsOptions": null,
       "videoOptions": null,
       "contextLength": 163840,
-      "maxOutputTokens": 16000,
+      "maxOutputTokens": 16384,
       "description": "DeepSeek-V3 is the latest model from the DeepSeek team, building upon the instruction following and coding abilities of the previous versions. Pre-trained on nearly 15 trillion tokens, the reported evaluations...",
       "tags": [
         "tools",
@@ -80634,7 +80301,7 @@
       "ttsOptions": null,
       "videoOptions": null,
       "contextLength": 163840,
-      "maxOutputTokens": 147456,
+      "maxOutputTokens": 65536,
       "description": "DeepSeek-V3.2 is a large language model designed to harmonize high computational efficiency with strong reasoning and agentic tool-use performance. It introduces DeepSeek Sparse Attention (DSA), a fine-grained sparse attention mechanism...",
       "tags": [
         "reasoning",
@@ -80775,7 +80442,7 @@
       "ttsOptions": null,
       "videoOptions": null,
       "contextLength": 1048576,
-      "maxOutputTokens": 943718,
+      "maxOutputTokens": 384000,
       "description": "DeepSeek V4 Flash 0731 is a sparse mixture-of-experts model from DeepSeek, with 13B active parameters out of 284B total. This re-post-trained revision is suited for coding, reasoning, and agent workflows....",
       "tags": [
         "reasoning",
@@ -83447,7 +83114,7 @@
       "ttsOptions": null,
       "videoOptions": null,
       "contextLength": 131072,
-      "maxOutputTokens": 117964,
+      "maxOutputTokens": 16384,
       "description": "Gemma 3 introduces multimodality, supporting vision-language input and text outputs. It handles context windows up to 128k tokens, understands over 140 languages, and offers improved math, reasoning, and chat capabilities,...",
       "tags": [
         "vision",
@@ -85628,50 +85295,6 @@
     },
     {
       "providerId": "openrouter",
-      "id": "mistralai/devstral-2512",
-      "canonicalId": "openrouter/mistralai/devstral-2512",
-      "name": "Mistral: Devstral 2 2512",
-      "originProvider": "mistralai",
-      "inputs": [
-        "text",
-        "file"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "capabilities": {
-        "vision": false,
-        "functionCalling": true,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": false,
-        "fileInput": true,
-        "supportsStreaming": true,
-        "supportsSystemPrompt": true,
-        "reasoning": {
-          "supported": false,
-          "type": null,
-          "effortLevels": null,
-          "budgetTokens": null,
-          "canToggleOff": true,
-          "defaultState": "disabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": 262144,
-      "maxOutputTokens": 209715,
-      "description": "Devstral 2 is a state-of-the-art open-source model by Mistral AI specializing in agentic coding. It is a 123B-parameter dense transformer model supporting a 256K context window. Devstral 2 supports exploring...",
-      "tags": [
-        "tools",
-        "chat"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "openrouter",
       "id": "mistralai/ministral-14b-2512",
       "canonicalId": "openrouter/mistralai/ministral-14b-2512",
       "name": "Mistral: Ministral 3 14B 2512",
@@ -85845,94 +85468,6 @@
       "description": "A balanced model in the Ministral 3 family, Ministral 3 8B is a powerful, efficient tiny language model with vision capabilities.",
       "tags": [
         "vision",
-        "tools",
-        "chat"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "openrouter",
-      "id": "mistralai/mistral-large",
-      "canonicalId": "openrouter/mistralai/mistral-large",
-      "name": "Mistral Large",
-      "originProvider": "mistralai",
-      "inputs": [
-        "text",
-        "file"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "capabilities": {
-        "vision": false,
-        "functionCalling": true,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": false,
-        "fileInput": true,
-        "supportsStreaming": true,
-        "supportsSystemPrompt": true,
-        "reasoning": {
-          "supported": false,
-          "type": null,
-          "effortLevels": null,
-          "budgetTokens": null,
-          "canToggleOff": true,
-          "defaultState": "disabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": 128000,
-      "maxOutputTokens": 102400,
-      "description": "This is Mistral AI's flagship model, Mistral Large 2 (version `mistral-large-2407`). It's a proprietary weights-available model and excels at reasoning, code, JSON, chat, and more. Read the launch announcement [here](https://mistral.ai/news/mistral-large-2407/)....",
-      "tags": [
-        "tools",
-        "chat"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "openrouter",
-      "id": "mistralai/mistral-large-2407",
-      "canonicalId": "openrouter/mistralai/mistral-large-2407",
-      "name": "Mistral Large 2407",
-      "originProvider": "mistralai",
-      "inputs": [
-        "text",
-        "file"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "capabilities": {
-        "vision": false,
-        "functionCalling": true,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": false,
-        "fileInput": true,
-        "supportsStreaming": true,
-        "supportsSystemPrompt": true,
-        "reasoning": {
-          "supported": false,
-          "type": null,
-          "effortLevels": null,
-          "budgetTokens": null,
-          "canToggleOff": true,
-          "defaultState": "disabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": 131072,
-      "maxOutputTokens": 104857,
-      "description": "This is Mistral AI's flagship model, Mistral Large 2 (version mistral-large-2407). It's a proprietary weights-available model and excels at reasoning, code, JSON, chat, and more. Read the launch announcement [here](https://mistral.ai/news/mistral-large-2407/)....",
-      "tags": [
         "tools",
         "chat"
       ],
@@ -86224,50 +85759,6 @@
     },
     {
       "providerId": "openrouter",
-      "id": "mistralai/mistral-saba",
-      "canonicalId": "openrouter/mistralai/mistral-saba",
-      "name": "Mistral: Saba",
-      "originProvider": "mistralai",
-      "inputs": [
-        "text",
-        "file"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "capabilities": {
-        "vision": false,
-        "functionCalling": true,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": false,
-        "fileInput": true,
-        "supportsStreaming": true,
-        "supportsSystemPrompt": true,
-        "reasoning": {
-          "supported": false,
-          "type": null,
-          "effortLevels": null,
-          "budgetTokens": null,
-          "canToggleOff": true,
-          "defaultState": "disabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": 32768,
-      "maxOutputTokens": 26214,
-      "description": "Mistral Saba is a 24B-parameter language model specifically designed for the Middle East and South Asia, delivering accurate and contextually relevant responses while maintaining efficient performance. Trained on curated regional...",
-      "tags": [
-        "tools",
-        "chat"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "openrouter",
       "id": "mistralai/mistral-small-24b-instruct-2501",
       "canonicalId": "openrouter/mistralai/mistral-small-24b-instruct-2501",
       "name": "Mistral: Mistral Small 3",
@@ -86491,50 +85982,6 @@
       "description": "Mistral-Small-3.2-24B-Instruct-2506 is an updated 24B parameter model from Mistral optimized for instruction following, repetition reduction, and improved function calling. Compared to the 3.1 release, version 3.2 significantly improves accuracy on...",
       "tags": [
         "vision",
-        "tools",
-        "chat"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "openrouter",
-      "id": "mistralai/mixtral-8x22b-instruct",
-      "canonicalId": "openrouter/mistralai/mixtral-8x22b-instruct",
-      "name": "Mistral: Mixtral 8x22B Instruct",
-      "originProvider": "mistralai",
-      "inputs": [
-        "text",
-        "file"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "capabilities": {
-        "vision": false,
-        "functionCalling": true,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": false,
-        "fileInput": true,
-        "supportsStreaming": true,
-        "supportsSystemPrompt": true,
-        "reasoning": {
-          "supported": false,
-          "type": null,
-          "effortLevels": null,
-          "budgetTokens": null,
-          "canToggleOff": true,
-          "defaultState": "disabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": 65536,
-      "maxOutputTokens": 52428,
-      "description": "Mistral's official instruct fine-tuned version of [Mixtral 8x22B](/models/mistralai/mixtral-8x22b). It uses 39B active parameters out of 141B, offering unparalleled cost efficiency for its size. Its strengths include: - strong math, coding,...",
-      "tags": [
         "tools",
         "chat"
       ],
@@ -87690,135 +87137,6 @@
       "maxOutputTokens": null,
       "description": "Switchyard is an open-source model routing system that switches between multiple models to optimize the cost of requests. By default it will use OpenRouter market data to select the most...",
       "tags": [
-        "chat"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "openrouter",
-      "id": "openai/gpt-3.5-turbo-0613",
-      "canonicalId": "openrouter/openai/gpt-3.5-turbo-0613",
-      "name": "OpenAI: GPT-3.5 Turbo (older v0613)",
-      "originProvider": "openai",
-      "inputs": [
-        "text"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "capabilities": {
-        "vision": false,
-        "functionCalling": true,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": false,
-        "fileInput": false,
-        "supportsStreaming": true,
-        "supportsSystemPrompt": true,
-        "reasoning": {
-          "supported": false,
-          "type": null,
-          "effortLevels": null,
-          "budgetTokens": null,
-          "canToggleOff": true,
-          "defaultState": "disabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": 4095,
-      "maxOutputTokens": 3685,
-      "description": "GPT-3.5 Turbo is OpenAI's fastest model. It can understand and generate natural language or code, and is optimized for chat and traditional completion tasks.\n\nTraining data up to Sep 2021.",
-      "tags": [
-        "tools",
-        "chat"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "openrouter",
-      "id": "openai/gpt-3.5-turbo-16k",
-      "canonicalId": "openrouter/openai/gpt-3.5-turbo-16k",
-      "name": "OpenAI: GPT-3.5 Turbo 16k",
-      "originProvider": "openai",
-      "inputs": [
-        "text"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "capabilities": {
-        "vision": false,
-        "functionCalling": true,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": false,
-        "fileInput": false,
-        "supportsStreaming": true,
-        "supportsSystemPrompt": true,
-        "reasoning": {
-          "supported": false,
-          "type": null,
-          "effortLevels": null,
-          "budgetTokens": null,
-          "canToggleOff": true,
-          "defaultState": "disabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": 16385,
-      "maxOutputTokens": 4096,
-      "description": "This model offers four times the context length of gpt-3.5-turbo, allowing it to support approximately 20 pages of text in a single request at a higher cost. Training data: up...",
-      "tags": [
-        "tools",
-        "chat"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "openrouter",
-      "id": "openai/gpt-4",
-      "canonicalId": "openrouter/openai/gpt-4",
-      "name": "OpenAI: GPT-4",
-      "originProvider": "openai",
-      "inputs": [
-        "text"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "capabilities": {
-        "vision": false,
-        "functionCalling": true,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": false,
-        "fileInput": false,
-        "supportsStreaming": true,
-        "supportsSystemPrompt": true,
-        "reasoning": {
-          "supported": false,
-          "type": null,
-          "effortLevels": null,
-          "budgetTokens": null,
-          "canToggleOff": true,
-          "defaultState": "disabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": 8191,
-      "maxOutputTokens": 4096,
-      "description": "OpenAI's flagship model, GPT-4 is a large-scale multimodal language model capable of solving difficult problems with greater accuracy than previous models due to its broader general knowledge and advanced reasoning...",
-      "tags": [
-        "tools",
         "chat"
       ],
       "isDeprecated": false
@@ -92652,7 +91970,7 @@
       "ttsOptions": null,
       "videoOptions": null,
       "contextLength": 131072,
-      "maxOutputTokens": 65536,
+      "maxOutputTokens": 117964,
       "description": "gpt-oss-20b is an open-weight 21B parameter model released by OpenAI under the Apache 2.0 license. It uses a Mixture-of-Experts (MoE) architecture with 3.6B active parameters per forward pass, optimized for...",
       "tags": [
         "reasoning",
@@ -96966,7 +96284,7 @@
       "ttsOptions": null,
       "videoOptions": null,
       "contextLength": 1048576,
-      "maxOutputTokens": 64000,
+      "maxOutputTokens": 262144,
       "description": "Tencent: Hy4 preview is a mixture-of-experts model from Tencent, with 49B active parameters out of 770B total. It is designed for coding agents, complex tool-use workflows, and productivity tasks that...",
       "tags": [
         "reasoning",
@@ -98909,7 +98227,7 @@
       "ttsOptions": null,
       "videoOptions": null,
       "contextLength": 1048576,
-      "maxOutputTokens": 943718,
+      "maxOutputTokens": 131072,
       "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while...",
       "tags": [
         "vision",
@@ -101725,7 +101043,7 @@
       "videoOptions": null,
       "contextLength": 262144,
       "maxOutputTokens": null,
-      "description": "Gemma 4 26B A4B is a Google open multimodal model with 256K context, text, image, and video input, tools, and structured output.\n\nWeight Precision: FP8\n\nThis bot supports optional parameters for additional customization.",
+      "description": "Gemma 4 26B A4B is a Google open multimodal model with 256K context, text, image, and video input, tools, and structured output.\n\nWeight Precision: NVFP4\n\nThis bot supports optional parameters for additional customization.",
       "tags": [
         "chat",
         "vision",
@@ -145930,6 +145248,7 @@
         "structured-output",
         "tool-use",
         "vision",
+        "explicit-caching",
         "chat"
       ],
       "isDeprecated": false
