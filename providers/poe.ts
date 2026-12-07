@@ -123,7 +123,35 @@ const KNOWN_EFFORT_LEVELS: Set<string> = new Set([
   "max",
 ]);
 
+const NON_CHAT_OWNERS: Set<string> = new Set([
+  "fal",
+  "poe tools",
+  "opentools",
+  "gpt researcher",
+  "cartesia ai",
+]);
+
+const NON_CHAT_ID_PATTERN =
+  /(?:^|[-_])(kling|liveportrait|mochi|pika|seedance|seedream|flux|veo|sora|runway|luma|hailuo|happyhorse|grok-imagine|grok-imgn-video|qwen-image|restyler|imagen|dall-e|ideogram|recraft|stable-diffusion|sdxl|whisper|deepgram-nova|elevenlabs|tts|exa|linkup|deep-ai-search|gptzero|markitdown)(?:$|[-_0-9])|perplexity-.*(?:search|research)/i;
+
 // utils -------------------------------------
+
+function isNonChatPoeBot(raw: PoeRawModel): boolean {
+  const owner = raw.owned_by?.toLowerCase().trim() || "";
+  if (NON_CHAT_OWNERS.has(owner)) {
+    return true;
+  }
+
+  if (raw.pricing?.image) {
+    return true;
+  }
+
+  if (NON_CHAT_ID_PATTERN.test(raw.id)) {
+    return true;
+  }
+
+  return false;
+}
 
 function isKnownModality(mod: string): mod is Modality {
   return KNOWN_MODALITIES.has(mod);
@@ -171,7 +199,7 @@ export async function getPoeCatalog(): Promise<CatalogModel[]> {
     // Filter strictly to text models (output modality must be purely text)
     const rawOutputs = raw.architecture?.output_modalities || [];
     const isTextOnly = rawOutputs.length === 1 && rawOutputs[0] === "text";
-    if (!isTextOnly) {
+    if (!isTextOnly || isNonChatPoeBot(raw)) {
       continue;
     }
 
