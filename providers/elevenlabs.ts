@@ -180,7 +180,7 @@ export async function getElevenLabsCatalog(): Promise<CatalogModel[]> {
         functionCalling: false,
         webSearch: false,
         codeExecution: false,
-        realtime: true,
+        realtime: false,
         videoReasoning: false,
         fileInput: false,
         supportsStreaming: true,
