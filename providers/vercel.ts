@@ -1,4 +1,5 @@
 import { URL } from "../constants";
+import { getTtsOptionsForOrigin } from "../utils/tts-options";
 import { cleanDisplayName } from "../utils/format";
 import {
   CatalogModelSchema,
@@ -119,9 +120,7 @@ export async function getVercelCatalog(): Promise<CatalogModel[]> {
     const isEmbedding = raw.type === "embedding";
     const isImage = raw.type === "image";
     const isVideo = raw.type === "video";
-    const isRealtime =
-      raw.type === "realtime" ||
-      Boolean(raw.tags?.includes("websocket-speech"));
+    const isRealtime = raw.type === "realtime";
 
     // Normalize modalities: Vercel uses "pdf" for document files
     const rawInputs = (raw.modalities?.input || ["text"]).map((m) =>
@@ -172,17 +171,26 @@ export async function getVercelCatalog(): Promise<CatalogModel[]> {
       }
     }
 
+    const isTts =
+      !isRealtime &&
+      outputs.includes("audio") &&
+      !outputs.includes("text") &&
+      !raw.tags?.includes("music") &&
+      !raw.tags?.includes("sound-effects");
+
     // Build tags
     const tags: string[] = Array.from(new Set(raw.tags || []));
     if (isEmbedding && !tags.includes("embedding")) tags.push("embedding");
     if (isImage && !tags.includes("image")) tags.push("image");
     if (isVideo && !tags.includes("video")) tags.push("video");
+    if (isTts && !tags.includes("tts")) tags.push("tts");
     if (isReasoning && !tags.includes("reasoning")) tags.push("reasoning");
     if (isVision && !tags.includes("vision")) tags.push("vision");
-    if (!isEmbedding && !isImage && !isVideo && !tags.includes("chat"))
+    if (!isEmbedding && !isImage && !isVideo && !isTts && !tags.includes("chat"))
       tags.push("chat");
 
     const originProvider = raw.owned_by || modelId.split("/")[0] || "unknown";
+    const ttsOptions = isTts ? await getTtsOptionsForOrigin(originProvider) : null;
 
     const catalogModel: CatalogModel = {
       providerId: "vercel",
@@ -212,7 +220,7 @@ export async function getVercelCatalog(): Promise<CatalogModel[]> {
         },
       },
       imageOptions: null,
-      ttsOptions: null,
+      ttsOptions,
       videoOptions: null,
       contextLength: raw.context_window ?? null,
       maxOutputTokens: raw.max_tokens ?? null,

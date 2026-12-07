@@ -4,10 +4,13 @@ import { getLiteLlmModelDetails } from "../utils/litellm";
 import { cleanDisplayName } from "../utils/format";
 import {
   CatalogModelSchema,
+  TtsVoiceSchema,
   type CatalogModel,
   type ImageOptions,
   type Modality,
   type ReasoningEffortLevel,
+  type TtsOptions,
+  type TtsVoice,
   type VideoOptions,
 } from "../types";
 
@@ -67,6 +70,96 @@ export const XAI_VIDEO_OPTIONS: VideoOptions = {
   defaultResolution: "720p",
 };
 
+export const XAI_TTS_FORMATS = ["mp3", "wav", "pcm"];
+
+export const XAI_DEFAULT_TTS_VOICES: TtsVoice[] = [
+  { id: "eve", label: "Eve", gender: "female" },
+  { id: "ara", label: "Ara", gender: "female" },
+  { id: "rex", label: "Rex", gender: "male" },
+  { id: "sal", label: "Sal", gender: "neutral" },
+  { id: "leo", label: "Leo", gender: "male" },
+];
+
+export const XAI_TTS_OPTIONS: TtsOptions = {
+  voices: XAI_DEFAULT_TTS_VOICES,
+  formats: XAI_TTS_FORMATS,
+  speeds: null,
+};
+
+// Audio/voice models not always returned by xAI `/v1/models`
+export const XAI_AUDIO_MODELS: XAiRawModel[] = [
+  { id: "grok-tts", object: "model", owned_by: "xai" },
+  { id: "grok-voice-latest", object: "model", owned_by: "xai" },
+];
+
+type XAiRawVoice = {
+  voice_id?: string;
+  id?: string;
+  name?: string;
+  label?: string;
+  gender?: string;
+};
+
+let voicesPromise: Promise<TtsVoice[]> | null = null;
+
+/**
+ * Fetches built-in TTS voices from xAI `/v1/tts/voices` (cached per build),
+ * falling back to `XAI_DEFAULT_TTS_VOICES` if unavailable.
+ */
+export async function fetchXAiVoices(): Promise<TtsVoice[]> {
+  if (voicesPromise) {
+    return voicesPromise;
+  }
+
+  voicesPromise = (async () => {
+    try {
+      const response = await fetch(URL.XAI_TTS_VOICES, {
+        method: "GET",
+        headers: {
+          Authorization: `Bearer ${env.XAI_API_KEY}`,
+          "Content-Type": "application/json",
+        },
+      });
+
+      if (!response.ok) {
+        return XAI_DEFAULT_TTS_VOICES;
+      }
+
+      const json = (await response.json()) as
+        | XAiRawVoice[]
+        | { voices?: XAiRawVoice[]; data?: XAiRawVoice[] };
+      const rawVoices = Array.isArray(json)
+        ? json
+        : json.voices ?? json.data ?? [];
+
+      if (rawVoices.length === 0) {
+        return XAI_DEFAULT_TTS_VOICES;
+      }
+
+      return TtsVoiceSchema.array().parse(
+        rawVoices
+          .map((v) => {
+            const id = v.voice_id ?? v.id;
+            if (!id) return null;
+            const g = v.gender?.toLowerCase();
+            const gender =
+              g === "female" || g === "male" || g === "neutral" ? g : null;
+            return {
+              id,
+              label: v.label ?? v.name ?? cleanDisplayName(id),
+              gender,
+            };
+          })
+          .filter((v): v is NonNullable<typeof v> => v !== null),
+      );
+    } catch {
+      return XAI_DEFAULT_TTS_VOICES;
+    }
+  })();
+
+  return voicesPromise;
+}
+
 // functions ---------------------------------
 export async function fetchXAiModels(): Promise<XAiRawModel[]> {
   const response = await fetch(URL.XAI_MODELS, {
@@ -93,7 +186,20 @@ export async function fetchXAiModels(): Promise<XAiRawModel[]> {
  * to produce fully typed CatalogModel entries.
  */
 export async function getXAiCatalog(): Promise<CatalogModel[]> {
-  const rawModels = await fetchXAiModels();
+  const [fetchedModels, voices] = await Promise.all([
+    fetchXAiModels(),
+    fetchXAiVoices(),
+  ]);
+  const seenIds = new Set(fetchedModels.map((m) => m.id));
+  const rawModels = [
+    ...fetchedModels,
+    ...XAI_AUDIO_MODELS.filter((m) => !seenIds.has(m.id)),
+  ];
+  const xaiTtsOptions: TtsOptions = {
+    voices,
+    formats: XAI_TTS_FORMATS,
+    speeds: null,
+  };
   const catalogModels: CatalogModel[] = [];
 
   for (const raw of rawModels) {
@@ -107,9 +213,15 @@ export async function getXAiCatalog(): Promise<CatalogModel[]> {
         ? "video_generation"
         : modelId.includes("image")
           ? "image_generation"
-          : "chat");
+          : modelId.includes("tts")
+            ? "audio_speech"
+            : modelId.includes("voice")
+              ? "realtime"
+              : "chat");
     const isImage = mode === "image_generation";
     const isVideo = mode === "video_generation";
+    const isTts = mode === "audio_speech";
+    const isRealtime = mode === "realtime";
     const isAudio = mode === "audio_transcription";
 
     const isVision = Boolean(
@@ -123,7 +235,7 @@ export async function getXAiCatalog(): Promise<CatalogModel[]> {
         (rawEfforts && rawEfforts.length > 0) || lite?.supports_reasoning,
       );
     const hasTools = Boolean(
-      lite?.supports_function_calling ?? (!isImage && !isVideo),
+      lite?.supports_function_calling ?? (!isImage && !isVideo && !isTts),
     );
 
     // Build inputs and outputs directly from metadata
@@ -139,6 +251,12 @@ export async function getXAiCatalog(): Promise<CatalogModel[]> {
     } else if (isVideo) {
       outputs.length = 0;
       outputs.push("video");
+    } else if (isTts) {
+      outputs.length = 0;
+      outputs.push("audio");
+    } else if (isRealtime) {
+      inputs.push("audio");
+      outputs.push("audio");
     } else if (isAudio) {
       inputs.length = 0;
       inputs.push("audio");
@@ -156,9 +274,11 @@ export async function getXAiCatalog(): Promise<CatalogModel[]> {
     const tags: string[] = [];
     if (isImage) tags.push("image");
     if (isVideo) tags.push("video");
+    if (isTts) tags.push("tts", "audio");
+    if (isRealtime) tags.push("realtime");
     if (isReasoning) tags.push("reasoning");
     if (isVision) tags.push("vision");
-    if (!isImage && !isVideo && !isAudio) tags.push("chat");
+    if (!isImage && !isVideo && !isTts && !isAudio) tags.push("chat");
 
     const catalogModel: CatalogModel = {
       providerId: "xai",
@@ -173,11 +293,11 @@ export async function getXAiCatalog(): Promise<CatalogModel[]> {
         functionCalling: hasTools,
         webSearch: false,
         codeExecution: false,
-        realtime: false,
+        realtime: isRealtime,
         videoReasoning: false,
         fileInput: Boolean(lite?.supports_pdf_input),
-        supportsStreaming: !isImage,
-        supportsSystemPrompt: lite?.supports_system_messages ?? true,
+        supportsStreaming: !isImage && !isVideo,
+        supportsSystemPrompt: lite?.supports_system_messages ?? !isTts,
         reasoning: {
           supported: isReasoning,
           type: isReasoning ? "effort" : null,
@@ -188,7 +308,7 @@ export async function getXAiCatalog(): Promise<CatalogModel[]> {
         },
       },
       imageOptions: isImage ? XAI_IMAGE_OPTIONS : null,
-      ttsOptions: null,
+      ttsOptions: isTts ? xaiTtsOptions : null,
       videoOptions: isVideo ? XAI_VIDEO_OPTIONS : null,
       contextLength:
         raw.context_length ??

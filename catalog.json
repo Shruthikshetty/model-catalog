@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T07:46:16.172Z",
+  "updatedAt": "2026-12-07T07:56:29.983Z",
   "totalModels": 3054,
   "models": [
     {
@@ -18723,7 +18723,33 @@
       },
       "imageOptions": null,
       "ttsOptions": {
-        "voices": [],
+        "voices": [
+          {
+            "id": "Zephyr",
+            "label": "Zephyr",
+            "gender": "female"
+          },
+          {
+            "id": "Puck",
+            "label": "Puck",
+            "gender": "male"
+          },
+          {
+            "id": "Charon",
+            "label": "Charon",
+            "gender": "male"
+          },
+          {
+            "id": "Kore",
+            "label": "Kore",
+            "gender": "female"
+          },
+          {
+            "id": "Fenrir",
+            "label": "Fenrir",
+            "gender": "male"
+          }
+        ],
         "formats": [
           "mp3",
           "wav",
@@ -123802,7 +123828,7 @@
       "maxOutputTokens": null,
       "description": "AssemblyAI's text-to-speech model. Generates speech in English, Spanish, German, Italian, Portuguese, and French from a library of more than 4,000 voices.",
       "tags": [
-        "chat"
+        "tts"
       ],
       "isDeprecated": false
     },
@@ -126404,7 +126430,7 @@
         "functionCalling": false,
         "webSearch": false,
         "codeExecution": false,
-        "realtime": true,
+        "realtime": false,
         "videoReasoning": false,
         "fileInput": false,
         "supportsStreaming": true,
@@ -126419,14 +126445,137 @@
         }
       },
       "imageOptions": null,
-      "ttsOptions": null,
+      "ttsOptions": {
+        "voices": [
+          {
+            "id": "CwhRBWXzGAHq8TQ4Fs17",
+            "label": "Roger - Laid-Back, Casual, Resonant",
+            "gender": "male"
+          },
+          {
+            "id": "EXAVITQu4vr4xnSDxMaL",
+            "label": "Sarah - Mature, Reassuring, Confident",
+            "gender": "female"
+          },
+          {
+            "id": "FGY2WhTYpPnrIDTdsKH5",
+            "label": "Laura - Enthusiast, Quirky Attitude",
+            "gender": "female"
+          },
+          {
+            "id": "IKne3meq5aSn9XLyUdCD",
+            "label": "Charlie - Deep, Confident, Energetic",
+            "gender": "male"
+          },
+          {
+            "id": "JBFqnCBsd6RMkjVDRZzb",
+            "label": "George - Warm, Captivating Storyteller",
+            "gender": "male"
+          },
+          {
+            "id": "N2lVS1w4EtoT3dr4eOWO",
+            "label": "Callum - Husky Trickster",
+            "gender": "male"
+          },
+          {
+            "id": "SAz9YHcvj6GT2YYXdXww",
+            "label": "River - Relaxed, Neutral, Informative",
+            "gender": "neutral"
+          },
+          {
+            "id": "SOYHLrjzK2X1ezoPC6cr",
+            "label": "Harry - Fierce Warrior",
+            "gender": "male"
+          },
+          {
+            "id": "TX3LPaxmHKxFdv7VOQHJ",
+            "label": "Liam - Energetic, Social Media Creator",
+            "gender": "male"
+          },
+          {
+            "id": "Xb7hH8MSUJpSbSDYk0k2",
+            "label": "Alice - Clear, Engaging Educator",
+            "gender": "female"
+          },
+          {
+            "id": "XrExE9yKIg1WjnnlVkGX",
+            "label": "Matilda - Knowledgable, Professional",
+            "gender": "female"
+          },
+          {
+            "id": "bIHbv24MWmeRgasZH58o",
+            "label": "Will - Relaxed Optimist",
+            "gender": "male"
+          },
+          {
+            "id": "cgSgspJ2msm6clMCkdW9",
+            "label": "Jessica - Playful, Bright, Warm",
+            "gender": "female"
+          },
+          {
+            "id": "cjVigY5qzO86Huf0OWal",
+            "label": "Eric - Smooth, Trustworthy",
+            "gender": "male"
+          },
+          {
+            "id": "hpp4J3VqNfWAUOO0d1Us",
+            "label": "Bella - Professional, Bright, Warm",
+            "gender": "female"
+          },
+          {
+            "id": "iP95p4xoKVk53GoZ742B",
+            "label": "Chris - Charming, Down-to-Earth",
+            "gender": "male"
+          },
+          {
+            "id": "nPczCjzI2devNBz1zQrb",
+            "label": "Brian - Deep, Resonant and Comforting",
+            "gender": "male"
+          },
+          {
+            "id": "onwK4e9ZLuTAKqWW03F9",
+            "label": "Daniel - Steady Broadcaster",
+            "gender": "male"
+          },
+          {
+            "id": "pFZP5JQG7iQjIQuC4Bku",
+            "label": "Lily - Velvety Actress",
+            "gender": "female"
+          },
+          {
+            "id": "pNInz6obpgDQGcFmaJgB",
+            "label": "Adam - Dominant, Firm",
+            "gender": "male"
+          },
+          {
+            "id": "pqHfZKP75CvOlQylNhV4",
+            "label": "Bill - Wise, Mature, Balanced",
+            "gender": "male"
+          }
+        ],
+        "formats": [
+          "mp3_44100_128",
+          "mp3_44100_192",
+          "pcm_16000",
+          "pcm_22050",
+          "pcm_24000",
+          "pcm_44100",
+          "ulaw_8000",
+          "alaw_8000",
+          "opus_codecs"
+        ],
+        "speeds": {
+          "min": 0.5,
+          "max": 2
+        }
+      },
       "videoOptions": null,
       "contextLength": null,
       "maxOutputTokens": null,
       "description": "English-only text-to-speech optimized for ultra-low latency in real-time applications. Accepts up to 30,000 characters per request and is billed per input character.",
       "tags": [
         "websocket-speech",
-        "chat"
+        "tts"
       ],
       "isDeprecated": false
     },
@@ -126447,7 +126596,7 @@
         "functionCalling": false,
         "webSearch": false,
         "codeExecution": false,
-        "realtime": true,
+        "realtime": false,
         "videoReasoning": false,
         "fileInput": false,
         "supportsStreaming": true,
@@ -126462,14 +126611,137 @@
         }
       },
       "imageOptions": null,
-      "ttsOptions": null,
+      "ttsOptions": {
+        "voices": [
+          {
+            "id": "CwhRBWXzGAHq8TQ4Fs17",
+            "label": "Roger - Laid-Back, Casual, Resonant",
+            "gender": "male"
+          },
+          {
+            "id": "EXAVITQu4vr4xnSDxMaL",
+            "label": "Sarah - Mature, Reassuring, Confident",
+            "gender": "female"
+          },
+          {
+            "id": "FGY2WhTYpPnrIDTdsKH5",
+            "label": "Laura - Enthusiast, Quirky Attitude",
+            "gender": "female"
+          },
+          {
+            "id": "IKne3meq5aSn9XLyUdCD",
+            "label": "Charlie - Deep, Confident, Energetic",
+            "gender": "male"
+          },
+          {
+            "id": "JBFqnCBsd6RMkjVDRZzb",
+            "label": "George - Warm, Captivating Storyteller",
+            "gender": "male"
+          },
+          {
+            "id": "N2lVS1w4EtoT3dr4eOWO",
+            "label": "Callum - Husky Trickster",
+            "gender": "male"
+          },
+          {
+            "id": "SAz9YHcvj6GT2YYXdXww",
+            "label": "River - Relaxed, Neutral, Informative",
+            "gender": "neutral"
+          },
+          {
+            "id": "SOYHLrjzK2X1ezoPC6cr",
+            "label": "Harry - Fierce Warrior",
+            "gender": "male"
+          },
+          {
+            "id": "TX3LPaxmHKxFdv7VOQHJ",
+            "label": "Liam - Energetic, Social Media Creator",
+            "gender": "male"
+          },
+          {
+            "id": "Xb7hH8MSUJpSbSDYk0k2",
+            "label": "Alice - Clear, Engaging Educator",
+            "gender": "female"
+          },
+          {
+            "id": "XrExE9yKIg1WjnnlVkGX",
+            "label": "Matilda - Knowledgable, Professional",
+            "gender": "female"
+          },
+          {
+            "id": "bIHbv24MWmeRgasZH58o",
+            "label": "Will - Relaxed Optimist",
+            "gender": "male"
+          },
+          {
+            "id": "cgSgspJ2msm6clMCkdW9",
+            "label": "Jessica - Playful, Bright, Warm",
+            "gender": "female"
+          },
+          {
+            "id": "cjVigY5qzO86Huf0OWal",
+            "label": "Eric - Smooth, Trustworthy",
+            "gender": "male"
+          },
+          {
+            "id": "hpp4J3VqNfWAUOO0d1Us",
+            "label": "Bella - Professional, Bright, Warm",
+            "gender": "female"
+          },
+          {
+            "id": "iP95p4xoKVk53GoZ742B",
+            "label": "Chris - Charming, Down-to-Earth",
+            "gender": "male"
+          },
+          {
+            "id": "nPczCjzI2devNBz1zQrb",
+            "label": "Brian - Deep, Resonant and Comforting",
+            "gender": "male"
+          },
+          {
+            "id": "onwK4e9ZLuTAKqWW03F9",
+            "label": "Daniel - Steady Broadcaster",
+            "gender": "male"
+          },
+          {
+            "id": "pFZP5JQG7iQjIQuC4Bku",
+            "label": "Lily - Velvety Actress",
+            "gender": "female"
+          },
+          {
+            "id": "pNInz6obpgDQGcFmaJgB",
+            "label": "Adam - Dominant, Firm",
+            "gender": "male"
+          },
+          {
+            "id": "pqHfZKP75CvOlQylNhV4",
+            "label": "Bill - Wise, Mature, Balanced",
+            "gender": "male"
+          }
+        ],
+        "formats": [
+          "mp3_44100_128",
+          "mp3_44100_192",
+          "pcm_16000",
+          "pcm_22050",
+          "pcm_24000",
+          "pcm_44100",
+          "ulaw_8000",
+          "alaw_8000",
+          "opus_codecs"
+        ],
+        "speeds": {
+          "min": 0.5,
+          "max": 2
+        }
+      },
       "videoOptions": null,
       "contextLength": null,
       "maxOutputTokens": null,
       "description": "Ultra-low-latency text-to-speech for real-time applications in 32 languages. Accepts up to 40,000 characters per request and is billed per input character.",
       "tags": [
         "websocket-speech",
-        "chat"
+        "tts"
       ],
       "isDeprecated": false
     },
@@ -126490,7 +126762,7 @@
         "functionCalling": false,
         "webSearch": false,
         "codeExecution": false,
-        "realtime": true,
+        "realtime": false,
         "videoReasoning": false,
         "fileInput": false,
         "supportsStreaming": true,
@@ -126505,14 +126777,137 @@
         }
       },
       "imageOptions": null,
-      "ttsOptions": null,
+      "ttsOptions": {
+        "voices": [
+          {
+            "id": "CwhRBWXzGAHq8TQ4Fs17",
+            "label": "Roger - Laid-Back, Casual, Resonant",
+            "gender": "male"
+          },
+          {
+            "id": "EXAVITQu4vr4xnSDxMaL",
+            "label": "Sarah - Mature, Reassuring, Confident",
+            "gender": "female"
+          },
+          {
+            "id": "FGY2WhTYpPnrIDTdsKH5",
+            "label": "Laura - Enthusiast, Quirky Attitude",
+            "gender": "female"
+          },
+          {
+            "id": "IKne3meq5aSn9XLyUdCD",
+            "label": "Charlie - Deep, Confident, Energetic",
+            "gender": "male"
+          },
+          {
+            "id": "JBFqnCBsd6RMkjVDRZzb",
+            "label": "George - Warm, Captivating Storyteller",
+            "gender": "male"
+          },
+          {
+            "id": "N2lVS1w4EtoT3dr4eOWO",
+            "label": "Callum - Husky Trickster",
+            "gender": "male"
+          },
+          {
+            "id": "SAz9YHcvj6GT2YYXdXww",
+            "label": "River - Relaxed, Neutral, Informative",
+            "gender": "neutral"
+          },
+          {
+            "id": "SOYHLrjzK2X1ezoPC6cr",
+            "label": "Harry - Fierce Warrior",
+            "gender": "male"
+          },
+          {
+            "id": "TX3LPaxmHKxFdv7VOQHJ",
+            "label": "Liam - Energetic, Social Media Creator",
+            "gender": "male"
+          },
+          {
+            "id": "Xb7hH8MSUJpSbSDYk0k2",
+            "label": "Alice - Clear, Engaging Educator",
+            "gender": "female"
+          },
+          {
+            "id": "XrExE9yKIg1WjnnlVkGX",
+            "label": "Matilda - Knowledgable, Professional",
+            "gender": "female"
+          },
+          {
+            "id": "bIHbv24MWmeRgasZH58o",
+            "label": "Will - Relaxed Optimist",
+            "gender": "male"
+          },
+          {
+            "id": "cgSgspJ2msm6clMCkdW9",
+            "label": "Jessica - Playful, Bright, Warm",
+            "gender": "female"
+          },
+          {
+            "id": "cjVigY5qzO86Huf0OWal",
+            "label": "Eric - Smooth, Trustworthy",
+            "gender": "male"
+          },
+          {
+            "id": "hpp4J3VqNfWAUOO0d1Us",
+            "label": "Bella - Professional, Bright, Warm",
+            "gender": "female"
+          },
+          {
+            "id": "iP95p4xoKVk53GoZ742B",
+            "label": "Chris - Charming, Down-to-Earth",
+            "gender": "male"
+          },
+          {
+            "id": "nPczCjzI2devNBz1zQrb",
+            "label": "Brian - Deep, Resonant and Comforting",
+            "gender": "male"
+          },
+          {
+            "id": "onwK4e9ZLuTAKqWW03F9",
+            "label": "Daniel - Steady Broadcaster",
+            "gender": "male"
+          },
+          {
+            "id": "pFZP5JQG7iQjIQuC4Bku",
+            "label": "Lily - Velvety Actress",
+            "gender": "female"
+          },
+          {
+            "id": "pNInz6obpgDQGcFmaJgB",
+            "label": "Adam - Dominant, Firm",
+            "gender": "male"
+          },
+          {
+            "id": "pqHfZKP75CvOlQylNhV4",
+            "label": "Bill - Wise, Mature, Balanced",
+            "gender": "male"
+          }
+        ],
+        "formats": [
+          "mp3_44100_128",
+          "mp3_44100_192",
+          "pcm_16000",
+          "pcm_22050",
+          "pcm_24000",
+          "pcm_44100",
+          "ulaw_8000",
+          "alaw_8000",
+          "opus_codecs"
+        ],
+        "speeds": {
+          "min": 0.5,
+          "max": 2
+        }
+      },
       "videoOptions": null,
       "contextLength": null,
       "maxOutputTokens": null,
       "description": "Lifelike text-to-speech with consistent voice quality for long-form audio in 29 languages. Accepts up to 10,000 characters per request and is billed per input character.",
       "tags": [
         "websocket-speech",
-        "chat"
+        "tts"
       ],
       "isDeprecated": false
     },
@@ -126621,7 +127016,7 @@
         "functionCalling": false,
         "webSearch": false,
         "codeExecution": false,
-        "realtime": true,
+        "realtime": false,
         "videoReasoning": false,
         "fileInput": false,
         "supportsStreaming": true,
@@ -126636,14 +127031,137 @@
         }
       },
       "imageOptions": null,
-      "ttsOptions": null,
+      "ttsOptions": {
+        "voices": [
+          {
+            "id": "CwhRBWXzGAHq8TQ4Fs17",
+            "label": "Roger - Laid-Back, Casual, Resonant",
+            "gender": "male"
+          },
+          {
+            "id": "EXAVITQu4vr4xnSDxMaL",
+            "label": "Sarah - Mature, Reassuring, Confident",
+            "gender": "female"
+          },
+          {
+            "id": "FGY2WhTYpPnrIDTdsKH5",
+            "label": "Laura - Enthusiast, Quirky Attitude",
+            "gender": "female"
+          },
+          {
+            "id": "IKne3meq5aSn9XLyUdCD",
+            "label": "Charlie - Deep, Confident, Energetic",
+            "gender": "male"
+          },
+          {
+            "id": "JBFqnCBsd6RMkjVDRZzb",
+            "label": "George - Warm, Captivating Storyteller",
+            "gender": "male"
+          },
+          {
+            "id": "N2lVS1w4EtoT3dr4eOWO",
+            "label": "Callum - Husky Trickster",
+            "gender": "male"
+          },
+          {
+            "id": "SAz9YHcvj6GT2YYXdXww",
+            "label": "River - Relaxed, Neutral, Informative",
+            "gender": "neutral"
+          },
+          {
+            "id": "SOYHLrjzK2X1ezoPC6cr",
+            "label": "Harry - Fierce Warrior",
+            "gender": "male"
+          },
+          {
+            "id": "TX3LPaxmHKxFdv7VOQHJ",
+            "label": "Liam - Energetic, Social Media Creator",
+            "gender": "male"
+          },
+          {
+            "id": "Xb7hH8MSUJpSbSDYk0k2",
+            "label": "Alice - Clear, Engaging Educator",
+            "gender": "female"
+          },
+          {
+            "id": "XrExE9yKIg1WjnnlVkGX",
+            "label": "Matilda - Knowledgable, Professional",
+            "gender": "female"
+          },
+          {
+            "id": "bIHbv24MWmeRgasZH58o",
+            "label": "Will - Relaxed Optimist",
+            "gender": "male"
+          },
+          {
+            "id": "cgSgspJ2msm6clMCkdW9",
+            "label": "Jessica - Playful, Bright, Warm",
+            "gender": "female"
+          },
+          {
+            "id": "cjVigY5qzO86Huf0OWal",
+            "label": "Eric - Smooth, Trustworthy",
+            "gender": "male"
+          },
+          {
+            "id": "hpp4J3VqNfWAUOO0d1Us",
+            "label": "Bella - Professional, Bright, Warm",
+            "gender": "female"
+          },
+          {
+            "id": "iP95p4xoKVk53GoZ742B",
+            "label": "Chris - Charming, Down-to-Earth",
+            "gender": "male"
+          },
+          {
+            "id": "nPczCjzI2devNBz1zQrb",
+            "label": "Brian - Deep, Resonant and Comforting",
+            "gender": "male"
+          },
+          {
+            "id": "onwK4e9ZLuTAKqWW03F9",
+            "label": "Daniel - Steady Broadcaster",
+            "gender": "male"
+          },
+          {
+            "id": "pFZP5JQG7iQjIQuC4Bku",
+            "label": "Lily - Velvety Actress",
+            "gender": "female"
+          },
+          {
+            "id": "pNInz6obpgDQGcFmaJgB",
+            "label": "Adam - Dominant, Firm",
+            "gender": "male"
+          },
+          {
+            "id": "pqHfZKP75CvOlQylNhV4",
+            "label": "Bill - Wise, Mature, Balanced",
+            "gender": "male"
+          }
+        ],
+        "formats": [
+          "mp3_44100_128",
+          "mp3_44100_192",
+          "pcm_16000",
+          "pcm_22050",
+          "pcm_24000",
+          "pcm_44100",
+          "ulaw_8000",
+          "alaw_8000",
+          "opus_codecs"
+        ],
+        "speeds": {
+          "min": 0.5,
+          "max": 2
+        }
+      },
       "videoOptions": null,
       "contextLength": null,
       "maxOutputTokens": null,
       "description": "Emotionally rich text-to-speech with inline audio tags for delivery and expression, supporting more than 70 languages. Accepts up to 5,000 characters per request and is billed per input character, including audio tags.",
       "tags": [
         "websocket-speech",
-        "chat"
+        "tts"
       ],
       "isDeprecated": false
     },
@@ -126664,7 +127182,7 @@
         "functionCalling": false,
         "webSearch": false,
         "codeExecution": false,
-        "realtime": true,
+        "realtime": false,
         "videoReasoning": false,
         "fileInput": false,
         "supportsStreaming": true,
@@ -126679,14 +127197,137 @@
         }
       },
       "imageOptions": null,
-      "ttsOptions": null,
+      "ttsOptions": {
+        "voices": [
+          {
+            "id": "CwhRBWXzGAHq8TQ4Fs17",
+            "label": "Roger - Laid-Back, Casual, Resonant",
+            "gender": "male"
+          },
+          {
+            "id": "EXAVITQu4vr4xnSDxMaL",
+            "label": "Sarah - Mature, Reassuring, Confident",
+            "gender": "female"
+          },
+          {
+            "id": "FGY2WhTYpPnrIDTdsKH5",
+            "label": "Laura - Enthusiast, Quirky Attitude",
+            "gender": "female"
+          },
+          {
+            "id": "IKne3meq5aSn9XLyUdCD",
+            "label": "Charlie - Deep, Confident, Energetic",
+            "gender": "male"
+          },
+          {
+            "id": "JBFqnCBsd6RMkjVDRZzb",
+            "label": "George - Warm, Captivating Storyteller",
+            "gender": "male"
+          },
+          {
+            "id": "N2lVS1w4EtoT3dr4eOWO",
+            "label": "Callum - Husky Trickster",
+            "gender": "male"
+          },
+          {
+            "id": "SAz9YHcvj6GT2YYXdXww",
+            "label": "River - Relaxed, Neutral, Informative",
+            "gender": "neutral"
+          },
+          {
+            "id": "SOYHLrjzK2X1ezoPC6cr",
+            "label": "Harry - Fierce Warrior",
+            "gender": "male"
+          },
+          {
+            "id": "TX3LPaxmHKxFdv7VOQHJ",
+            "label": "Liam - Energetic, Social Media Creator",
+            "gender": "male"
+          },
+          {
+            "id": "Xb7hH8MSUJpSbSDYk0k2",
+            "label": "Alice - Clear, Engaging Educator",
+            "gender": "female"
+          },
+          {
+            "id": "XrExE9yKIg1WjnnlVkGX",
+            "label": "Matilda - Knowledgable, Professional",
+            "gender": "female"
+          },
+          {
+            "id": "bIHbv24MWmeRgasZH58o",
+            "label": "Will - Relaxed Optimist",
+            "gender": "male"
+          },
+          {
+            "id": "cgSgspJ2msm6clMCkdW9",
+            "label": "Jessica - Playful, Bright, Warm",
+            "gender": "female"
+          },
+          {
+            "id": "cjVigY5qzO86Huf0OWal",
+            "label": "Eric - Smooth, Trustworthy",
+            "gender": "male"
+          },
+          {
+            "id": "hpp4J3VqNfWAUOO0d1Us",
+            "label": "Bella - Professional, Bright, Warm",
+            "gender": "female"
+          },
+          {
+            "id": "iP95p4xoKVk53GoZ742B",
+            "label": "Chris - Charming, Down-to-Earth",
+            "gender": "male"
+          },
+          {
+            "id": "nPczCjzI2devNBz1zQrb",
+            "label": "Brian - Deep, Resonant and Comforting",
+            "gender": "male"
+          },
+          {
+            "id": "onwK4e9ZLuTAKqWW03F9",
+            "label": "Daniel - Steady Broadcaster",
+            "gender": "male"
+          },
+          {
+            "id": "pFZP5JQG7iQjIQuC4Bku",
+            "label": "Lily - Velvety Actress",
+            "gender": "female"
+          },
+          {
+            "id": "pNInz6obpgDQGcFmaJgB",
+            "label": "Adam - Dominant, Firm",
+            "gender": "male"
+          },
+          {
+            "id": "pqHfZKP75CvOlQylNhV4",
+            "label": "Bill - Wise, Mature, Balanced",
+            "gender": "male"
+          }
+        ],
+        "formats": [
+          "mp3_44100_128",
+          "mp3_44100_192",
+          "pcm_16000",
+          "pcm_22050",
+          "pcm_24000",
+          "pcm_44100",
+          "ulaw_8000",
+          "alaw_8000",
+          "opus_codecs"
+        ],
+        "speeds": {
+          "min": 0.5,
+          "max": 2
+        }
+      },
       "videoOptions": null,
       "contextLength": null,
       "maxOutputTokens": null,
       "description": "A low-latency Eleven v3 variant tuned for conversational agents, with expressive audio tags and support for more than 70 languages. Accepts up to 5,000 characters per request and is billed per input character.",
       "tags": [
         "websocket-speech",
-        "chat"
+        "tts"
       ],
       "isDeprecated": false
     },
@@ -126707,7 +127348,7 @@
         "functionCalling": false,
         "webSearch": false,
         "codeExecution": false,
-        "realtime": true,
+        "realtime": false,
         "videoReasoning": false,
         "fileInput": false,
         "supportsStreaming": true,
@@ -126722,14 +127363,137 @@
         }
       },
       "imageOptions": null,
-      "ttsOptions": null,
+      "ttsOptions": {
+        "voices": [
+          {
+            "id": "CwhRBWXzGAHq8TQ4Fs17",
+            "label": "Roger - Laid-Back, Casual, Resonant",
+            "gender": "male"
+          },
+          {
+            "id": "EXAVITQu4vr4xnSDxMaL",
+            "label": "Sarah - Mature, Reassuring, Confident",
+            "gender": "female"
+          },
+          {
+            "id": "FGY2WhTYpPnrIDTdsKH5",
+            "label": "Laura - Enthusiast, Quirky Attitude",
+            "gender": "female"
+          },
+          {
+            "id": "IKne3meq5aSn9XLyUdCD",
+            "label": "Charlie - Deep, Confident, Energetic",
+            "gender": "male"
+          },
+          {
+            "id": "JBFqnCBsd6RMkjVDRZzb",
+            "label": "George - Warm, Captivating Storyteller",
+            "gender": "male"
+          },
+          {
+            "id": "N2lVS1w4EtoT3dr4eOWO",
+            "label": "Callum - Husky Trickster",
+            "gender": "male"
+          },
+          {
+            "id": "SAz9YHcvj6GT2YYXdXww",
+            "label": "River - Relaxed, Neutral, Informative",
+            "gender": "neutral"
+          },
+          {
+            "id": "SOYHLrjzK2X1ezoPC6cr",
+            "label": "Harry - Fierce Warrior",
+            "gender": "male"
+          },
+          {
+            "id": "TX3LPaxmHKxFdv7VOQHJ",
+            "label": "Liam - Energetic, Social Media Creator",
+            "gender": "male"
+          },
+          {
+            "id": "Xb7hH8MSUJpSbSDYk0k2",
+            "label": "Alice - Clear, Engaging Educator",
+            "gender": "female"
+          },
+          {
+            "id": "XrExE9yKIg1WjnnlVkGX",
+            "label": "Matilda - Knowledgable, Professional",
+            "gender": "female"
+          },
+          {
+            "id": "bIHbv24MWmeRgasZH58o",
+            "label": "Will - Relaxed Optimist",
+            "gender": "male"
+          },
+          {
+            "id": "cgSgspJ2msm6clMCkdW9",
+            "label": "Jessica - Playful, Bright, Warm",
+            "gender": "female"
+          },
+          {
+            "id": "cjVigY5qzO86Huf0OWal",
+            "label": "Eric - Smooth, Trustworthy",
+            "gender": "male"
+          },
+          {
+            "id": "hpp4J3VqNfWAUOO0d1Us",
+            "label": "Bella - Professional, Bright, Warm",
+            "gender": "female"
+          },
+          {
+            "id": "iP95p4xoKVk53GoZ742B",
+            "label": "Chris - Charming, Down-to-Earth",
+            "gender": "male"
+          },
+          {
+            "id": "nPczCjzI2devNBz1zQrb",
+            "label": "Brian - Deep, Resonant and Comforting",
+            "gender": "male"
+          },
+          {
+            "id": "onwK4e9ZLuTAKqWW03F9",
+            "label": "Daniel - Steady Broadcaster",
+            "gender": "male"
+          },
+          {
+            "id": "pFZP5JQG7iQjIQuC4Bku",
+            "label": "Lily - Velvety Actress",
+            "gender": "female"
+          },
+          {
+            "id": "pNInz6obpgDQGcFmaJgB",
+            "label": "Adam - Dominant, Firm",
+            "gender": "male"
+          },
+          {
+            "id": "pqHfZKP75CvOlQylNhV4",
+            "label": "Bill - Wise, Mature, Balanced",
+            "gender": "male"
+          }
+        ],
+        "formats": [
+          "mp3_44100_128",
+          "mp3_44100_192",
+          "pcm_16000",
+          "pcm_22050",
+          "pcm_24000",
+          "pcm_44100",
+          "ulaw_8000",
+          "alaw_8000",
+          "opus_codecs"
+        ],
+        "speeds": {
+          "min": 0.5,
+          "max": 2
+        }
+      },
       "videoOptions": null,
       "contextLength": null,
       "maxOutputTokens": null,
       "description": "ElevenLabs' expressive text-to-speech model with audio tags for emotion and delivery, multilingual speech, and multi-speaker dialogue support. Accepts up to 10,000 characters per request and is billed per input character.",
       "tags": [
         "websocket-speech",
-        "chat"
+        "tts"
       ],
       "isDeprecated": false
     },
@@ -126750,7 +127514,7 @@
         "functionCalling": false,
         "webSearch": false,
         "codeExecution": false,
-        "realtime": true,
+        "realtime": false,
         "videoReasoning": false,
         "fileInput": false,
         "supportsStreaming": true,
@@ -126765,14 +127529,137 @@
         }
       },
       "imageOptions": null,
-      "ttsOptions": null,
+      "ttsOptions": {
+        "voices": [
+          {
+            "id": "CwhRBWXzGAHq8TQ4Fs17",
+            "label": "Roger - Laid-Back, Casual, Resonant",
+            "gender": "male"
+          },
+          {
+            "id": "EXAVITQu4vr4xnSDxMaL",
+            "label": "Sarah - Mature, Reassuring, Confident",
+            "gender": "female"
+          },
+          {
+            "id": "FGY2WhTYpPnrIDTdsKH5",
+            "label": "Laura - Enthusiast, Quirky Attitude",
+            "gender": "female"
+          },
+          {
+            "id": "IKne3meq5aSn9XLyUdCD",
+            "label": "Charlie - Deep, Confident, Energetic",
+            "gender": "male"
+          },
+          {
+            "id": "JBFqnCBsd6RMkjVDRZzb",
+            "label": "George - Warm, Captivating Storyteller",
+            "gender": "male"
+          },
+          {
+            "id": "N2lVS1w4EtoT3dr4eOWO",
+            "label": "Callum - Husky Trickster",
+            "gender": "male"
+          },
+          {
+            "id": "SAz9YHcvj6GT2YYXdXww",
+            "label": "River - Relaxed, Neutral, Informative",
+            "gender": "neutral"
+          },
+          {
+            "id": "SOYHLrjzK2X1ezoPC6cr",
+            "label": "Harry - Fierce Warrior",
+            "gender": "male"
+          },
+          {
+            "id": "TX3LPaxmHKxFdv7VOQHJ",
+            "label": "Liam - Energetic, Social Media Creator",
+            "gender": "male"
+          },
+          {
+            "id": "Xb7hH8MSUJpSbSDYk0k2",
+            "label": "Alice - Clear, Engaging Educator",
+            "gender": "female"
+          },
+          {
+            "id": "XrExE9yKIg1WjnnlVkGX",
+            "label": "Matilda - Knowledgable, Professional",
+            "gender": "female"
+          },
+          {
+            "id": "bIHbv24MWmeRgasZH58o",
+            "label": "Will - Relaxed Optimist",
+            "gender": "male"
+          },
+          {
+            "id": "cgSgspJ2msm6clMCkdW9",
+            "label": "Jessica - Playful, Bright, Warm",
+            "gender": "female"
+          },
+          {
+            "id": "cjVigY5qzO86Huf0OWal",
+            "label": "Eric - Smooth, Trustworthy",
+            "gender": "male"
+          },
+          {
+            "id": "hpp4J3VqNfWAUOO0d1Us",
+            "label": "Bella - Professional, Bright, Warm",
+            "gender": "female"
+          },
+          {
+            "id": "iP95p4xoKVk53GoZ742B",
+            "label": "Chris - Charming, Down-to-Earth",
+            "gender": "male"
+          },
+          {
+            "id": "nPczCjzI2devNBz1zQrb",
+            "label": "Brian - Deep, Resonant and Comforting",
+            "gender": "male"
+          },
+          {
+            "id": "onwK4e9ZLuTAKqWW03F9",
+            "label": "Daniel - Steady Broadcaster",
+            "gender": "male"
+          },
+          {
+            "id": "pFZP5JQG7iQjIQuC4Bku",
+            "label": "Lily - Velvety Actress",
+            "gender": "female"
+          },
+          {
+            "id": "pNInz6obpgDQGcFmaJgB",
+            "label": "Adam - Dominant, Firm",
+            "gender": "male"
+          },
+          {
+            "id": "pqHfZKP75CvOlQylNhV4",
+            "label": "Bill - Wise, Mature, Balanced",
+            "gender": "male"
+          }
+        ],
+        "formats": [
+          "mp3_44100_128",
+          "mp3_44100_192",
+          "pcm_16000",
+          "pcm_22050",
+          "pcm_24000",
+          "pcm_44100",
+          "ulaw_8000",
+          "alaw_8000",
+          "opus_codecs"
+        ],
+        "speeds": {
+          "min": 0.5,
+          "max": 2
+        }
+      },
       "videoOptions": null,
       "contextLength": null,
       "maxOutputTokens": null,
       "description": "A low-latency Eleven v4 variant for real-time and conversational applications, with expressive audio tags and multilingual speech. Accepts up to 10,000 characters per request and is billed per input character.",
       "tags": [
         "websocket-speech",
-        "chat"
+        "tts"
       ],
       "isDeprecated": false
     },
@@ -127127,7 +128014,7 @@
       "maxOutputTokens": null,
       "description": "Drama 3 is Fish Audio’s text-to-speech model, currently in preview, that lets you direct voice performances using natural-language instructions. It supports control over emotion, pacing, pauses, and vocal sounds, with tags that apply effects to specific words. Multi-speaker dialogue and directions written in different languages make it well suited to expressive voiceovers, character dialogue, and audio storytelling.",
       "tags": [
-        "chat"
+        "tts"
       ],
       "isDeprecated": false
     },
@@ -127169,7 +128056,7 @@
       "maxOutputTokens": null,
       "description": "Fish Audio S1 is trained on over 2 million hours of audio with online RLHF (GRPO). It achieves 0.8% WER and 0.4% CER on Seed TTS Eval. S1 supports open-domain emotion, tone, and special effect markers.",
       "tags": [
-        "chat"
+        "tts"
       ],
       "isDeprecated": false
     },
@@ -127211,7 +128098,7 @@
       "maxOutputTokens": null,
       "description": "Fish Audio S2 is the second-generation TTS model from Fish Audio. It's trained on over 10 million hours of audio across approximately 80 languages, and it introduces inline tag control: natural-language instructions embedded directly in your script at any position, giving you fine-grained direction over how speech is delivered at the word or phrase level.",
       "tags": [
-        "chat"
+        "tts"
       ],
       "isDeprecated": false
     },
@@ -127253,7 +128140,7 @@
       "maxOutputTokens": null,
       "description": "S2.1 Pro is Fish Audio's current state-of-the-art voice model — the best model we have, now available to every developer for free via API. It is a neural speech synthesis model designed for production-grade AI voice generation, with particular strengths in low-latency streaming, multilingual TTS, and voice cloning. ",
       "tags": [
-        "chat"
+        "tts"
       ],
       "isDeprecated": false
     },
@@ -127295,7 +128182,7 @@
       "maxOutputTokens": null,
       "description": "S3 Pro is Fish Audio's text-to-speech model for voice agents. It is faster, more natural and more accurate than S2.1 Pro, at the same price.",
       "tags": [
-        "chat"
+        "tts"
       ],
       "isDeprecated": false
     },
@@ -127337,7 +128224,7 @@
       "maxOutputTokens": null,
       "description": "S3 Pro Free is the same S3 Pro text-to-speech model on Fish Audio's free endpoint. It is slower and less reliable, with no latency or uptime guarantees, so it is not suited to realtime use.",
       "tags": [
-        "chat"
+        "tts"
       ],
       "isDeprecated": false
     },
@@ -128661,14 +129548,51 @@
         }
       },
       "imageOptions": null,
-      "ttsOptions": null,
+      "ttsOptions": {
+        "voices": [
+          {
+            "id": "Zephyr",
+            "label": "Zephyr",
+            "gender": "female"
+          },
+          {
+            "id": "Puck",
+            "label": "Puck",
+            "gender": "male"
+          },
+          {
+            "id": "Charon",
+            "label": "Charon",
+            "gender": "male"
+          },
+          {
+            "id": "Kore",
+            "label": "Kore",
+            "gender": "female"
+          },
+          {
+            "id": "Fenrir",
+            "label": "Fenrir",
+            "gender": "male"
+          }
+        ],
+        "formats": [
+          "mp3",
+          "wav",
+          "pcm"
+        ],
+        "speeds": {
+          "min": 0.25,
+          "max": 4
+        }
+      },
       "videoOptions": null,
       "contextLength": null,
       "maxOutputTokens": null,
       "description": "Gemini 3.8 Flash-Lite TTS is Google's preview text-to-speech model for low-latency, high-volume speech generation in 101 languages. It supports single- and multi-speaker speech, streaming synthesis, and style direction using the same request schema as Gemini 3.8 Flash TTS. Prebuilt and curated voices, voice design, and voice replication support read-aloud features and conversational voice agents.",
       "tags": [
-        "reasoning",
-        "chat"
+        "tts",
+        "reasoning"
       ],
       "isDeprecated": false
     },
@@ -128708,14 +129632,51 @@
         }
       },
       "imageOptions": null,
-      "ttsOptions": null,
+      "ttsOptions": {
+        "voices": [
+          {
+            "id": "Zephyr",
+            "label": "Zephyr",
+            "gender": "female"
+          },
+          {
+            "id": "Puck",
+            "label": "Puck",
+            "gender": "male"
+          },
+          {
+            "id": "Charon",
+            "label": "Charon",
+            "gender": "male"
+          },
+          {
+            "id": "Kore",
+            "label": "Kore",
+            "gender": "female"
+          },
+          {
+            "id": "Fenrir",
+            "label": "Fenrir",
+            "gender": "male"
+          }
+        ],
+        "formats": [
+          "mp3",
+          "wav",
+          "pcm"
+        ],
+        "speeds": {
+          "min": 0.25,
+          "max": 4
+        }
+      },
       "videoOptions": null,
       "contextLength": null,
       "maxOutputTokens": null,
       "description": "Gemini 3.8 Flash TTS is Google's preview text-to-speech model for expressive narration and multi-speaker dialogue in 130 languages. It supports line-by-line style direction, regional accents, streaming synthesis, and consistent long-form audio. Prebuilt and curated voices, voice design, and voice replication help creators produce audiobooks, studio narration, games, and podcasts.",
       "tags": [
-        "reasoning",
-        "chat"
+        "tts",
+        "reasoning"
       ],
       "isDeprecated": false
     },
@@ -132088,7 +133049,7 @@
       "maxOutputTokens": null,
       "description": "Microsoft AI's highest-fidelity text-to-speech model, with expressive multilingual voices and consistent speakers across long-form narration. Served through Azure Speech (preview).",
       "tags": [
-        "chat"
+        "tts"
       ],
       "isDeprecated": false
     },
@@ -132130,7 +133091,7 @@
       "maxOutputTokens": null,
       "description": "Microsoft AI's low-latency text-to-speech model for voice agents and assistants, with the expressive multilingual voices of MAI-Voice-2 at twice the speed.",
       "tags": [
-        "chat"
+        "tts"
       ],
       "isDeprecated": false
     },
@@ -132172,7 +133133,7 @@
       "maxOutputTokens": null,
       "description": "MAI-Voice-2.1 is our highest-fidelity, most expressive text-to-speech model, delivering rich, natural speech across 23 languages. It extends the MAI-Voice family with broad multilingual coverage, gated instant voice cloning, and strong long-form generation capabilities. With its detailed prosody, nuanced expressiveness, and studio-grade audio quality, MAI-Voice-2.1 is ideal for experiences where maximum voice quality and fidelity are required - long-form narration, brand-defining audio etc.",
       "tags": [
-        "chat"
+        "tts"
       ],
       "isDeprecated": false
     },
@@ -132214,7 +133175,7 @@
       "maxOutputTokens": null,
       "description": "MAI-Voice-2.1-Flash is a text-to-speech model built for fast, low-latency generation. It produces high- fidelity, natural, and expressive speech across 23 languages and supports gated instant voice cloning, all while being optimized for real-time responsiveness. Its human-like intonation, rhythm, and emotional nuance make it ideal for voice agents, assistants, and other interactive scenarios where latency and cost are critical.",
       "tags": [
-        "chat"
+        "tts"
       ],
       "isDeprecated": false
     },
@@ -133350,7 +134311,7 @@
       "maxOutputTokens": null,
       "description": "Generates natural, expressive speech with preset or cloned voices and inline controls for emotion and pace.",
       "tags": [
-        "chat"
+        "tts"
       ],
       "isDeprecated": false
     },
@@ -139975,13 +140936,93 @@
         }
       },
       "imageOptions": null,
-      "ttsOptions": null,
+      "ttsOptions": {
+        "voices": [
+          {
+            "id": "alloy",
+            "label": "Alloy",
+            "gender": null
+          },
+          {
+            "id": "ash",
+            "label": "Ash",
+            "gender": null
+          },
+          {
+            "id": "ballad",
+            "label": "Ballad",
+            "gender": null
+          },
+          {
+            "id": "coral",
+            "label": "Coral",
+            "gender": null
+          },
+          {
+            "id": "echo",
+            "label": "Echo",
+            "gender": null
+          },
+          {
+            "id": "fable",
+            "label": "Fable",
+            "gender": null
+          },
+          {
+            "id": "nova",
+            "label": "Nova",
+            "gender": null
+          },
+          {
+            "id": "onyx",
+            "label": "Onyx",
+            "gender": null
+          },
+          {
+            "id": "sage",
+            "label": "Sage",
+            "gender": null
+          },
+          {
+            "id": "shimmer",
+            "label": "Shimmer",
+            "gender": null
+          },
+          {
+            "id": "verse",
+            "label": "Verse",
+            "gender": null
+          },
+          {
+            "id": "marin",
+            "label": "Marin",
+            "gender": null
+          },
+          {
+            "id": "cedar",
+            "label": "Cedar",
+            "gender": null
+          }
+        ],
+        "formats": [
+          "mp3",
+          "opus",
+          "aac",
+          "flac",
+          "wav",
+          "pcm"
+        ],
+        "speeds": {
+          "min": 0.25,
+          "max": 4
+        }
+      },
       "videoOptions": null,
       "contextLength": null,
       "maxOutputTokens": null,
       "description": "TTS is a model that converts text to natural sounding spoken text.",
       "tags": [
-        "chat"
+        "tts"
       ],
       "isDeprecated": false
     },
@@ -140017,13 +141058,93 @@
         }
       },
       "imageOptions": null,
-      "ttsOptions": null,
+      "ttsOptions": {
+        "voices": [
+          {
+            "id": "alloy",
+            "label": "Alloy",
+            "gender": null
+          },
+          {
+            "id": "ash",
+            "label": "Ash",
+            "gender": null
+          },
+          {
+            "id": "ballad",
+            "label": "Ballad",
+            "gender": null
+          },
+          {
+            "id": "coral",
+            "label": "Coral",
+            "gender": null
+          },
+          {
+            "id": "echo",
+            "label": "Echo",
+            "gender": null
+          },
+          {
+            "id": "fable",
+            "label": "Fable",
+            "gender": null
+          },
+          {
+            "id": "nova",
+            "label": "Nova",
+            "gender": null
+          },
+          {
+            "id": "onyx",
+            "label": "Onyx",
+            "gender": null
+          },
+          {
+            "id": "sage",
+            "label": "Sage",
+            "gender": null
+          },
+          {
+            "id": "shimmer",
+            "label": "Shimmer",
+            "gender": null
+          },
+          {
+            "id": "verse",
+            "label": "Verse",
+            "gender": null
+          },
+          {
+            "id": "marin",
+            "label": "Marin",
+            "gender": null
+          },
+          {
+            "id": "cedar",
+            "label": "Cedar",
+            "gender": null
+          }
+        ],
+        "formats": [
+          "mp3",
+          "opus",
+          "aac",
+          "flac",
+          "wav",
+          "pcm"
+        ],
+        "speeds": {
+          "min": 0.25,
+          "max": 4
+        }
+      },
       "videoOptions": null,
       "contextLength": null,
       "maxOutputTokens": null,
       "description": "TTS is a model that converts text to natural sounding spoken text. The tts-1-hd model is optimized for high quality text-to-speech use cases.",
       "tags": [
-        "chat"
+        "tts"
       ],
       "isDeprecated": false
     },
@@ -142680,7 +143801,7 @@
       "maxOutputTokens": null,
       "description": "Generate speech with 5 expressive voices, speech tags, and telephony codecs.",
       "tags": [
-        "chat"
+        "tts"
       ],
       "isDeprecated": false
     },

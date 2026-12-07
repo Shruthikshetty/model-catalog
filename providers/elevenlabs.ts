@@ -98,38 +98,53 @@ export async function fetchElevenLabsModels(): Promise<ElevenLabsRawModel[]> {
   return Array.isArray(json) ? json : [];
 }
 
+let voicesPromise: Promise<TtsVoice[]> | null = null;
+
 /**
- * Fetches the available voices from ElevenLabs API
+ * Fetches the available voices from ElevenLabs API (cached per build)
  */
 export async function fetchElevenLabsVoices(): Promise<TtsVoice[]> {
-  const response = await fetch(URL.ELEVENLABS_VOICES, {
-    method: "GET",
-    headers: {
-      "xi-api-key": env.ELEVENLABS_API_KEY,
-      "Content-Type": "application/json",
-    },
-  });
-
-  if (!response.ok) {
-    return [];
+  if (voicesPromise) {
+    return voicesPromise;
   }
 
-  const json = (await response.json()) as ElevenLabsVoicesResponse;
-  const rawVoices = json.voices || [];
+  voicesPromise = (async () => {
+    const response = await fetch(URL.ELEVENLABS_VOICES, {
+      method: "GET",
+      headers: {
+        "xi-api-key": env.ELEVENLABS_API_KEY,
+        "Content-Type": "application/json",
+      },
+    });
 
-  return TtsVoiceSchema.array().parse(rawVoices.map((v) => {
-    let gender: "male" | "female" | "neutral" | undefined;
-    const g = v.labels?.gender?.toLowerCase();
-    if (g === "female") gender = "female";
-    else if (g === "male") gender = "male";
-    else if (g === "neutral") gender = "neutral";
+    if (!response.ok) {
+      return [];
+    }
 
-    return {
-      id: v.voice_id,
-      label: v.name,
-      ...(gender ? { gender } : {}),
-    };
-  }));
+    const json = (await response.json()) as ElevenLabsVoicesResponse;
+    const rawVoices = json.voices || [];
+
+    return TtsVoiceSchema.array().parse(
+      rawVoices.map((v) => {
+        let gender: "male" | "female" | "neutral" | undefined;
+        const g = v.labels?.gender?.toLowerCase();
+        if (g === "female") gender = "female";
+        else if (g === "male") gender = "male";
+        else if (g === "neutral") gender = "neutral";
+
+        return {
+          id: v.voice_id,
+          label: v.name,
+          ...(gender ? { gender } : {}),
+        };
+      }),
+    );
+  })().catch((err) => {
+    voicesPromise = null;
+    throw err;
+  });
+
+  return voicesPromise;
 }
 
 /**
