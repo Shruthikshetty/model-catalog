@@ -29,6 +29,9 @@ export const URL = {
   ANTHROPIC_MODELS: "https://api.anthropic.com/v1/models",
   NOKEEP_MODELS: "https://nokeep.ai/v1/models",
   NANOGPT_MODELS: "https://nano-gpt.com/api/v1/models?detailed=true",
+  NANOGPT_IMAGE_MODELS: "https://nano-gpt.com/api/v1/image-models?detailed=true",
+  NANOGPT_VIDEO_MODELS: "https://nano-gpt.com/api/v1/video-models?detailed=true",
+  NANOGPT_AUDIO_MODELS: "https://nano-gpt.com/api/v1/audio-models?detailed=true",
   // Provider/task model list: https://huggingface.co/docs/inference-providers/en/hub-api#list-models
   HUGGINGFACE_MODELS: "https://huggingface.co/api/models",
   // Chat/VLM model list: https://huggingface.co/docs/inference-providers/en/hub-api#list-openai-compatible-models
