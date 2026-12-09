@@ -120,6 +120,18 @@ export const VERTEX_EXPRESS_MODELS: readonly VertexStaticModel[] = [
 
   // Image Generation
   {
+    id: "gemini-nano-banana-3",
+    name: "Gemini Nano Banana 3",
+    provider: "google-vertex",
+    inputs: ["text"],
+    outputs: ["image"],
+    capabilities: {
+      vision: false,
+      videoReasoning: false,
+      realtime: false,
+    },
+  },
+  {
     id: "gemini-nano-banana-2.1",
     name: "Gemini Nano Banana 2.1",
     provider: "google-vertex",
