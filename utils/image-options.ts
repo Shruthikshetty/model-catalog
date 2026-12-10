@@ -1,4 +1,5 @@
 import { NANO_BANANA_IMAGE_OPTIONS } from "../constants/google-image-options";
+import { ALIBABA_IMAGE_OPTIONS } from "../providers/alibaba";
 import { OPENAI_IMAGE_OPTIONS } from "../providers/openai";
 import { XAI_IMAGE_OPTIONS } from "../providers/xai";
 import type { ImageOptions } from "../types";
@@ -48,11 +49,17 @@ export function getImageOptionsForOrigin(
       return NANO_BANANA_IMAGE_OPTIONS;
     case "spacexai":
     case "xai":
+    case "x-ai":
       return XAI_IMAGE_OPTIONS;
     case "bfl":
+    case "black-forest-labs":
       return BFL_IMAGE_OPTIONS;
     case "bytedance":
+    case "bytedance-seed":
       return BYTEDANCE_IMAGE_OPTIONS;
+    case "alibaba":
+    case "qwen":
+      return ALIBABA_IMAGE_OPTIONS;
     default:
       return null;
   }

@@ -59,15 +59,19 @@ export function getVideoOptionsForOrigin(
 ): VideoOptions | null {
   switch (originProvider.toLowerCase()) {
     case "bfl":
+    case "black-forest-labs":
       return BFL_VIDEO_OPTIONS;
     case "bytedance":
+    case "bytedance-seed":
       return BYTEDANCE_VIDEO_OPTIONS;
     case "google":
       return GOOGLE_VEO_VIDEO_OPTIONS;
     case "spacexai":
     case "xai":
+    case "x-ai":
       return XAI_VIDEO_OPTIONS;
     case "alibaba":
+    case "qwen":
     case "klingai":
       return STANDARD_VIDEO_OPTIONS;
     case "minimax":

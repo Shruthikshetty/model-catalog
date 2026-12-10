@@ -6,6 +6,9 @@ import {
   type ReasoningEffortLevel,
 } from "../types";
 import { cleanDisplayName } from "../utils/format";
+import { getImageOptionsForOrigin } from "../utils/image-options";
+import { getTtsOptionsForOrigin } from "../utils/tts-options";
+import { getVideoOptionsForOrigin } from "../utils/video-options";
 
 // types -------------------------------------
 // Source: https://openrouter.ai/docs/api-reference/models/get-models
@@ -35,6 +38,13 @@ export interface OpenRouterRawReasoning {
   default_effort?: string | null;
 }
 
+export interface OpenRouterRawPricing {
+  prompt?: string | null;
+  completion?: string | null;
+  web_search?: string | number | null;
+  [key: string]: unknown;
+}
+
 /**
  * Shape of a raw model object returned by OpenRouter's `/api/v1/models` endpoint.
  * Documentation: https://openrouter.ai/docs/api-reference/models/get-models
@@ -47,6 +57,7 @@ export type OpenRouterRawModel = {
   architecture?: OpenRouterRawArchitecture | null;
   top_provider?: OpenRouterRawTopProvider | null;
   per_request_limits?: OpenRouterRawPerRequestLimits | null;
+  pricing?: OpenRouterRawPricing | null;
   supported_parameters?: string[] | null;
   supported_voices?: string[] | null;
   expiration_date?: string | null;
@@ -91,22 +102,44 @@ export function isKnownEffortLevel(
 
 // functions ---------------------------------
 export async function fetchOpenRouterModels(): Promise<OpenRouterRawModel[]> {
-  const response = await fetch(URL.OPENROUTER_MODELS, {
-    method: "GET",
-    headers: {
-      "Content-Type": "application/json",
-    },
-  });
+  const urls = [
+    URL.OPENROUTER_MODELS,
+    URL.OPENROUTER_IMAGE_MODELS,
+    URL.OPENROUTER_VIDEO_MODELS,
+    URL.OPENROUTER_AUDIO_MODELS,
+  ];
 
-  if (!response.ok) {
-    const errorText = await response.text();
-    throw new Error(
-      `Failed to fetch models from OpenRouter API (${response.status}): ${errorText}`,
-    );
+  const lists = await Promise.all(
+    urls.map(async (url) => {
+      const response = await fetch(url, {
+        method: "GET",
+        headers: {
+          "Content-Type": "application/json",
+        },
+      });
+
+      if (!response.ok) {
+        const errorText = await response.text();
+        throw new Error(
+          `Failed to fetch models from OpenRouter API (${response.status}): ${errorText}`,
+        );
+      }
+
+      const json = (await response.json()) as OpenRouterModelsResponse;
+      return json.data || [];
+    }),
+  );
+
+  const byId = new Map<string, OpenRouterRawModel>();
+  for (const list of lists) {
+    for (const model of list) {
+      if (!byId.has(model.id)) {
+        byId.set(model.id, model);
+      }
+    }
   }
 
-  const json = (await response.json()) as OpenRouterModelsResponse;
-  return json.data || [];
+  return Array.from(byId.values());
 }
 
 /**
@@ -115,6 +148,7 @@ export async function fetchOpenRouterModels(): Promise<OpenRouterRawModel[]> {
  */
 export async function getOpenRouterCatalog(): Promise<CatalogModel[]> {
   const rawModels = await fetchOpenRouterModels();
+  console.log(rawModels);
   const catalogModels: CatalogModel[] = [];
 
   for (const raw of rawModels) {
@@ -139,8 +173,13 @@ export async function getOpenRouterCatalog(): Promise<CatalogModel[]> {
     const hasFileInput = inputs.includes("file");
 
     const hasTools = Boolean(raw.supported_parameters?.includes("tools"));
+    const hasWebSearchPricing =
+      raw.pricing?.web_search !== undefined &&
+      raw.pricing?.web_search !== null &&
+      Number(raw.pricing.web_search) > 0;
     const webSearch = Boolean(
-      raw.supported_parameters?.includes("web_search_options"),
+      raw.supported_parameters?.includes("web_search_options") ||
+        hasWebSearchPricing,
     );
 
     // Resolve reasoning configuration
@@ -186,6 +225,30 @@ export async function getOpenRouterCatalog(): Promise<CatalogModel[]> {
     if (!isImage && !isVideo && !isAudioOutput) tags.push("chat");
 
     const originProvider = modelId.split("/")[0] || "openrouter";
+    const isMusic = modelId.toLowerCase().includes("lyria");
+    const isTts = isAudioOutput && !isMusic;
+
+    const imageOptions = isImage
+      ? getImageOptionsForOrigin(originProvider)
+      : null;
+
+    let ttsOptions = isTts ? await getTtsOptionsForOrigin(originProvider) : null;
+    if (isTts && raw.supported_voices && raw.supported_voices.length > 0) {
+      const voices = raw.supported_voices.map((voice) => ({
+        id: voice,
+        label: cleanDisplayName(voice),
+        gender: null,
+      }));
+      ttsOptions = {
+        voices,
+        formats: ttsOptions?.formats ?? ["mp3", "wav"],
+        speeds: ttsOptions?.speeds ?? null,
+      };
+    }
+
+    const videoOptions = isVideo
+      ? getVideoOptionsForOrigin(originProvider)
+      : null;
 
     const catalogModel: CatalogModel = {
       providerId: "openrouter",
@@ -214,9 +277,9 @@ export async function getOpenRouterCatalog(): Promise<CatalogModel[]> {
           defaultState: defaultState,
         },
       },
-      imageOptions: null,
-      ttsOptions: null,
-      videoOptions: null,
+      imageOptions,
+      ttsOptions,
+      videoOptions,
       contextLength:
         raw.context_length ?? raw.top_provider?.context_length ?? null,
       maxOutputTokens:

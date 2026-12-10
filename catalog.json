@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T15:02:01.688Z",
-  "totalModels": 3656,
+  "updatedAt": "2026-12-10T04:09:24.368Z",
+  "totalModels": 3709,
   "models": [
     {
       "providerId": "alibaba",
@@ -1321,6 +1321,96 @@
       "contextLength": null,
       "maxOutputTokens": null,
       "description": "HappyOyster Directing is an open-world model featuring real-time interaction and immersive narrative generation. It creates world environments from multimodal (text/image) inputs, enabling continuous, text-driven real-time world evolution at any moment.",
+      "tags": [
+        "video-generation"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "alibaba",
+      "id": "happywan",
+      "canonicalId": "alibaba/happywan",
+      "name": "HappyWan",
+      "originProvider": "happywan",
+      "inputs": [
+        "text",
+        "image",
+        "audio",
+        "video"
+      ],
+      "outputs": [
+        "video"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": false,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": null,
+      "maxOutputTokens": null,
+      "description": "HappyWan is a next-generation, all-in-one video generation model supporting up to 70 multimodal reference inputs and the world’s first single-pass 45-second video generation. It enables precise editing of specific time segments and visual content, delivering lifelike, finely detailed visuals across diverse styles. With support for dozens of languages and dialects, HappyWan empowers video creators worldwide.",
+      "tags": [
+        "video-generation"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "alibaba",
+      "id": "happywan-prime",
+      "canonicalId": "alibaba/happywan-prime",
+      "name": "HappyWan-Prime",
+      "originProvider": "happywan",
+      "inputs": [
+        "text",
+        "image",
+        "audio",
+        "video"
+      ],
+      "outputs": [
+        "video"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": false,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": null,
+      "maxOutputTokens": null,
+      "description": "HappyWan-Prime is the accelerated version of HappyWan, matching the standard model's capabilities with omni-modal referencing of up to 70 inputs and single-pass generation of videos up to 45 seconds, delivering realistic, refined audiovisual experiences with significantly faster end-to-end speed.",
       "tags": [
         "video-generation"
       ],
@@ -3183,6 +3273,50 @@
     },
     {
       "providerId": "alibaba",
+      "id": "qwen-audio-3.1-understanding",
+      "canonicalId": "alibaba/qwen-audio-3.1-understanding",
+      "name": "Qwen-Audio-3.1-Understanding",
+      "originProvider": "qwen",
+      "inputs": [
+        "audio",
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": false,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 64000,
+      "maxOutputTokens": 64000,
+      "description": "Qwen-Audio-3.1-Understanding is an audio-language model that integrates\nautomatic speech recognition (ASR), speaker-diarized transcription, and general audio understanding. It supports speaker-diarized transcription for multi-speaker recordings, as well as content comprehension covering speech, environmental sounds, and music. Its core capabilities include: Speaker-Diarized Transcription (SDR): Generates transcripts linked to specific speakers along with timestamps, ensuring consistent speaker labeling across turns; it also handles short responses and overlapping speech. Multilingual and Dialect Recognition: Supports multiple languages, Chinese dialects, and code-switching; capable of transcribing dialects in their original form or converting them into Standard Mandarin. Recognition in Complex Scenarios: Handles speech recognition in challenging acoustic environments, including noisy settings, far-field conditions, and multi-speaker scenarios. Customization for Industry Entities and Keywords: Supports the recognition of specific business entities—such as personal names, product names, and technical terminology—along with custom keyword integration. Context-Aware Recognition: Leverages historical transcript data to assist in identifying homophones, technical terms, and specific entities. Native Refinement: Cleans up meaningless filler words and redundant repetitions, resolves self-corrections, and formats punctuation and text structure. Audio Content Description: Describes the content of speech, environmental sounds, and music, including acoustic environments, speaking styles, and musical characteristics. Audio Question Answering: Answers questions regarding audio content, acoustic features, and the temporal relationships between events. Sound Event Detection and Localization: Identifies sound events and locates the specific time intervals where they occur within a recording.",
+      "tags": [
+        "chat",
+        "stt"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "alibaba",
       "id": "qwen-flash",
       "canonicalId": "alibaba/qwen-flash",
       "name": "Qwen-Flash",
@@ -3892,16 +4026,12 @@
         "supportsStreaming": true,
         "supportsSystemPrompt": true,
         "reasoning": {
-          "supported": true,
-          "type": "effort",
-          "effortLevels": [
-            "low",
-            "medium",
-            "high"
-          ],
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
           "budgetTokens": null,
           "canToggleOff": true,
-          "defaultState": "enabled"
+          "defaultState": "disabled"
         }
       },
       "imageOptions": null,
@@ -3912,7 +4042,6 @@
       "description": "An ultra-large language model with hundreds of billions of parameters of the Qwen2.5 series. It supports inputs in multiple languages, such as Chinese and English. With the model's continuous upgrades, Qwen-Max will be updated periodically. If you wish to use a fixed version, use the snapshot version instead.",
       "tags": [
         "chat",
-        "reasoning",
         "tools"
       ],
       "isDeprecated": true
@@ -15072,6 +15201,175 @@
       "isDeprecated": false
     },
     {
+      "providerId": "elevenlabs",
+      "id": "eleven_voice_changer_v2",
+      "canonicalId": "elevenlabs/eleven_voice_changer_v2",
+      "name": "Voice Changer v2",
+      "originProvider": "elevenlabs",
+      "inputs": [
+        "text",
+        "audio"
+      ],
+      "outputs": [
+        "audio"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": false,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": false,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": {
+        "voices": [
+          {
+            "id": "CwhRBWXzGAHq8TQ4Fs17",
+            "label": "Roger - Laid-Back, Casual, Resonant",
+            "gender": "male"
+          },
+          {
+            "id": "EXAVITQu4vr4xnSDxMaL",
+            "label": "Sarah - Mature, Reassuring, Confident",
+            "gender": "female"
+          },
+          {
+            "id": "FGY2WhTYpPnrIDTdsKH5",
+            "label": "Laura - Enthusiast, Quirky Attitude",
+            "gender": "female"
+          },
+          {
+            "id": "IKne3meq5aSn9XLyUdCD",
+            "label": "Charlie - Deep, Confident, Energetic",
+            "gender": "male"
+          },
+          {
+            "id": "JBFqnCBsd6RMkjVDRZzb",
+            "label": "George - Warm, Captivating Storyteller",
+            "gender": "male"
+          },
+          {
+            "id": "N2lVS1w4EtoT3dr4eOWO",
+            "label": "Callum - Husky Trickster",
+            "gender": "male"
+          },
+          {
+            "id": "SAz9YHcvj6GT2YYXdXww",
+            "label": "River - Relaxed, Neutral, Informative",
+            "gender": "neutral"
+          },
+          {
+            "id": "SOYHLrjzK2X1ezoPC6cr",
+            "label": "Harry - Fierce Warrior",
+            "gender": "male"
+          },
+          {
+            "id": "TX3LPaxmHKxFdv7VOQHJ",
+            "label": "Liam - Energetic, Social Media Creator",
+            "gender": "male"
+          },
+          {
+            "id": "Xb7hH8MSUJpSbSDYk0k2",
+            "label": "Alice - Clear, Engaging Educator",
+            "gender": "female"
+          },
+          {
+            "id": "XrExE9yKIg1WjnnlVkGX",
+            "label": "Matilda - Knowledgable, Professional",
+            "gender": "female"
+          },
+          {
+            "id": "bIHbv24MWmeRgasZH58o",
+            "label": "Will - Relaxed Optimist",
+            "gender": "male"
+          },
+          {
+            "id": "cgSgspJ2msm6clMCkdW9",
+            "label": "Jessica - Playful, Bright, Warm",
+            "gender": "female"
+          },
+          {
+            "id": "cjVigY5qzO86Huf0OWal",
+            "label": "Eric - Smooth, Trustworthy",
+            "gender": "male"
+          },
+          {
+            "id": "hpp4J3VqNfWAUOO0d1Us",
+            "label": "Bella - Professional, Bright, Warm",
+            "gender": "female"
+          },
+          {
+            "id": "iP95p4xoKVk53GoZ742B",
+            "label": "Chris - Charming, Down-to-Earth",
+            "gender": "male"
+          },
+          {
+            "id": "nPczCjzI2devNBz1zQrb",
+            "label": "Brian - Deep, Resonant and Comforting",
+            "gender": "male"
+          },
+          {
+            "id": "onwK4e9ZLuTAKqWW03F9",
+            "label": "Daniel - Steady Broadcaster",
+            "gender": "male"
+          },
+          {
+            "id": "pFZP5JQG7iQjIQuC4Bku",
+            "label": "Lily - Velvety Actress",
+            "gender": "female"
+          },
+          {
+            "id": "pNInz6obpgDQGcFmaJgB",
+            "label": "Adam - Dominant, Firm",
+            "gender": "male"
+          },
+          {
+            "id": "pqHfZKP75CvOlQylNhV4",
+            "label": "Bill - Wise, Mature, Balanced",
+            "gender": "male"
+          }
+        ],
+        "formats": [
+          "mp3_44100_128",
+          "mp3_44100_192",
+          "pcm_16000",
+          "pcm_22050",
+          "pcm_24000",
+          "pcm_44100",
+          "ulaw_8000",
+          "alaw_8000",
+          "opus_codecs"
+        ],
+        "speeds": {
+          "min": 0.5,
+          "max": 2
+        }
+      },
+      "videoOptions": null,
+      "contextLength": 10000,
+      "maxOutputTokens": null,
+      "description": "Our most natural voice changer. Turns speech or singing into any voice while keeping your timing, emotion and delivery, in full 48 kHz quality.",
+      "tags": [
+        "audio",
+        "tts",
+        "sts",
+        "voice-conversion"
+      ],
+      "isDeprecated": false
+    },
+    {
       "providerId": "fireworks-ai",
       "id": "accounts/fireworks/models/deepseek-v4p1-flash",
       "canonicalId": "fireworks-ai/accounts/fireworks/models/deepseek-v4p1-flash",
@@ -16223,6 +16521,57 @@
     },
     {
       "providerId": "fireworks-ai",
+      "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1017-flex-spot",
+      "canonicalId": "fireworks-ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-flex-spot",
+      "name": "deepseek v4p1 flash 1017 flex spot",
+      "originProvider": "deepseek",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "effort",
+          "effortLevels": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "budgetTokens": null,
+          "canToggleOff": false,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1048576,
+      "maxOutputTokens": 393216,
+      "description": null,
+      "tags": [
+        "vision",
+        "reasoning",
+        "tools",
+        "chat",
+        "router"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "fireworks-ai",
       "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1017-spot",
       "canonicalId": "fireworks-ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-spot",
       "name": "deepseek v4p1 flash 1017 spot",
@@ -16325,6 +16674,57 @@
     },
     {
       "providerId": "fireworks-ai",
+      "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1017-us-spot",
+      "canonicalId": "fireworks-ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-us-spot",
+      "name": "deepseek v4p1 flash 1017 us spot",
+      "originProvider": "deepseek",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "effort",
+          "effortLevels": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "budgetTokens": null,
+          "canToggleOff": false,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1048576,
+      "maxOutputTokens": 393216,
+      "description": null,
+      "tags": [
+        "vision",
+        "reasoning",
+        "tools",
+        "chat",
+        "router"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "fireworks-ai",
       "id": "accounts/fireworks/routers/deepseek-v4p1-flash-spot",
       "canonicalId": "fireworks-ai/accounts/fireworks/routers/deepseek-v4p1-flash-spot",
       "name": "deepseek v4p1 flash spot",
@@ -16364,6 +16764,108 @@
       "videoOptions": null,
       "contextLength": 1048576,
       "maxOutputTokens": 393216,
+      "description": null,
+      "tags": [
+        "vision",
+        "reasoning",
+        "tools",
+        "chat",
+        "router"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "fireworks-ai",
+      "id": "accounts/fireworks/routers/deepseek-v4p1-flash-us-spot",
+      "canonicalId": "fireworks-ai/accounts/fireworks/routers/deepseek-v4p1-flash-us-spot",
+      "name": "deepseek v4p1 flash us spot",
+      "originProvider": "deepseek",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "effort",
+          "effortLevels": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "budgetTokens": null,
+          "canToggleOff": false,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1048576,
+      "maxOutputTokens": 393216,
+      "description": null,
+      "tags": [
+        "vision",
+        "reasoning",
+        "tools",
+        "chat",
+        "router"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "fireworks-ai",
+      "id": "accounts/fireworks/routers/ember-1-spot",
+      "canonicalId": "fireworks-ai/accounts/fireworks/routers/ember-1-spot",
+      "name": "ember 1 spot",
+      "originProvider": "fireworks_ai",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "effort",
+          "effortLevels": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "budgetTokens": null,
+          "canToggleOff": false,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1048576,
+      "maxOutputTokens": null,
       "description": null,
       "tags": [
         "vision",
@@ -16520,9 +17022,196 @@
     },
     {
       "providerId": "fireworks-ai",
+      "id": "accounts/fireworks/routers/glm-5p3-flash-flex-spot",
+      "canonicalId": "fireworks-ai/accounts/fireworks/routers/glm-5p3-flash-flex-spot",
+      "name": "glm 5p3 flash flex spot",
+      "originProvider": "zhipu",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": false,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1048576,
+      "maxOutputTokens": 1048576,
+      "description": null,
+      "tags": [
+        "vision",
+        "tools",
+        "chat",
+        "router"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "fireworks-ai",
+      "id": "accounts/fireworks/routers/glm-5p3-flash-spot",
+      "canonicalId": "fireworks-ai/accounts/fireworks/routers/glm-5p3-flash-spot",
+      "name": "glm 5p3 flash spot",
+      "originProvider": "zhipu",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": false,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1048576,
+      "maxOutputTokens": 1048576,
+      "description": null,
+      "tags": [
+        "vision",
+        "tools",
+        "chat",
+        "router"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "fireworks-ai",
+      "id": "accounts/fireworks/routers/glm-5p3-flash-us-spot",
+      "canonicalId": "fireworks-ai/accounts/fireworks/routers/glm-5p3-flash-us-spot",
+      "name": "glm 5p3 flash us spot",
+      "originProvider": "zhipu",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": false,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1048576,
+      "maxOutputTokens": 1048576,
+      "description": null,
+      "tags": [
+        "vision",
+        "tools",
+        "chat",
+        "router"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "fireworks-ai",
       "id": "accounts/fireworks/routers/glm-5p3-flex",
       "canonicalId": "fireworks-ai/accounts/fireworks/routers/glm-5p3-flex",
       "name": "glm 5p3 flex",
+      "originProvider": "zhipu",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "effort",
+          "effortLevels": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "budgetTokens": null,
+          "canToggleOff": false,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1048576,
+      "maxOutputTokens": 128000,
+      "description": null,
+      "tags": [
+        "reasoning",
+        "tools",
+        "chat",
+        "router"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "fireworks-ai",
+      "id": "accounts/fireworks/routers/glm-5p3-flex-spot",
+      "canonicalId": "fireworks-ai/accounts/fireworks/routers/glm-5p3-flex-spot",
+      "name": "glm 5p3 flex spot",
       "originProvider": "zhipu",
       "inputs": [
         "text"
@@ -16609,6 +17298,157 @@
       "maxOutputTokens": 128000,
       "description": null,
       "tags": [
+        "reasoning",
+        "tools",
+        "chat",
+        "router"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "fireworks-ai",
+      "id": "accounts/fireworks/routers/glm-5p3-us-spot",
+      "canonicalId": "fireworks-ai/accounts/fireworks/routers/glm-5p3-us-spot",
+      "name": "glm 5p3 us spot",
+      "originProvider": "zhipu",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "effort",
+          "effortLevels": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "budgetTokens": null,
+          "canToggleOff": false,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1048576,
+      "maxOutputTokens": 128000,
+      "description": null,
+      "tags": [
+        "reasoning",
+        "tools",
+        "chat",
+        "router"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "fireworks-ai",
+      "id": "accounts/fireworks/routers/hy4-flash-spot",
+      "canonicalId": "fireworks-ai/accounts/fireworks/routers/hy4-flash-spot",
+      "name": "hy4 flash spot",
+      "originProvider": "fireworks_ai",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "effort",
+          "effortLevels": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "budgetTokens": null,
+          "canToggleOff": false,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 524288,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "vision",
+        "reasoning",
+        "tools",
+        "chat",
+        "router"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "fireworks-ai",
+      "id": "accounts/fireworks/routers/inkling-2-mini-spot",
+      "canonicalId": "fireworks-ai/accounts/fireworks/routers/inkling-2-mini-spot",
+      "name": "inkling 2 mini spot",
+      "originProvider": "fireworks_ai",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "effort",
+          "effortLevels": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "budgetTokens": null,
+          "canToggleOff": false,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1048576,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "vision",
         "reasoning",
         "tools",
         "chat",
@@ -16720,6 +17560,108 @@
     },
     {
       "providerId": "fireworks-ai",
+      "id": "accounts/fireworks/routers/kimi-k3-us-spot",
+      "canonicalId": "fireworks-ai/accounts/fireworks/routers/kimi-k3-us-spot",
+      "name": "kimi k3 us spot",
+      "originProvider": "moonshot",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "effort",
+          "effortLevels": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "budgetTokens": null,
+          "canToggleOff": false,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1048576,
+      "maxOutputTokens": 131072,
+      "description": null,
+      "tags": [
+        "vision",
+        "reasoning",
+        "tools",
+        "chat",
+        "router"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "fireworks-ai",
+      "id": "accounts/fireworks/routers/kimi-k3p1-pro-spot",
+      "canonicalId": "fireworks-ai/accounts/fireworks/routers/kimi-k3p1-pro-spot",
+      "name": "kimi k3p1 pro spot",
+      "originProvider": "moonshot",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "effort",
+          "effortLevels": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "budgetTokens": null,
+          "canToggleOff": false,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1048576,
+      "maxOutputTokens": 131072,
+      "description": null,
+      "tags": [
+        "vision",
+        "reasoning",
+        "tools",
+        "chat",
+        "router"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "fireworks-ai",
       "id": "accounts/fireworks/routers/kimi-k3p1-pro-ultrafast",
       "canonicalId": "fireworks-ai/accounts/fireworks/routers/kimi-k3p1-pro-ultrafast",
       "name": "kimi k3p1 pro ultrafast",
@@ -16759,6 +17701,257 @@
       "videoOptions": null,
       "contextLength": 1048576,
       "maxOutputTokens": 131072,
+      "description": null,
+      "tags": [
+        "vision",
+        "reasoning",
+        "tools",
+        "chat",
+        "router"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "fireworks-ai",
+      "id": "accounts/fireworks/routers/kimi-k3p1-pro-us-spot",
+      "canonicalId": "fireworks-ai/accounts/fireworks/routers/kimi-k3p1-pro-us-spot",
+      "name": "kimi k3p1 pro us spot",
+      "originProvider": "moonshot",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "effort",
+          "effortLevels": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "budgetTokens": null,
+          "canToggleOff": false,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1048576,
+      "maxOutputTokens": 131072,
+      "description": null,
+      "tags": [
+        "vision",
+        "reasoning",
+        "tools",
+        "chat",
+        "router"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "fireworks-ai",
+      "id": "accounts/fireworks/routers/muse-spark-open-spot",
+      "canonicalId": "fireworks-ai/accounts/fireworks/routers/muse-spark-open-spot",
+      "name": "muse spark open spot",
+      "originProvider": "fireworks_ai",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "effort",
+          "effortLevels": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "budgetTokens": null,
+          "canToggleOff": false,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1048576,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "vision",
+        "reasoning",
+        "tools",
+        "chat",
+        "router"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "fireworks-ai",
+      "id": "accounts/fireworks/routers/nemotron-3-ultra-nvfp4-spot",
+      "canonicalId": "fireworks-ai/accounts/fireworks/routers/nemotron-3-ultra-nvfp4-spot",
+      "name": "nemotron 3 ultra nvfp4 spot",
+      "originProvider": "nvidia",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "effort",
+          "effortLevels": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "budgetTokens": null,
+          "canToggleOff": false,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 262144,
+      "maxOutputTokens": 32768,
+      "description": null,
+      "tags": [
+        "reasoning",
+        "tools",
+        "chat",
+        "router"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "fireworks-ai",
+      "id": "accounts/fireworks/routers/nemotron-lightning-3p5-30b-a3b-spot",
+      "canonicalId": "fireworks-ai/accounts/fireworks/routers/nemotron-lightning-3p5-30b-a3b-spot",
+      "name": "nemotron lightning 3p5 30b a3b spot",
+      "originProvider": "nvidia",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "effort",
+          "effortLevels": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "budgetTokens": null,
+          "canToggleOff": false,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 262144,
+      "maxOutputTokens": 32768,
+      "description": null,
+      "tags": [
+        "reasoning",
+        "tools",
+        "chat",
+        "router"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "fireworks-ai",
+      "id": "accounts/fireworks/routers/qwen4-max-spot",
+      "canonicalId": "fireworks-ai/accounts/fireworks/routers/qwen4-max-spot",
+      "name": "qwen4 max spot",
+      "originProvider": "qwen",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "effort",
+          "effortLevels": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "budgetTokens": null,
+          "canToggleOff": false,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 262144,
+      "maxOutputTokens": null,
       "description": null,
       "tags": [
         "vision",
@@ -19542,6 +20735,80 @@
     },
     {
       "providerId": "google",
+      "id": "gemini-nano-banana-3",
+      "canonicalId": "google/gemini-nano-banana-3",
+      "name": "Nano Banana 3",
+      "originProvider": "google",
+      "inputs": [
+        "text",
+        "image",
+        "video",
+        "file"
+      ],
+      "outputs": [
+        "image"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": false,
+        "webSearch": true,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": true,
+        "fileInput": true,
+        "supportsStreaming": false,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "budget",
+          "effortLevels": null,
+          "budgetTokens": {
+            "min": 0,
+            "max": 65536,
+            "default": 8192
+          },
+          "canToggleOff": true,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": {
+        "sizes": [],
+        "aspectRatios": [
+          "1:1",
+          "1:4",
+          "1:8",
+          "2:3",
+          "3:2",
+          "3:4",
+          "4:1",
+          "4:3",
+          "4:5",
+          "5:4",
+          "8:1",
+          "9:16",
+          "16:9",
+          "21:9"
+        ],
+        "qualities": null,
+        "styles": null,
+        "supportsSeed": false,
+        "providerParamKey": "google"
+      },
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 131072,
+      "maxOutputTokens": 65536,
+      "description": "Gemini Nano Banana 3.",
+      "tags": [
+        "image",
+        "reasoning",
+        "vision",
+        "video"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "google",
       "id": "gemini-omni-1.1-flash",
       "canonicalId": "google/gemini-omni-1.1-flash",
       "name": "Gemini Omni 1.1 Flash",
@@ -20719,6 +21986,70 @@
       "videoOptions": null,
       "contextLength": 131072,
       "maxOutputTokens": 32768,
+      "description": null,
+      "tags": [
+        "image-generation"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "google-vertex",
+      "id": "gemini-nano-banana-3",
+      "canonicalId": "google-vertex/gemini-nano-banana-3",
+      "name": "Gemini Nano Banana 3",
+      "originProvider": "google",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "image"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": false,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": {
+        "sizes": [],
+        "aspectRatios": [
+          "1:1",
+          "1:4",
+          "1:8",
+          "2:3",
+          "3:2",
+          "3:4",
+          "4:1",
+          "4:3",
+          "4:5",
+          "5:4",
+          "8:1",
+          "9:16",
+          "16:9",
+          "21:9"
+        ],
+        "qualities": null,
+        "styles": null,
+        "supportsSeed": false,
+        "providerParamKey": "google"
+      },
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 131072,
+      "maxOutputTokens": 65536,
       "description": null,
       "tags": [
         "image-generation"
@@ -23513,6 +24844,50 @@
       "ttsOptions": null,
       "videoOptions": null,
       "contextLength": 65536,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "huggingface",
+      "id": "Qwen/Qwen3.8-Flash-Next",
+      "canonicalId": "huggingface/Qwen/Qwen3.8-Flash-Next",
+      "name": "Qwen3.8 Flash Next",
+      "originProvider": "qwen",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": false,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 262144,
       "maxOutputTokens": null,
       "description": null,
       "tags": [
@@ -27521,6 +28896,132 @@
         "chat",
         "reasoning",
         "tools"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "nano-gpt",
+      "id": "alibaba/happy-wan",
+      "canonicalId": "nano-gpt/alibaba/happy-wan",
+      "name": "HappyWan",
+      "originProvider": "alibaba",
+      "inputs": [
+        "text",
+        "image",
+        "video",
+        "audio"
+      ],
+      "outputs": [
+        "video"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": false,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": true,
+        "fileInput": false,
+        "supportsStreaming": false,
+        "supportsSystemPrompt": false,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": {
+        "durations": [
+          5,
+          10
+        ],
+        "aspectRatios": [
+          "16:9",
+          "9:16",
+          "1:1"
+        ],
+        "resolutions": [
+          "720p",
+          "1080p"
+        ],
+        "defaultDuration": 5,
+        "defaultAspectRatio": "16:9",
+        "defaultResolution": "720p"
+      },
+      "contextLength": null,
+      "maxOutputTokens": null,
+      "description": "Generate or edit 2–45 s videos with native audio and up to 70 multimodal references across 7 modes. $0.05/s (480p), $0.10/s (720p), $0.20/s (1080p).",
+      "tags": [
+        "vision",
+        "video-generation"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "nano-gpt",
+      "id": "alibaba/happy-wan/prime",
+      "canonicalId": "nano-gpt/alibaba/happy-wan/prime",
+      "name": "HappyWan Prime",
+      "originProvider": "alibaba",
+      "inputs": [
+        "text",
+        "image",
+        "video",
+        "audio"
+      ],
+      "outputs": [
+        "video"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": false,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": true,
+        "fileInput": false,
+        "supportsStreaming": false,
+        "supportsSystemPrompt": false,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": {
+        "durations": [
+          5,
+          10
+        ],
+        "aspectRatios": [
+          "16:9",
+          "9:16",
+          "1:1"
+        ],
+        "resolutions": [
+          "720p",
+          "1080p"
+        ],
+        "defaultDuration": 5,
+        "defaultAspectRatio": "16:9",
+        "defaultResolution": "720p"
+      },
+      "contextLength": null,
+      "maxOutputTokens": null,
+      "description": "Higher-fidelity flagship tier for 2–45 s videos with native audio and up to 70 multimodal references across 7 modes. $0.068/s (480p), $0.14/s (720p), $0.28/s (1080p); input videos billed at 60%.",
+      "tags": [
+        "vision",
+        "video-generation"
       ],
       "isDeprecated": false
     },
@@ -31924,6 +33425,55 @@
     },
     {
       "providerId": "nano-gpt",
+      "id": "baidu/ernie-5.5-flash-preview",
+      "canonicalId": "nano-gpt/baidu/ernie-5.5-flash-preview",
+      "name": "ERNIE 5.5 Flash Preview",
+      "originProvider": "baidu",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "effort",
+          "effortLevels": [
+            "none",
+            "low",
+            "medium",
+            "high"
+          ],
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1024000,
+      "maxOutputTokens": null,
+      "description": "ERNIE 5.5 Flash Preview is Baidu's text model for coding, tool-based tasks, and knowledge work. It supports tool calling, structured output, and a 1,024,000-token context window. Choose high, medium, or low reasoning effort, or none to disable reasoning.",
+      "tags": [
+        "chat",
+        "reasoning",
+        "tools"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "nano-gpt",
       "id": "baidu/ernie-light-dt-1.0-intl",
       "canonicalId": "nano-gpt/baidu/ernie-light-dt-1.0-intl",
       "name": "ERNIE Light DT 1.0 (Intl)",
@@ -32336,6 +33886,69 @@
       "maxOutputTokens": null,
       "description": "Upscale MP4 videos to 1080p, 2K, or 4K with FLUX 3 super-resolution in precise (source-faithful) or creative (detail-enhancing) mode. Supports 1.5x–3x scaling up to 4K (3840×2160), up to 20 seconds and 50 MB. Pricing per billed second: Precise $0.084 (1080p), $0.15 (2K), $0.33 (4K); Creative $0.12 (1080p), $0.21 (2K), $0.474 (4K).",
       "tags": [
+        "video-generation"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "nano-gpt",
+      "id": "blackforestlabs/flux-3.1-video",
+      "canonicalId": "nano-gpt/blackforestlabs/flux-3.1-video",
+      "name": "FLUX 3.1 Video",
+      "originProvider": "blackforestlabs",
+      "inputs": [
+        "text",
+        "image",
+        "video",
+        "audio"
+      ],
+      "outputs": [
+        "video"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": false,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": true,
+        "fileInput": false,
+        "supportsStreaming": false,
+        "supportsSystemPrompt": false,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": {
+        "durations": [
+          5,
+          10
+        ],
+        "aspectRatios": [
+          "16:9",
+          "9:16",
+          "1:1"
+        ],
+        "resolutions": [
+          "720p",
+          "1080p"
+        ],
+        "defaultDuration": 5,
+        "defaultAspectRatio": "16:9",
+        "defaultResolution": "720p"
+      },
+      "contextLength": null,
+      "maxOutputTokens": null,
+      "description": "Generate or edit 5–20 s videos with native sound in 720p to 4K across text, image, multi-reference (up to 8 inputs), and video-edit modes, in Quality or Fast tiers.",
+      "tags": [
+        "vision",
         "video-generation"
       ],
       "isDeprecated": false
@@ -39956,6 +41569,50 @@
     },
     {
       "providerId": "nano-gpt",
+      "id": "creekside/qwen4-35b-a3b-uncensored",
+      "canonicalId": "nano-gpt/creekside/qwen4-35b-a3b-uncensored",
+      "name": "Qwen4 35B A3B Heretic (Creekside)",
+      "originProvider": "creekside",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "toggle",
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1048576,
+      "maxOutputTokens": 65536,
+      "description": "Catonooka’s Qwen4 35B A3B Heretic Abliterated checkpoint, hosted in FP8 by Creekside with zero data retention. A separate model from Kitani, Phala and Heabsy uncensored builds. Supports text input, tool calling and toggleable reasoning, with a 1,048,576-token context and up to 65,536 output tokens.",
+      "tags": [
+        "chat",
+        "reasoning",
+        "tools"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "nano-gpt",
       "id": "Cropper",
       "canonicalId": "nano-gpt/Cropper",
       "name": "Crop image",
@@ -40472,6 +42129,56 @@
       "tags": [
         "vision",
         "video-generation"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "nano-gpt",
+      "id": "dealignai/qwen4-35b-a3b-abliterated",
+      "canonicalId": "nano-gpt/dealignai/qwen4-35b-a3b-abliterated",
+      "name": "Qwen4 35B A3B Abliterated (DealignAI)",
+      "originProvider": "dealignai",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "effort",
+          "effortLevels": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "max"
+          ],
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 262144,
+      "maxOutputTokens": 128000,
+      "description": "DealignAI's abliterated (refusal-removed) edit of Qwen's open-weight Qwen4 35B A3B mixture-of-experts model (35B total, 3B active parameters), listed as FP8 (vendor-stated, unverified; public checkpoint reference is mixed-precision NVFP4). A separate checkpoint from other Qwen4 35B A3B abliterated models. Supports text chat, coding, tool calling, parallel tools, structured JSON output and optional reasoning (on by default; set reasoning effort to none to turn it off, or low, medium, high or max). Zero data retention applies.",
+      "tags": [
+        "chat",
+        "reasoning",
+        "tools"
       ],
       "isDeprecated": false
     },
@@ -48547,12 +50254,12 @@
         "supportsStreaming": true,
         "supportsSystemPrompt": true,
         "reasoning": {
-          "supported": false,
-          "type": null,
+          "supported": true,
+          "type": "toggle",
           "effortLevels": null,
           "budgetTokens": null,
           "canToggleOff": true,
-          "defaultState": "disabled"
+          "defaultState": "enabled"
         }
       },
       "imageOptions": null,
@@ -48564,6 +50271,7 @@
       "tags": [
         "chat",
         "vision",
+        "reasoning",
         "tools"
       ],
       "isDeprecated": false
@@ -51765,7 +53473,6 @@
       "inputs": [
         "text",
         "image",
-        "video",
         "file"
       ],
       "outputs": [
@@ -51777,7 +53484,7 @@
         "webSearch": false,
         "codeExecution": false,
         "realtime": false,
-        "videoReasoning": true,
+        "videoReasoning": false,
         "fileInput": true,
         "supportsStreaming": true,
         "supportsSystemPrompt": true,
@@ -54092,55 +55799,6 @@
       "description": "Heabsy's NVFP4 build of Qwen3.8-27B by Alibaba Cloud, with refusal removal based on huihui-ai's Huihui-Qwen3.8-27B-abliterated. Quantized and calibrated by Heabsy, with unpublished weights under the Heabsy Model License. Supports text input, tools, JSON output, and optional reasoning capped at 16,384 tokens within the output budget. This named build is separate from Qwen 3.8 27B Uncensored.",
       "tags": [
         "chat",
-        "reasoning",
-        "tools"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "nano-gpt",
-      "id": "heabsy/qwen4-35b-a3b-unc-fast",
-      "canonicalId": "nano-gpt/heabsy/qwen4-35b-a3b-unc-fast",
-      "name": "Qwen4 35B A3B Uncensored Fast by Heabsy",
-      "originProvider": "heabsy",
-      "inputs": [
-        "text",
-        "image"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "capabilities": {
-        "vision": true,
-        "functionCalling": true,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": false,
-        "fileInput": false,
-        "supportsStreaming": true,
-        "supportsSystemPrompt": true,
-        "reasoning": {
-          "supported": true,
-          "type": "effort",
-          "effortLevels": [
-            "none",
-            "high"
-          ],
-          "budgetTokens": null,
-          "canToggleOff": true,
-          "defaultState": "enabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": 1048576,
-      "maxOutputTokens": 131072,
-      "description": "Heabsy's NVFP4 uncensored build of Qwen4 35B A3B (heabsy/Qwen4-35B-A3B-Uncensored), hosted in the US. Supports text and image input, tool calling, JSON output, optional toggleable reasoning (off by default), and a 1M-token context window with up to 131,072 output tokens. This named build is separate from Qwen4 35B A3B Uncensored and Qwen4 35B A3B Uncensored TEE.",
-      "tags": [
-        "chat",
-        "vision",
         "reasoning",
         "tools"
       ],
@@ -57193,6 +58851,57 @@
       "contextLength": 262144,
       "maxOutputTokens": 32768,
       "description": "Ling 3.2 Air is inclusionAI's open-weight multimodal reasoning model, a hybrid-linear mixture-of-experts with 124B total and 5.5B active parameters, built for workflow automation and reasoning over professional documents. It accepts text and images, with a 256K-token context window and up to 32K output tokens. Thinking is enabled by default and can be turned off in settings.",
+      "tags": [
+        "chat",
+        "vision",
+        "reasoning",
+        "tools"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "nano-gpt",
+      "id": "inclusionai/ling-3.2-flash",
+      "canonicalId": "nano-gpt/inclusionai/ling-3.2-flash",
+      "name": "Ling 3.2 Flash",
+      "originProvider": "inclusionai",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "effort",
+          "effortLevels": [
+            "none",
+            "low",
+            "medium",
+            "high"
+          ],
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1048576,
+      "maxOutputTokens": 262144,
+      "description": "Ling 3.2 Flash is inclusionAI's hybrid reasoning model for long-context conversations, coding, and agent workflows. It accepts text and images, with a 1M-token context window and up to 262K output tokens. Thinking is enabled by default and can be turned off in settings.",
       "tags": [
         "chat",
         "vision",
@@ -63926,6 +65635,55 @@
     },
     {
       "providerId": "nano-gpt",
+      "id": "lyber/ling-3.2-flash-abliterated",
+      "canonicalId": "nano-gpt/lyber/ling-3.2-flash-abliterated",
+      "name": "Ling 3.2 Flash Uncensored (Lyber)",
+      "originProvider": "lyber",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "effort",
+          "effortLevels": [
+            "none",
+            "high"
+          ],
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1048576,
+      "maxOutputTokens": 262144,
+      "description": "Lyber.ai's uncensored version of inclusionAI's Ling 3.2 Flash, served at NVFP4 with MTP on Lyber-managed GPU workers (not zero-data-retention qualified). Thinking is on by default and can be turned off. Supports tool calling, structured output and image input (up to 16 images per request). Its behavior and response quality may differ from Ling 3.2 Flash.",
+      "tags": [
+        "chat",
+        "vision",
+        "reasoning",
+        "tools"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "nano-gpt",
       "id": "marigold-v2",
       "canonicalId": "nano-gpt/marigold-v2",
       "name": "Marigold V2 Depth",
@@ -64105,52 +65863,6 @@
       "description": "Tailored for deep reasoning, long-form generation, and RAG workloads. 32K token context window.",
       "tags": [
         "chat"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "nano-gpt",
-      "id": "meituan/longcat-2.5-preview",
-      "canonicalId": "nano-gpt/meituan/longcat-2.5-preview",
-      "name": "LongCat 2.5 Preview",
-      "originProvider": "meituan",
-      "inputs": [
-        "text",
-        "image"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "capabilities": {
-        "vision": true,
-        "functionCalling": true,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": false,
-        "fileInput": false,
-        "supportsStreaming": true,
-        "supportsSystemPrompt": true,
-        "reasoning": {
-          "supported": true,
-          "type": "toggle",
-          "effortLevels": null,
-          "budgetTokens": null,
-          "canToggleOff": true,
-          "defaultState": "enabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": 1000000,
-      "maxOutputTokens": 131072,
-      "description": "LongCat 2.5 Preview is Meituan's multimodal model for long-context analysis, coding, and agent workflows. It supports image input, tool calling, optional extended thinking, a 1M-token context window, and up to 128K output tokens.",
-      "tags": [
-        "chat",
-        "vision",
-        "reasoning",
-        "tools"
       ],
       "isDeprecated": false
     },
@@ -64547,6 +66259,60 @@
       "contextLength": 1048576,
       "maxOutputTokens": null,
       "description": "Meta's Muse Ember is the smallest and most efficient Muse model, built for the work agents repeat all day: tool calls, coding-agent subtasks, routing, and extraction. It accepts text, images, audio, video, and PDF documents across a one-million-token context window, supports tool calling and structured output, and always reasons before answering.",
+      "tags": [
+        "chat",
+        "vision",
+        "reasoning",
+        "tools"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "nano-gpt",
+      "id": "meta/muse-ember-1.1",
+      "canonicalId": "nano-gpt/meta/muse-ember-1.1",
+      "name": "Muse Ember 1.1",
+      "originProvider": "meta",
+      "inputs": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": true,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "effort",
+          "effortLevels": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1048576,
+      "maxOutputTokens": 524288,
+      "description": "Meta's Muse Ember 1.1 is an updated, lower-cost release of Meta's smallest and most efficient Muse model, built for high-volume agentic work, coding subtasks, tool calling, routing, and structured extraction. It accepts text, images, and PDF documents across a 1,048,576-token context window with up to 524,288 output tokens, supports tool calling and structured output, and always reasons before answering with configurable effort from minimal to max.",
       "tags": [
         "chat",
         "vision",
@@ -65107,6 +66873,59 @@
         "vision",
         "reasoning",
         "tools"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "nano-gpt",
+      "id": "meta/sam-3.1/image",
+      "canonicalId": "nano-gpt/meta/sam-3.1/image",
+      "name": "SAM 3.1 Image Segmentation",
+      "originProvider": "meta",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "image"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": false,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": false,
+        "supportsSystemPrompt": false,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": {
+        "sizes": [
+          "auto"
+        ],
+        "aspectRatios": null,
+        "qualities": null,
+        "styles": null,
+        "supportsSeed": true,
+        "providerParamKey": "nanogpt"
+      },
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": null,
+      "maxOutputTokens": null,
+      "description": "Meta SAM 3.1 segments and isolates objects in images from text concepts, coordinate points, or bounding boxes. Return the masked image or raw segmentation mask(s), with optional confidence scores and normalized bounding boxes.",
+      "tags": [
+        "vision",
+        "image-generation"
       ],
       "isDeprecated": false
     },
@@ -69941,6 +71760,148 @@
     },
     {
       "providerId": "nano-gpt",
+      "id": "minimax/speech-02-turbo",
+      "canonicalId": "nano-gpt/minimax/speech-02-turbo",
+      "name": "MiniMax Speech 02 Turbo",
+      "originProvider": "minimax",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "audio"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": false,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": false,
+        "supportsSystemPrompt": false,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": {
+        "voices": [
+          {
+            "id": "Wise_Woman",
+            "label": "Wise_Woman",
+            "gender": null
+          },
+          {
+            "id": "Friendly_Person",
+            "label": "Friendly_Person",
+            "gender": null
+          },
+          {
+            "id": "Inspirational_girl",
+            "label": "Inspirational_girl",
+            "gender": null
+          },
+          {
+            "id": "Deep_Voice_Man",
+            "label": "Deep_Voice_Man",
+            "gender": null
+          },
+          {
+            "id": "Calm_Woman",
+            "label": "Calm_Woman",
+            "gender": null
+          },
+          {
+            "id": "Casual_Guy",
+            "label": "Casual_Guy",
+            "gender": null
+          },
+          {
+            "id": "Lively_Girl",
+            "label": "Lively_Girl",
+            "gender": null
+          },
+          {
+            "id": "Patient_Man",
+            "label": "Patient_Man",
+            "gender": null
+          },
+          {
+            "id": "Young_Knight",
+            "label": "Young_Knight",
+            "gender": null
+          },
+          {
+            "id": "Determined_Man",
+            "label": "Determined_Man",
+            "gender": null
+          },
+          {
+            "id": "Lovely_Girl",
+            "label": "Lovely_Girl",
+            "gender": null
+          },
+          {
+            "id": "Decent_Boy",
+            "label": "Decent_Boy",
+            "gender": null
+          },
+          {
+            "id": "Imposing_Manner",
+            "label": "Imposing_Manner",
+            "gender": null
+          },
+          {
+            "id": "Elegant_Man",
+            "label": "Elegant_Man",
+            "gender": null
+          },
+          {
+            "id": "Abbess",
+            "label": "Abbess",
+            "gender": null
+          },
+          {
+            "id": "Sweet_Girl_2",
+            "label": "Sweet_Girl_2",
+            "gender": null
+          },
+          {
+            "id": "Exuberant_Girl",
+            "label": "Exuberant_Girl",
+            "gender": null
+          }
+        ],
+        "formats": [
+          "mp3",
+          "wav",
+          "opus",
+          "aac",
+          "flac",
+          "pcm"
+        ],
+        "speeds": {
+          "min": 0.25,
+          "max": 4
+        }
+      },
+      "videoOptions": null,
+      "contextLength": null,
+      "maxOutputTokens": null,
+      "description": "Fast MiniMax Speech-02 Turbo text-to-speech with 17 built-in voices, emotion, pitch, volume, speed, and language controls up to 5,000 characters.",
+      "tags": [
+        "tts"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "nano-gpt",
       "id": "mirelo-ai/sfx1.6/extend-audio",
       "canonicalId": "nano-gpt/mirelo-ai/sfx1.6/extend-audio",
       "name": "Mirelo SFX1.6 Extend Audio",
@@ -73634,6 +75595,78 @@
     },
     {
       "providerId": "nano-gpt",
+      "id": "nano-banana-3",
+      "canonicalId": "nano-gpt/nano-banana-3",
+      "name": "Nano Banana 3",
+      "originProvider": "gemini",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "image"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": false,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": false,
+        "supportsSystemPrompt": false,
+        "reasoning": {
+          "supported": true,
+          "type": "toggle",
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": {
+        "sizes": [
+          "1k",
+          "2k",
+          "4k"
+        ],
+        "aspectRatios": [
+          "auto",
+          "1:1",
+          "2:3",
+          "3:2",
+          "3:4",
+          "4:3",
+          "4:5",
+          "5:4",
+          "9:16",
+          "16:9",
+          "21:9",
+          "1:4",
+          "4:1",
+          "1:8",
+          "8:1"
+        ],
+        "qualities": null,
+        "styles": null,
+        "supportsSeed": true,
+        "providerParamKey": "nanogpt"
+      },
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": null,
+      "maxOutputTokens": null,
+      "description": "Google’s Nano Banana 3 image generation and editing model, succeeding Nano Banana 2.1. Generate from text or combine and edit up to 14 reference images with 1K, 2K and 4K output, flexible aspect ratios and optional thinking. Billed on actual usage at $1.50/$7.50/$30 per million input/thinking/image tokens and $0.014 per web search.\n\nCan do NSFW: No\n\nWarning: provider may store generated media indefinitely.",
+      "tags": [
+        "vision",
+        "reasoning",
+        "image-generation"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "nano-gpt",
       "id": "nano-banana-edit",
       "canonicalId": "nano-gpt/nano-banana-edit",
       "name": "Nano Banana Edit",
@@ -74225,105 +76258,6 @@
     },
     {
       "providerId": "nano-gpt",
-      "id": "nex-agi/nex-n2.5-mini",
-      "canonicalId": "nano-gpt/nex-agi/nex-n2.5-mini",
-      "name": "Nex N2.5 Mini",
-      "originProvider": "nex-agi",
-      "inputs": [
-        "text",
-        "image"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "capabilities": {
-        "vision": true,
-        "functionCalling": false,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": false,
-        "fileInput": false,
-        "supportsStreaming": true,
-        "supportsSystemPrompt": true,
-        "reasoning": {
-          "supported": true,
-          "type": "effort",
-          "effortLevels": [
-            "none",
-            "medium",
-            "high"
-          ],
-          "budgetTokens": null,
-          "canToggleOff": true,
-          "defaultState": "enabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": 262144,
-      "maxOutputTokens": null,
-      "description": "Nex N2.5 Mini is an open-source multimodal agentic model for coding and long-horizon workflows. It supports image input, structured output, configurable reasoning, a 262K-token context window, and up to 235K output tokens.",
-      "tags": [
-        "chat",
-        "vision",
-        "reasoning"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "nano-gpt",
-      "id": "nex-agi/nex-n2.5-pro",
-      "canonicalId": "nano-gpt/nex-agi/nex-n2.5-pro",
-      "name": "Nex N2.5 Pro",
-      "originProvider": "nex-agi",
-      "inputs": [
-        "text",
-        "image"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "capabilities": {
-        "vision": true,
-        "functionCalling": true,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": false,
-        "fileInput": false,
-        "supportsStreaming": true,
-        "supportsSystemPrompt": true,
-        "reasoning": {
-          "supported": true,
-          "type": "effort",
-          "effortLevels": [
-            "none",
-            "medium",
-            "high"
-          ],
-          "budgetTokens": null,
-          "canToggleOff": true,
-          "defaultState": "enabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": 262144,
-      "maxOutputTokens": null,
-      "description": "Nex N2.5 Pro is an open-source multimodal agentic model for coding, tool use, and long-horizon workflows. It supports image input, structured output, configurable reasoning, a 262K-token context window, and up to 235K output tokens.",
-      "tags": [
-        "chat",
-        "vision",
-        "reasoning",
-        "tools"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "nano-gpt",
       "id": "nex-agi/nex-n2.6",
       "canonicalId": "nano-gpt/nex-agi/nex-n2.6",
       "name": "Nex N2.6",
@@ -74366,6 +76300,50 @@
       "tags": [
         "chat",
         "vision",
+        "reasoning",
+        "tools"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "nano-gpt",
+      "id": "nodecode/cyber-v1",
+      "canonicalId": "nano-gpt/nodecode/cyber-v1",
+      "name": "Cyber v1 (Nodecode)",
+      "originProvider": "nodecode",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "toggle",
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1048576,
+      "maxOutputTokens": 131072,
+      "description": "Managed reasoning model from Nodecode / Foresight Labs. Supplier reference: pqhaz/DeepSeek-V4.1-Flash-1017-heretic, native FP8 (2 Dec 2026). The supplier may update the deployment; this is not a promise of immutable or equivalent weights.",
+      "tags": [
+        "chat",
         "reasoning",
         "tools"
       ],
@@ -75075,6 +77053,49 @@
       "contextLength": null,
       "maxOutputTokens": null,
       "description": "Open multilingual streaming speech recognition model with low latency, native punctuation, and capitalization.",
+      "tags": [
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "nano-gpt",
+      "id": "nvidia/parakeet-tdt-0.6b-v3",
+      "canonicalId": "nano-gpt/nvidia/parakeet-tdt-0.6b-v3",
+      "name": "NVIDIA Parakeet TDT 0.6B v3",
+      "originProvider": "nvidia",
+      "inputs": [
+        "audio",
+        "video"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": false,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": null,
+      "maxOutputTokens": null,
+      "description": "Fast multilingual speech recognition across 25 European languages with automatic language detection, word and segment timestamps, and JSON/verbose_json/text outputs. Billed per audio minute.",
       "tags": [
         "chat"
       ],
@@ -78976,6 +80997,59 @@
       "contextLength": 261632,
       "maxOutputTokens": 131072,
       "description": "An OrcaCyber model for authorized security research, coding, and tool use. Accepts text and images, with reasoning enabled by default and an option to turn it off. Supports a 262K-token context window, up to 131K output tokens, tool calling, and structured output. Offensive work is permitted only within an authorized security engagement.",
+      "tags": [
+        "chat",
+        "vision",
+        "reasoning",
+        "tools"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "nano-gpt",
+      "id": "orca/orcacyber-qwen4-35b-a3b",
+      "canonicalId": "nano-gpt/orca/orcacyber-qwen4-35b-a3b",
+      "name": "OrcaCyber Qwen4 35B A3B",
+      "originProvider": "orca",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "effort",
+          "effortLevels": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1048064,
+      "maxOutputTokens": 65536,
+      "description": "An OrcaCyber model built on Qwen4 35B A3B (35B total, 3B active parameters) for authorized security research, vulnerability analysis, code auditing, and tool use. Accepts text and inline images, with optional reasoning and selectable effort. Supports a 1,048,576-token context window and up to 65,536 output tokens. Offensive work is permitted only within an authorized security engagement.",
       "tags": [
         "chat",
         "vision",
@@ -86461,7 +88535,7 @@
       "imageOptions": null,
       "ttsOptions": null,
       "videoOptions": null,
-      "contextLength": 262144,
+      "contextLength": 1048576,
       "maxOutputTokens": 32768,
       "description": "Qwen4 35B A3B is Qwen's open-weight hybrid-attention mixture-of-experts model with 35B total and 3B active parameters, served in FP8. It handles chat, coding and tool calling on text input. Reasoning is off by default; set a reasoning effort to turn it on. It has a 262,144-token context window. Zero data retention is available when your request requires it, at $0.045/m input, $0.02/m cached input and $0.30/m output.",
       "tags": [
@@ -86966,6 +89040,66 @@
       "tags": [
         "vision",
         "image-generation"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "nano-gpt",
+      "id": "recast-pro",
+      "canonicalId": "nano-gpt/recast-pro",
+      "name": "Recast Pro",
+      "originProvider": "unknown",
+      "inputs": [
+        "text",
+        "video"
+      ],
+      "outputs": [
+        "video"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": false,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": false,
+        "supportsSystemPrompt": false,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": {
+        "durations": [
+          5,
+          10
+        ],
+        "aspectRatios": [
+          "16:9",
+          "9:16",
+          "1:1"
+        ],
+        "resolutions": [
+          "720p",
+          "1080p"
+        ],
+        "defaultDuration": 5,
+        "defaultAspectRatio": "16:9",
+        "defaultResolution": "720p"
+      },
+      "contextLength": null,
+      "maxOutputTokens": null,
+      "description": "Replace one or two people or an animal in a 5–45 second video using 1–10 reference photos, preserving motion, camera cuts and sound. New people keep the clothes and build of the person they replace unless the prompt asks for the photo outfit; turn on Keep source outfit to always preserve the source clothes. An optional prompt names references as @Image1, @Image2 and so on. Bill the longer of source and output duration, rounded up to whole seconds: $0.12/second at 480p, $0.24 at 720p or $0.48 at 1080p. Reserve 45 seconds before generation and refund unused whole seconds. Reference photos and failed requests are free.",
+      "tags": [
+        "video-generation"
       ],
       "isDeprecated": false
     },
@@ -92020,52 +94154,6 @@
     },
     {
       "providerId": "nano-gpt",
-      "id": "TEE/gemma4-31b-heretic",
-      "canonicalId": "nano-gpt/TEE/gemma4-31b-heretic",
-      "name": "Gemma 4 31B Heretic TEE",
-      "originProvider": "tee",
-      "inputs": [
-        "text",
-        "image"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "capabilities": {
-        "vision": true,
-        "functionCalling": true,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": false,
-        "fileInput": false,
-        "supportsStreaming": true,
-        "supportsSystemPrompt": true,
-        "reasoning": {
-          "supported": true,
-          "type": "toggle",
-          "effortLevels": null,
-          "budgetTokens": null,
-          "canToggleOff": true,
-          "defaultState": "enabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": 131072,
-      "maxOutputTokens": 65536,
-      "description": "Gemma 4 31B Heretic by coder3101, a decensored version of Google's Gemma 4 31B instruction-tuned model with image input, tool calling, structured output and optional reasoning, and a 131,072-token context. Runs inside a TEE (Trusted Execution Environment): each request is encrypted to an enclave instance whose attestation and measurements are verified first, and the model is unavailable while no measurement review covers its instances.",
-      "tags": [
-        "chat",
-        "vision",
-        "reasoning",
-        "tools"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "nano-gpt",
       "id": "TEE/gemma4-31b:thinking",
       "canonicalId": "nano-gpt/TEE/gemma4-31b:thinking",
       "name": "Gemma 4 31B Thinking TEE",
@@ -93241,6 +95329,59 @@
       "contextLength": 1048576,
       "maxOutputTokens": 65536,
       "description": "Inkling 2 Mini is Thinking Machines' open-weights Mixture-of-Experts model, with 26.4B total and 3.4B active parameters, released under Apache 2.0. It is built for agentic and tool-use work, with image input, tool calling, structured output and adjustable reasoning effort. Served in FP4, with a 1,048,576-token context window and up to 65,536 output tokens.",
+      "tags": [
+        "chat",
+        "vision",
+        "reasoning",
+        "tools"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "nano-gpt",
+      "id": "thinkingmachines/inkling-2-small",
+      "canonicalId": "nano-gpt/thinkingmachines/inkling-2-small",
+      "name": "Inkling 2 Small",
+      "originProvider": "thinkingmachines",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "effort",
+          "effortLevels": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1048576,
+      "maxOutputTokens": 131072,
+      "description": "Inkling 2 Small is Thinking Machines Lab's open-weight multimodal Mixture-of-Experts reasoning model, with 594B total and 17B active parameters, released under Apache 2.0. It accepts text and images and is built for agentic coding, tool use, visual reasoning and general chat, with adjustable reasoning effort, structured output, a 1,048,576-token context window and up to 131,072 output tokens.",
       "tags": [
         "chat",
         "vision",
@@ -99079,100 +101220,6 @@
     },
     {
       "providerId": "nano-gpt",
-      "id": "xiaomi/mimo-v2.5-pro",
-      "canonicalId": "nano-gpt/xiaomi/mimo-v2.5-pro",
-      "name": "MiMo V2.5 Pro (Deprecated)",
-      "originProvider": "xiaomi",
-      "inputs": [
-        "text"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "capabilities": {
-        "vision": false,
-        "functionCalling": true,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": false,
-        "fileInput": false,
-        "supportsStreaming": true,
-        "supportsSystemPrompt": true,
-        "reasoning": {
-          "supported": true,
-          "type": "effort",
-          "effortLevels": [
-            "none",
-            "high"
-          ],
-          "budgetTokens": null,
-          "canToggleOff": true,
-          "defaultState": "enabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": 262144,
-      "maxOutputTokens": 131072,
-      "description": "Deprecated: this is an older version. Please switch to MiMo V2.6 Pro (xiaomi/mimo-v2.6-pro), Xiaomi's current Pro model. MiMo V2.5 Pro is Xiaomi's long-context general model for coding and agentic orchestration. It supports tool calling and structured outputs with a 262,144-token context on the currently listed serving endpoint.",
-      "tags": [
-        "chat",
-        "reasoning",
-        "tools"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "nano-gpt",
-      "id": "xiaomi/mimo-v2.5-pro:thinking",
-      "canonicalId": "nano-gpt/xiaomi/mimo-v2.5-pro:thinking",
-      "name": "MiMo V2.5 Pro Thinking (Deprecated)",
-      "originProvider": "xiaomi",
-      "inputs": [
-        "text"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "capabilities": {
-        "vision": false,
-        "functionCalling": true,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": false,
-        "fileInput": false,
-        "supportsStreaming": true,
-        "supportsSystemPrompt": true,
-        "reasoning": {
-          "supported": true,
-          "type": "effort",
-          "effortLevels": [
-            "none",
-            "high"
-          ],
-          "budgetTokens": null,
-          "canToggleOff": true,
-          "defaultState": "enabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": 262144,
-      "maxOutputTokens": 131072,
-      "description": "Deprecated: this is an older version. Please switch to MiMo V2.6 Pro (xiaomi/mimo-v2.6-pro), Xiaomi's current Pro model, which thinks by default. MiMo V2.5 Pro Thinking is MiMo V2.5 Pro with thinking enabled for coding, long-context reasoning, and agentic orchestration.",
-      "tags": [
-        "chat",
-        "reasoning",
-        "tools"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "nano-gpt",
       "id": "xiaomi/mimo-v2.5:thinking",
       "canonicalId": "nano-gpt/xiaomi/mimo-v2.5:thinking",
       "name": "MiMo V2.5 Thinking",
@@ -102129,8 +104176,12 @@
         "supportsSystemPrompt": true,
         "reasoning": {
           "supported": true,
-          "type": "toggle",
-          "effortLevels": null,
+          "type": "effort",
+          "effortLevels": [
+            "low",
+            "medium",
+            "high"
+          ],
           "budgetTokens": null,
           "canToggleOff": true,
           "defaultState": "enabled"
@@ -104790,6 +106841,50 @@
       "description": "Google's Gemini text embedding model with adjustable vector size. Google normalizes only the native-length vector: normalize a shorter one before comparing.",
       "tags": [
         "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "ninjachat",
+      "id": "gemini-nano-banana-3",
+      "canonicalId": "ninjachat/gemini-nano-banana-3",
+      "name": "Nano Banana 3",
+      "originProvider": "google",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "image"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": false,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": false,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "toggle",
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 131072,
+      "maxOutputTokens": 65536,
+      "description": "Google's high-detail image generation and editing model",
+      "tags": [
+        "vision",
+        "reasoning",
+        "image-generation"
       ],
       "isDeprecated": false
     },
@@ -112750,6 +114845,54 @@
     },
     {
       "providerId": "nokeep",
+      "id": "artemis-31b-uncensored",
+      "canonicalId": "nokeep/artemis-31b-uncensored",
+      "name": "Artemis 31B Uncensored",
+      "originProvider": "nokeep",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "effort",
+          "effortLevels": [
+            "none"
+          ],
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 65536,
+      "maxOutputTokens": 16384,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision",
+        "reasoning",
+        "tools"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "nokeep",
       "id": "chroma",
       "canonicalId": "nokeep/chroma",
       "name": "Chroma",
@@ -112944,58 +115087,6 @@
       "videoOptions": null,
       "contextLength": 1000000,
       "maxOutputTokens": 131072,
-      "description": null,
-      "tags": [
-        "chat",
-        "vision",
-        "reasoning",
-        "tools"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "nokeep",
-      "id": "inkling-2-mini-unbound",
-      "canonicalId": "nokeep/inkling-2-mini-unbound",
-      "name": "Inkling 2 Mini Unbound",
-      "originProvider": "nokeep",
-      "inputs": [
-        "text",
-        "image"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "capabilities": {
-        "vision": true,
-        "functionCalling": true,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": false,
-        "fileInput": false,
-        "supportsStreaming": true,
-        "supportsSystemPrompt": true,
-        "reasoning": {
-          "supported": true,
-          "type": "effort",
-          "effortLevels": [
-            "none",
-            "low",
-            "medium",
-            "high",
-            "max"
-          ],
-          "budgetTokens": null,
-          "canToggleOff": true,
-          "defaultState": "enabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": 131072,
-      "maxOutputTokens": 32768,
       "description": null,
       "tags": [
         "chat",
@@ -113209,6 +115300,56 @@
       "description": null,
       "tags": [
         "video-generation"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "nokeep",
+      "id": "qwen4-35b-a3b-unbound",
+      "canonicalId": "nokeep/qwen4-35b-a3b-unbound",
+      "name": "Qwen4 35B Unbound",
+      "originProvider": "nokeep",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "effort",
+          "effortLevels": [
+            "none",
+            "low",
+            "high"
+          ],
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 262144,
+      "maxOutputTokens": 32768,
+      "description": null,
+      "tags": [
+        "chat",
+        "vision",
+        "reasoning",
+        "tools"
       ],
       "isDeprecated": false
     },
@@ -114595,6 +116736,54 @@
       "maxOutputTokens": 1048576,
       "description": null,
       "tags": [
+        "tools",
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "nvidia",
+      "id": "thinkingmachines/inkling-2-mini",
+      "canonicalId": "nvidia/thinkingmachines/inkling-2-mini",
+      "name": "inkling 2 mini",
+      "originProvider": "thinkingmachines",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "effort",
+          "effortLevels": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1048576,
+      "maxOutputTokens": null,
+      "description": null,
+      "tags": [
+        "reasoning",
         "tools",
         "chat"
       ],
@@ -119322,6 +121511,50 @@
     },
     {
       "providerId": "opencode",
+      "id": "amazon-ergo-1.0",
+      "canonicalId": "opencode/amazon-ergo-1.0",
+      "name": "Amazon Ergo 1.0",
+      "originProvider": "amazon",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": false,
+        "reasoning": {
+          "supported": true,
+          "type": "toggle",
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1048576,
+      "maxOutputTokens": 131072,
+      "description": "Open-weights agentic reasoning model for software engineering and long-running professional work",
+      "tags": [
+        "chat",
+        "reasoning",
+        "tools"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "opencode",
       "id": "bge-m3",
       "canonicalId": "opencode/bge-m3",
       "name": "BGE M3",
@@ -119945,53 +122178,6 @@
     },
     {
       "providerId": "opencode",
-      "id": "claude-sonnet-4-5",
-      "canonicalId": "opencode/claude-sonnet-4-5",
-      "name": "Claude Sonnet 4.5",
-      "originProvider": "anthropic",
-      "inputs": [
-        "text",
-        "image",
-        "file"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "capabilities": {
-        "vision": true,
-        "functionCalling": true,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": false,
-        "fileInput": true,
-        "supportsStreaming": true,
-        "supportsSystemPrompt": false,
-        "reasoning": {
-          "supported": true,
-          "type": "toggle",
-          "effortLevels": null,
-          "budgetTokens": null,
-          "canToggleOff": true,
-          "defaultState": "enabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": 1000000,
-      "maxOutputTokens": 64000,
-      "description": "Balanced Claude model for coding, analysis, agent workflows, and cost control",
-      "tags": [
-        "chat",
-        "vision",
-        "reasoning",
-        "tools"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "opencode",
       "id": "claude-sonnet-4-6",
       "canonicalId": "opencode/claude-sonnet-4-6",
       "name": "Claude Sonnet 4.6",
@@ -120445,10 +122631,10 @@
     },
     {
       "providerId": "opencode",
-      "id": "flint-40b-free",
-      "canonicalId": "opencode/flint-40b-free",
-      "name": "Flint 40B Free",
-      "originProvider": "recursive",
+      "id": "flint-v1.1-free",
+      "canonicalId": "opencode/flint-v1.1-free",
+      "name": "Flint 1.1 Free",
+      "originProvider": "opencode",
       "inputs": [
         "text"
       ],
@@ -120478,8 +122664,8 @@
       "ttsOptions": null,
       "videoOptions": null,
       "contextLength": 262144,
-      "maxOutputTokens": 65536,
-      "description": "Open-weight mixture-of-experts model with about 2.5B active parameters for local coding agents",
+      "maxOutputTokens": 262144,
+      "description": "Recursive's mixture-of-experts coding model, tuned for harness support and tool calling, free for a limited time",
       "tags": [
         "chat",
         "reasoning",
@@ -123707,6 +125893,54 @@
     },
     {
       "providerId": "opencode",
+      "id": "muse-ember-1.1-free",
+      "canonicalId": "opencode/muse-ember-1.1-free",
+      "name": "Muse Ember 1.1 Free",
+      "originProvider": "meta",
+      "inputs": [
+        "text",
+        "image",
+        "video",
+        "file"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": true,
+        "fileInput": true,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": false,
+        "reasoning": {
+          "supported": true,
+          "type": "toggle",
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1048576,
+      "maxOutputTokens": 270000,
+      "description": "Muse Ember 1.1 is Meta's efficient reasoning model for agent work, free for a limited time",
+      "tags": [
+        "chat",
+        "vision",
+        "reasoning",
+        "tools"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "opencode",
       "id": "muse-spark-1.2",
       "canonicalId": "opencode/muse-spark-1.2",
       "name": "Muse Spark 1.2",
@@ -124173,6 +126407,54 @@
     },
     {
       "providerId": "opencode",
+      "id": "qwen3.8-omni-flash",
+      "canonicalId": "opencode/qwen3.8-omni-flash",
+      "name": "Qwen3.8 Omni Flash",
+      "originProvider": "alibaba",
+      "inputs": [
+        "text",
+        "image",
+        "audio",
+        "video"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": true,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": false,
+        "reasoning": {
+          "supported": true,
+          "type": "toggle",
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1000000,
+      "maxOutputTokens": 131072,
+      "description": "Qwen omni model for text, vision, audio, and multimodal agent tasks",
+      "tags": [
+        "chat",
+        "vision",
+        "reasoning",
+        "tools"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "opencode",
       "id": "seaglass-alpha-free",
       "canonicalId": "opencode/seaglass-alpha-free",
       "name": "Seaglass Alpha Free",
@@ -124212,6 +126494,98 @@
         "chat",
         "reasoning",
         "tools"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "opencode",
+      "id": "seedance-2.5",
+      "canonicalId": "opencode/seedance-2.5",
+      "name": "Seedance 2.5",
+      "originProvider": "bytedance-seed",
+      "inputs": [
+        "text",
+        "image",
+        "video",
+        "audio"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": false,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": true,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": false,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 0,
+      "maxOutputTokens": 0,
+      "description": "ByteDance multimodal audio-video model with up to 30-second single-pass generation, multi-round extension, reference inputs and timestamp-level editing.",
+      "tags": [
+        "chat",
+        "vision"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "opencode",
+      "id": "seedance-2.5-flash",
+      "canonicalId": "opencode/seedance-2.5-flash",
+      "name": "Seedance 2.5 Flash",
+      "originProvider": "bytedance-seed",
+      "inputs": [
+        "text",
+        "image",
+        "video",
+        "audio"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": false,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": true,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": false,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 0,
+      "maxOutputTokens": 0,
+      "description": "Faster, lower-cost Seedance 2.5 variant for up to 30-second video generation, editing and extension from text, image, video and audio references.",
+      "tags": [
+        "chat",
+        "vision"
       ],
       "isDeprecated": false
     },
@@ -124348,50 +126722,89 @@
     },
     {
       "providerId": "opencode",
-      "id": "tinsel-alpha-free",
-      "canonicalId": "opencode/tinsel-alpha-free",
-      "name": "Tinsel Alpha Free",
-      "originProvider": "opencode",
+      "id": "veo-3.1",
+      "canonicalId": "opencode/veo-3.1",
+      "name": "Veo 3.1",
+      "originProvider": "google",
       "inputs": [
         "text",
-        "image",
-        "video",
-        "audio",
-        "file"
+        "image"
       ],
       "outputs": [
         "text"
       ],
       "capabilities": {
         "vision": true,
-        "functionCalling": true,
+        "functionCalling": false,
         "webSearch": false,
         "codeExecution": false,
         "realtime": false,
-        "videoReasoning": true,
-        "fileInput": true,
+        "videoReasoning": false,
+        "fileInput": false,
         "supportsStreaming": true,
         "supportsSystemPrompt": false,
         "reasoning": {
-          "supported": true,
-          "type": "toggle",
+          "supported": false,
+          "type": null,
           "effortLevels": null,
           "budgetTokens": null,
           "canToggleOff": true,
-          "defaultState": "enabled"
+          "defaultState": "disabled"
         }
       },
       "imageOptions": null,
       "ttsOptions": null,
       "videoOptions": null,
-      "contextLength": 1048576,
-      "maxOutputTokens": 524288,
-      "description": "Stealth reasoning model, free for a limited time",
+      "contextLength": 1024,
+      "maxOutputTokens": 1,
+      "description": "Video model for prompt-guided generation, editing, and motion workflows",
       "tags": [
         "chat",
-        "vision",
-        "reasoning",
-        "tools"
+        "vision"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "opencode",
+      "id": "veo-3.1-fast",
+      "canonicalId": "opencode/veo-3.1-fast",
+      "name": "Veo 3.1 Fast",
+      "originProvider": "google",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": false,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": false,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1024,
+      "maxOutputTokens": 0,
+      "description": "Video model for prompt-guided generation, editing, and motion workflows",
+      "tags": [
+        "chat",
+        "vision"
       ],
       "isDeprecated": false
     },
@@ -125824,7 +128237,7 @@
       "ttsOptions": null,
       "videoOptions": null,
       "contextLength": 1048576,
-      "maxOutputTokens": 131072,
+      "maxOutputTokens": 943718,
       "description": "This model always redirects to the latest GLM model from Z.ai.",
       "tags": [
         "vision",
@@ -126150,6 +128563,50 @@
     },
     {
       "providerId": "openrouter",
+      "id": "amazon/ergo-1.0:tee",
+      "canonicalId": "openrouter/amazon/ergo-1.0:tee",
+      "name": "Amazon Ergo (TEE)",
+      "originProvider": "amazon",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "fixed",
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": false,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1048576,
+      "maxOutputTokens": 131072,
+      "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights...",
+      "tags": [
+        "reasoning",
+        "tools",
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "openrouter",
       "id": "amazon/nova-2-lite-v1",
       "canonicalId": "openrouter/amazon/nova-2-lite-v1",
       "name": "Amazon: Nova 2 Lite",
@@ -126279,51 +128736,6 @@
       "maxOutputTokens": 5120,
       "description": "Amazon Nova Micro 1.0 is a text-only model that delivers the lowest latency responses in the Amazon Nova family of models at a very low cost. With a context length...",
       "tags": [
-        "tools",
-        "chat"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "openrouter",
-      "id": "amazon/nova-premier-v1",
-      "canonicalId": "openrouter/amazon/nova-premier-v1",
-      "name": "Amazon: Nova Premier 1.0",
-      "originProvider": "amazon",
-      "inputs": [
-        "text",
-        "image"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "capabilities": {
-        "vision": true,
-        "functionCalling": true,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": false,
-        "fileInput": false,
-        "supportsStreaming": true,
-        "supportsSystemPrompt": true,
-        "reasoning": {
-          "supported": false,
-          "type": null,
-          "effortLevels": null,
-          "budgetTokens": null,
-          "canToggleOff": true,
-          "defaultState": "disabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": 1000000,
-      "maxOutputTokens": 32000,
-      "description": "Amazon Nova Premier is the most capable of Amazon’s multimodal models for complex reasoning tasks and for use as the best teacher for distilling custom models.",
-      "tags": [
-        "vision",
         "tools",
         "chat"
       ],
@@ -129340,7 +131752,7 @@
       "ttsOptions": null,
       "videoOptions": null,
       "contextLength": 1048576,
-      "maxOutputTokens": 943718,
+      "maxOutputTokens": 393216,
       "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on...",
       "tags": [
         "vision",
@@ -129391,7 +131803,7 @@
       "ttsOptions": null,
       "videoOptions": null,
       "contextLength": 1048576,
-      "maxOutputTokens": 384000,
+      "maxOutputTokens": 943718,
       "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model...",
       "tags": [
         "vision",
@@ -130167,6 +132579,56 @@
       "id": "google/gemini-3.1-flash-lite-image",
       "canonicalId": "openrouter/google/gemini-3.1-flash-lite-image",
       "name": "Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image)",
+      "originProvider": "google",
+      "inputs": [
+        "image",
+        "text"
+      ],
+      "outputs": [
+        "image",
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": false,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": false,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "effort",
+          "effortLevels": [
+            "high",
+            "minimal",
+            "none"
+          ],
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 65536,
+      "maxOutputTokens": 58982,
+      "description": "Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) is Google's fastest, most cost-efficient Gemini image model, built for high-velocity developer pipelines and rapid-fire visual exploration. It delivers text-to-image generation...",
+      "tags": [
+        "vision",
+        "reasoning",
+        "image"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "openrouter",
+      "id": "google/gemini-3.1-flash-lite-image:batch",
+      "canonicalId": "openrouter/google/gemini-3.1-flash-lite-image:batch",
+      "name": "Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) (batch)",
       "originProvider": "google",
       "inputs": [
         "image",
@@ -131544,6 +134006,108 @@
     },
     {
       "providerId": "openrouter",
+      "id": "google/gemini-nano-banana-2.1:batch",
+      "canonicalId": "openrouter/google/gemini-nano-banana-2.1:batch",
+      "name": "Google: Nano Banana 2.1 (batch)",
+      "originProvider": "google",
+      "inputs": [
+        "image",
+        "text"
+      ],
+      "outputs": [
+        "image",
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": false,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "effort",
+          "effortLevels": [
+            "high",
+            "minimal",
+            "none"
+          ],
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 65536,
+      "maxOutputTokens": 58982,
+      "description": "Nano Banana 2.1 (Gemini Nano Banana 2.1) is Google's image generation and editing model on the Flash tier, succeeding Nano Banana 2 and Nano Banana Pro. It improves product recontextualization,...",
+      "tags": [
+        "vision",
+        "reasoning",
+        "tools",
+        "image"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "openrouter",
+      "id": "google/gemini-nano-banana-3",
+      "canonicalId": "openrouter/google/gemini-nano-banana-3",
+      "name": "Google: Nano Banana 3",
+      "originProvider": "google",
+      "inputs": [
+        "image",
+        "text"
+      ],
+      "outputs": [
+        "image",
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": false,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "effort",
+          "effortLevels": [
+            "high",
+            "minimal",
+            "none"
+          ],
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 131072,
+      "maxOutputTokens": 65536,
+      "description": "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional text....",
+      "tags": [
+        "vision",
+        "reasoning",
+        "tools",
+        "image"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "openrouter",
       "id": "google/gemini-omni-1.1-flash",
       "canonicalId": "openrouter/google/gemini-omni-1.1-flash",
       "name": "Google: Gemini Omni 1.1 Flash",
@@ -131914,6 +134478,53 @@
     },
     {
       "providerId": "openrouter",
+      "id": "google/gemma-4-26b-a4b-it:tee",
+      "canonicalId": "openrouter/google/gemma-4-26b-a4b-it:tee",
+      "name": "Google: Gemma 4 26B A4B  (TEE)",
+      "originProvider": "google",
+      "inputs": [
+        "image",
+        "text",
+        "video"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": true,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "toggle",
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 262144,
+      "maxOutputTokens": 65536,
+      "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference — delivering near-31B quality at...",
+      "tags": [
+        "vision",
+        "reasoning",
+        "tools",
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "openrouter",
       "id": "google/gemma-4-31b-it",
       "canonicalId": "openrouter/google/gemma-4-31b-it",
       "name": "Google: Gemma 4 31B",
@@ -131949,7 +134560,7 @@
       "ttsOptions": null,
       "videoOptions": null,
       "contextLength": 262144,
-      "maxOutputTokens": 16384,
+      "maxOutputTokens": 65024,
       "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
       "tags": [
         "vision",
@@ -131997,6 +134608,53 @@
       "videoOptions": null,
       "contextLength": 262144,
       "maxOutputTokens": 32768,
+      "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
+      "tags": [
+        "vision",
+        "reasoning",
+        "tools",
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "openrouter",
+      "id": "google/gemma-4-31b-it:tee",
+      "canonicalId": "openrouter/google/gemma-4-31b-it:tee",
+      "name": "Google: Gemma 4 31B (TEE)",
+      "originProvider": "google",
+      "inputs": [
+        "image",
+        "text",
+        "video"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": true,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "toggle",
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 131072,
+      "maxOutputTokens": 65536,
       "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
       "tags": [
         "vision",
@@ -132361,6 +135019,52 @@
       "contextLength": 262144,
       "maxOutputTokens": 32768,
       "description": "Ling-3.2-air is an open-weight, native multimodal model from inclusionAI designed to combine computational efficiency with strong reasoning, workflow automation, and professional document understanding. It employs a hybrid-linear Mixture-of-Experts (MoE) architecture...",
+      "tags": [
+        "vision",
+        "reasoning",
+        "tools",
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "openrouter",
+      "id": "inclusionai/ling-3.2-flash",
+      "canonicalId": "openrouter/inclusionai/ling-3.2-flash",
+      "name": "inclusionAI: Ling 3.2 Flash",
+      "originProvider": "inclusionai",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "toggle",
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1048576,
+      "maxOutputTokens": 235929,
+      "description": "Ling 3.2 Flash is a hybrid reasoning model from inclusionAI that accepts text and image input, with a 1M-token context window and up to 200 images per request. Thinking can...",
       "tags": [
         "vision",
         "reasoning",
@@ -133026,8 +135730,66 @@
       "ttsOptions": null,
       "videoOptions": null,
       "contextLength": 1048576,
-      "maxOutputTokens": 524288,
+      "maxOutputTokens": 943718,
       "description": "Muse Ember is the smallest and most efficient model from Meta that’s designed for complex reasoning execution and the work agents repeat all day: tool calls, coding agent subtasks, routing,...",
+      "tags": [
+        "vision",
+        "reasoning",
+        "tools",
+        "audio",
+        "stt",
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "openrouter",
+      "id": "meta/muse-ember-1.1:free",
+      "canonicalId": "openrouter/meta/muse-ember-1.1:free",
+      "name": "Meta: Muse Ember 1.1 (free)",
+      "originProvider": "meta",
+      "inputs": [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": true,
+        "fileInput": true,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "effort",
+          "effortLevels": [
+            "max",
+            "xhigh",
+            "high",
+            "medium",
+            "low",
+            "minimal"
+          ],
+          "budgetTokens": null,
+          "canToggleOff": false,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1048576,
+      "maxOutputTokens": 524288,
+      "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document...",
       "tags": [
         "vision",
         "reasoning",
@@ -134628,7 +137390,7 @@
       "imageOptions": null,
       "ttsOptions": null,
       "videoOptions": null,
-      "contextLength": 256000,
+      "contextLength": 131072,
       "maxOutputTokens": 16384,
       "description": "Mistral-Small-3.2-24B-Instruct-2506 is an updated 24B parameter model from Mistral optimized for instruction following, repetition reduction, and improved function calling. Compared to the 3.1 release, version 3.2 significantly improves accuracy on...",
       "tags": [
@@ -135013,7 +137775,7 @@
       "ttsOptions": null,
       "videoOptions": null,
       "contextLength": 1048576,
-      "maxOutputTokens": 943718,
+      "maxOutputTokens": 693000,
       "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
       "tags": [
         "vision",
@@ -135602,8 +138364,8 @@
       "imageOptions": null,
       "ttsOptions": null,
       "videoOptions": null,
-      "contextLength": 262144,
-      "maxOutputTokens": 32768,
+      "contextLength": 1048576,
+      "maxOutputTokens": 235929,
       "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that...",
       "tags": [
         "reasoning",
@@ -141250,60 +144012,6 @@
     },
     {
       "providerId": "openrouter",
-      "id": "particle-ai/particle-1:free",
-      "canonicalId": "openrouter/particle-ai/particle-1:free",
-      "name": "Particle AI: Particle-1 (free)",
-      "originProvider": "particle-ai",
-      "inputs": [
-        "text",
-        "image"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "capabilities": {
-        "vision": true,
-        "functionCalling": true,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": false,
-        "fileInput": false,
-        "supportsStreaming": true,
-        "supportsSystemPrompt": true,
-        "reasoning": {
-          "supported": true,
-          "type": "effort",
-          "effortLevels": [
-            "max",
-            "xhigh",
-            "high",
-            "medium",
-            "low",
-            "minimal",
-            "none"
-          ],
-          "budgetTokens": null,
-          "canToggleOff": true,
-          "defaultState": "enabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": 1048576,
-      "maxOutputTokens": 943718,
-      "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
-      "tags": [
-        "vision",
-        "reasoning",
-        "tools",
-        "chat"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "openrouter",
       "id": "perceptron/perceptron-mk1",
       "canonicalId": "openrouter/perceptron/perceptron-mk1",
       "name": "Perceptron: Perceptron Mk1",
@@ -141977,7 +144685,7 @@
       "ttsOptions": null,
       "videoOptions": null,
       "contextLength": 262144,
-      "maxOutputTokens": 117964,
+      "maxOutputTokens": 16384,
       "description": "Qwen3-235B-A22B-Instruct-2507 is a multilingual, instruction-tuned mixture-of-experts language model based on the Qwen3-235B architecture, with 22B active parameters per forward pass. It is optimized for general-purpose text generation, including instruction following,...",
       "tags": [
         "tools",
@@ -142562,6 +145270,53 @@
     },
     {
       "providerId": "openrouter",
+      "id": "qwen/qwen3.5-27b:tee",
+      "canonicalId": "openrouter/qwen/qwen3.5-27b:tee",
+      "name": "Qwen: Qwen3.5-27B (TEE)",
+      "originProvider": "qwen",
+      "inputs": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": true,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "toggle",
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 262144,
+      "maxOutputTokens": 235929,
+      "description": "The Qwen3.5 27B native vision-language Dense model incorporates a linear attention mechanism, delivering fast response times while balancing inference speed and performance. Its overall capabilities are comparable to those of...",
+      "tags": [
+        "vision",
+        "reasoning",
+        "tools",
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "openrouter",
       "id": "qwen/qwen3.5-35b-a3b",
       "canonicalId": "openrouter/qwen/qwen3.5-35b-a3b",
       "name": "Qwen: Qwen3.5-35B-A3B",
@@ -142847,6 +145602,53 @@
       "id": "qwen/qwen3.6-27b",
       "canonicalId": "openrouter/qwen/qwen3.6-27b",
       "name": "Qwen: Qwen3.6 27B",
+      "originProvider": "qwen",
+      "inputs": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": true,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "toggle",
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 262144,
+      "maxOutputTokens": 65536,
+      "description": "Qwen3.6 27B is a dense 27-billion-parameter language model from the Qwen Team at Alibaba, released in April 2026. It features hybrid multimodal capabilities — accepting text, image, and video inputs...",
+      "tags": [
+        "vision",
+        "reasoning",
+        "tools",
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "openrouter",
+      "id": "qwen/qwen3.6-27b:tee",
+      "canonicalId": "openrouter/qwen/qwen3.6-27b:tee",
+      "name": "Qwen: Qwen3.6 27B (TEE)",
       "originProvider": "qwen",
       "inputs": [
         "text",
@@ -143367,6 +146169,58 @@
     },
     {
       "providerId": "openrouter",
+      "id": "qwen/qwen3.8-27b:tee",
+      "canonicalId": "openrouter/qwen/qwen3.8-27b:tee",
+      "name": "Qwen: Qwen3.8 27B (TEE)",
+      "originProvider": "qwen",
+      "inputs": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": true,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "effort",
+          "effortLevels": [
+            "xhigh",
+            "medium",
+            "low",
+            "none"
+          ],
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 262144,
+      "maxOutputTokens": 65536,
+      "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be...",
+      "tags": [
+        "vision",
+        "reasoning",
+        "tools",
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "openrouter",
       "id": "qwen/qwen3.8-flash",
       "canonicalId": "openrouter/qwen/qwen3.8-flash",
       "name": "Qwen: Qwen3.8 Flash",
@@ -143626,6 +146480,58 @@
       "id": "qwen/qwen4-35b-a3b",
       "canonicalId": "openrouter/qwen/qwen4-35b-a3b",
       "name": "Qwen: Qwen4 35B A3B",
+      "originProvider": "qwen",
+      "inputs": [
+        "text",
+        "image",
+        "video"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": true,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "effort",
+          "effortLevels": [
+            "xhigh",
+            "high",
+            "low",
+            "none"
+          ],
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1048576,
+      "maxOutputTokens": 65536,
+      "description": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and...",
+      "tags": [
+        "vision",
+        "reasoning",
+        "tools",
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "openrouter",
+      "id": "qwen/qwen4-35b-a3b:tee",
+      "canonicalId": "openrouter/qwen/qwen4-35b-a3b:tee",
+      "name": "Qwen: Qwen4 35B A3B (TEE)",
       "originProvider": "qwen",
       "inputs": [
         "text",
@@ -144471,59 +147377,6 @@
     },
     {
       "providerId": "openrouter",
-      "id": "stealth/tinsel-alpha",
-      "canonicalId": "openrouter/stealth/tinsel-alpha",
-      "name": "Tinsel Alpha",
-      "originProvider": "stealth",
-      "inputs": [
-        "text",
-        "image",
-        "video",
-        "file",
-        "audio"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "capabilities": {
-        "vision": true,
-        "functionCalling": true,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": true,
-        "fileInput": true,
-        "supportsStreaming": true,
-        "supportsSystemPrompt": true,
-        "reasoning": {
-          "supported": true,
-          "type": "effort",
-          "effortLevels": [
-            "max"
-          ],
-          "budgetTokens": null,
-          "canToggleOff": false,
-          "defaultState": "enabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": 1048576,
-      "maxOutputTokens": 943718,
-      "description": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow,...",
-      "tags": [
-        "vision",
-        "reasoning",
-        "tools",
-        "audio",
-        "stt",
-        "chat"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "openrouter",
       "id": "stepfun/step-3.7-flash",
       "canonicalId": "openrouter/stepfun/step-3.7-flash",
       "name": "StepFun: Step 3.7 Flash",
@@ -144898,54 +147751,6 @@
     },
     {
       "providerId": "openrouter",
-      "id": "tencent/hy4-preview",
-      "canonicalId": "openrouter/tencent/hy4-preview",
-      "name": "Tencent: Hy4 preview",
-      "originProvider": "tencent",
-      "inputs": [
-        "text"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "capabilities": {
-        "vision": false,
-        "functionCalling": true,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": false,
-        "fileInput": false,
-        "supportsStreaming": true,
-        "supportsSystemPrompt": true,
-        "reasoning": {
-          "supported": true,
-          "type": "effort",
-          "effortLevels": [
-            "high",
-            "low",
-            "none"
-          ],
-          "budgetTokens": null,
-          "canToggleOff": true,
-          "defaultState": "enabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": 1048576,
-      "maxOutputTokens": 262144,
-      "description": "Tencent: Hy4 preview is a mixture-of-experts model from Tencent, with 49B active parameters out of 770B total. It is designed for coding agents, complex tool-use workflows, and productivity tasks that...",
-      "tags": [
-        "reasoning",
-        "tools",
-        "chat"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "openrouter",
       "id": "thedrummer/cydonia-24b-v4.1",
       "canonicalId": "openrouter/thedrummer/cydonia-24b-v4.1",
       "name": "TheDrummer: Cydonia 24B V4.1",
@@ -145169,6 +147974,59 @@
       "ttsOptions": null,
       "videoOptions": null,
       "contextLength": 1048576,
+      "maxOutputTokens": 65536,
+      "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared...",
+      "tags": [
+        "vision",
+        "reasoning",
+        "tools",
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "openrouter",
+      "id": "thinkingmachines/inkling-2-mini:tee",
+      "canonicalId": "openrouter/thinkingmachines/inkling-2-mini:tee",
+      "name": "Thinking Machines: Inkling 2 Mini (TEE)",
+      "originProvider": "thinkingmachines",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "effort",
+          "effortLevels": [
+            "max",
+            "high",
+            "medium",
+            "low",
+            "minimal",
+            "none"
+          ],
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 262144,
       "maxOutputTokens": 65536,
       "description": "Inkling 2 Mini is an open-weight multimodal looped transformer from Thinking Machines Lab, with 3.4B active parameters out of 26.4B total (MoE). Its middle layers run three times with shared...",
       "tags": [
@@ -146733,6 +149591,50 @@
       "videoOptions": null,
       "contextLength": 204800,
       "maxOutputTokens": 131072,
+      "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
+      "tags": [
+        "reasoning",
+        "tools",
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "openrouter",
+      "id": "z-ai/glm-5.1:tee",
+      "canonicalId": "openrouter/z-ai/glm-5.1:tee",
+      "name": "Z.ai: GLM 5.1 (TEE)",
+      "originProvider": "z-ai",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": false,
+        "functionCalling": true,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "toggle",
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 202752,
+      "maxOutputTokens": 65535,
       "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on...",
       "tags": [
         "reasoning",
@@ -158906,49 +161808,6 @@
     },
     {
       "providerId": "togetherai",
-      "id": "deepseek-ai/DeepSeek-V4-Pro-0813",
-      "canonicalId": "togetherai/deepseek-ai/DeepSeek-V4-Pro-0813",
-      "name": "DeepSeek V4 Pro 0813",
-      "originProvider": "deepseek",
-      "inputs": [
-        "text"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "capabilities": {
-        "vision": false,
-        "functionCalling": true,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": false,
-        "fileInput": false,
-        "supportsStreaming": true,
-        "supportsSystemPrompt": true,
-        "reasoning": {
-          "supported": false,
-          "type": null,
-          "effortLevels": null,
-          "budgetTokens": null,
-          "canToggleOff": false,
-          "defaultState": "disabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": 1048576,
-      "maxOutputTokens": 1048576,
-      "description": null,
-      "tags": [
-        "tools",
-        "chat"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "togetherai",
       "id": "deepseek-ai/DeepSeek-V4.1-Flash",
       "canonicalId": "togetherai/deepseek-ai/DeepSeek-V4.1-Flash",
       "name": "DeepSeek V4.1 Flash",
@@ -165471,54 +168330,6 @@
       "description": null,
       "tags": [
         "image"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "togetherai",
-      "id": "openai/gpt-oss-120b",
-      "canonicalId": "togetherai/openai/gpt-oss-120b",
-      "name": "OpenAI GPT-OSS 120B",
-      "originProvider": "openai",
-      "inputs": [
-        "text"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "capabilities": {
-        "vision": false,
-        "functionCalling": true,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": false,
-        "fileInput": false,
-        "supportsStreaming": true,
-        "supportsSystemPrompt": true,
-        "reasoning": {
-          "supported": true,
-          "type": "effort",
-          "effortLevels": [
-            "low",
-            "medium",
-            "high"
-          ],
-          "budgetTokens": null,
-          "canToggleOff": false,
-          "defaultState": "enabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": 131072,
-      "maxOutputTokens": 131072,
-      "description": null,
-      "tags": [
-        "reasoning",
-        "tools",
-        "chat"
       ],
       "isDeprecated": false
     },
@@ -174123,56 +176934,6 @@
     },
     {
       "providerId": "togetherai",
-      "id": "thinkingmachines/Inkling",
-      "canonicalId": "togetherai/thinkingmachines/Inkling",
-      "name": "Inkling FP4",
-      "originProvider": "thinking machines",
-      "inputs": [
-        "text",
-        "image"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "capabilities": {
-        "vision": true,
-        "functionCalling": true,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": false,
-        "fileInput": false,
-        "supportsStreaming": true,
-        "supportsSystemPrompt": true,
-        "reasoning": {
-          "supported": true,
-          "type": "effort",
-          "effortLevels": [
-            "low",
-            "medium",
-            "high"
-          ],
-          "budgetTokens": null,
-          "canToggleOff": false,
-          "defaultState": "enabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": 524288,
-      "maxOutputTokens": 524288,
-      "description": null,
-      "tags": [
-        "vision",
-        "reasoning",
-        "tools",
-        "chat"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "togetherai",
       "id": "thinkingmachines/Inkling-2-Small",
       "canonicalId": "togetherai/thinkingmachines/Inkling-2-Small",
       "name": "Inkling 2 Small",
@@ -174216,49 +176977,6 @@
       "tags": [
         "vision",
         "reasoning",
-        "tools",
-        "chat"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "togetherai",
-      "id": "together/Tev1-4B-experimental",
-      "canonicalId": "togetherai/together/Tev1-4B-experimental",
-      "name": "Tev1 4B Experimental",
-      "originProvider": "together ai",
-      "inputs": [
-        "text"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "capabilities": {
-        "vision": false,
-        "functionCalling": true,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": false,
-        "fileInput": false,
-        "supportsStreaming": true,
-        "supportsSystemPrompt": true,
-        "reasoning": {
-          "supported": false,
-          "type": null,
-          "effortLevels": null,
-          "budgetTokens": null,
-          "canToggleOff": false,
-          "defaultState": "disabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": 32768,
-      "maxOutputTokens": null,
-      "description": null,
-      "tags": [
         "tools",
         "chat"
       ],
@@ -175513,6 +178231,136 @@
     },
     {
       "providerId": "vercel",
+      "id": "alibaba/happywan",
+      "canonicalId": "vercel/alibaba/happywan",
+      "name": "HappyWan",
+      "originProvider": "alibaba",
+      "inputs": [
+        "text",
+        "audio",
+        "image",
+        "video"
+      ],
+      "outputs": [
+        "video"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": false,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": true,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": {
+        "durations": [
+          5,
+          10
+        ],
+        "aspectRatios": [
+          "16:9",
+          "9:16",
+          "1:1"
+        ],
+        "resolutions": [
+          "720p",
+          "1080p"
+        ],
+        "defaultDuration": 5,
+        "defaultAspectRatio": "16:9",
+        "defaultResolution": "720p"
+      },
+      "contextLength": 0,
+      "maxOutputTokens": 0,
+      "description": "HappyWan is Alibaba's all-in-one reference video generation model. It supports text-to-video, first/last-frame image-to-video, reference-to-video from image, video, and audio references, video editing, and video extension, with 480P, 720P, and 1080P output, optional synchronized audio, and clips of 2 to 45 seconds.",
+      "tags": [
+        "vision",
+        "video-input",
+        "audio-input",
+        "video"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "vercel",
+      "id": "alibaba/happywan-prime",
+      "canonicalId": "vercel/alibaba/happywan-prime",
+      "name": "HappyWan Prime",
+      "originProvider": "alibaba",
+      "inputs": [
+        "text",
+        "audio",
+        "image",
+        "video"
+      ],
+      "outputs": [
+        "video"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": false,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": true,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": {
+        "durations": [
+          5,
+          10
+        ],
+        "aspectRatios": [
+          "16:9",
+          "9:16",
+          "1:1"
+        ],
+        "resolutions": [
+          "720p",
+          "1080p"
+        ],
+        "defaultDuration": 5,
+        "defaultAspectRatio": "16:9",
+        "defaultResolution": "720p"
+      },
+      "contextLength": 0,
+      "maxOutputTokens": 0,
+      "description": "HappyWan Prime is the fast version of Alibaba's HappyWan all-in-one reference video generation model, completing tasks faster with the same capabilities: text-to-video, first/last-frame image-to-video, reference-to-video from image, video, and audio references, video editing, and video extension, with 480P, 720P, and 1080P output, optional synchronized audio, and clips of 2 to 45 seconds.",
+      "tags": [
+        "vision",
+        "video-input",
+        "audio-input",
+        "video"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "vercel",
       "id": "alibaba/qwen-3-14b",
       "canonicalId": "vercel/alibaba/qwen-3-14b",
       "name": "Qwen3-14B",
@@ -176402,7 +179250,6 @@
         "tool-use",
         "implicit-caching",
         "vision",
-        "structured-output",
         "open-weights",
         "chat"
       ],
@@ -180397,6 +183244,78 @@
       "tags": [
         "image-generation",
         "image"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "vercel",
+      "id": "bfl/flux-3.1-video",
+      "canonicalId": "vercel/bfl/flux-3.1-video",
+      "name": "FLUX 3.1 Video",
+      "originProvider": "bfl",
+      "inputs": [
+        "text",
+        "audio",
+        "image",
+        "video"
+      ],
+      "outputs": [
+        "video"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": false,
+        "webSearch": false,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": true,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": false,
+          "type": null,
+          "effortLevels": null,
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "disabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": {
+        "durations": [
+          5,
+          8,
+          10,
+          15,
+          20
+        ],
+        "aspectRatios": [
+          "16:9",
+          "9:16",
+          "1:1",
+          "4:3",
+          "3:4",
+          "21:9"
+        ],
+        "resolutions": [
+          "hd",
+          "fhd"
+        ],
+        "defaultDuration": 5,
+        "defaultAspectRatio": "16:9",
+        "defaultResolution": "hd"
+      },
+      "contextLength": 0,
+      "maxOutputTokens": 0,
+      "description": "FLUX 3.1 Video is Black Forest Labs’ video generation and editing model with synchronized audio. It supports text-to-video, image-to-video from a start frame, and Omni Reference generation and editing that mixes up to 8 image, video and audio references, producing 5 to 20 second clips from 720p to 4K in quality (default) or fast mode.",
+      "tags": [
+        "video-generation",
+        "vision",
+        "video-input",
+        "audio-input",
+        "video"
       ],
       "isDeprecated": false
     },
@@ -186643,6 +189562,80 @@
     },
     {
       "providerId": "vercel",
+      "id": "google/gemini-nano-banana-3",
+      "canonicalId": "vercel/google/gemini-nano-banana-3",
+      "name": "Gemini Nano Banana 3",
+      "originProvider": "google",
+      "inputs": [
+        "text",
+        "image"
+      ],
+      "outputs": [
+        "text",
+        "image"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": false,
+        "webSearch": true,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": false,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "effort",
+          "effortLevels": [
+            "minimal",
+            "medium",
+            "high"
+          ],
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": {
+        "sizes": [],
+        "aspectRatios": [
+          "1:1",
+          "1:4",
+          "1:8",
+          "2:3",
+          "3:2",
+          "3:4",
+          "4:1",
+          "4:3",
+          "4:5",
+          "5:4",
+          "8:1",
+          "9:16",
+          "16:9",
+          "21:9"
+        ],
+        "qualities": null,
+        "styles": null,
+        "supportsSeed": false,
+        "providerParamKey": "google"
+      },
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 131072,
+      "maxOutputTokens": 65536,
+      "description": "Gemini Nano Banana 3 generates and edits images from text and image prompts, with selectable thinking levels to trade latency for spatial reasoning and output sizes up to 4K.",
+      "tags": [
+        "image-generation",
+        "reasoning",
+        "vision",
+        "web-search",
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "vercel",
       "id": "google/gemini-omni-1.2-flash",
       "canonicalId": "vercel/google/gemini-omni-1.2-flash",
       "name": "Gemini Omni 1.2 Flash",
@@ -188743,7 +191736,7 @@
       "capabilities": {
         "vision": true,
         "functionCalling": true,
-        "webSearch": false,
+        "webSearch": true,
         "codeExecution": false,
         "realtime": false,
         "videoReasoning": false,
@@ -188779,6 +191772,65 @@
         "file-input",
         "vision",
         "structured-output",
+        "web-search",
+        "chat"
+      ],
+      "isDeprecated": false
+    },
+    {
+      "providerId": "vercel",
+      "id": "meta/muse-ember-1.1",
+      "canonicalId": "vercel/meta/muse-ember-1.1",
+      "name": "Muse Ember 1.1",
+      "originProvider": "meta",
+      "inputs": [
+        "text",
+        "image",
+        "file"
+      ],
+      "outputs": [
+        "text"
+      ],
+      "capabilities": {
+        "vision": true,
+        "functionCalling": true,
+        "webSearch": true,
+        "codeExecution": false,
+        "realtime": false,
+        "videoReasoning": false,
+        "fileInput": true,
+        "supportsStreaming": true,
+        "supportsSystemPrompt": true,
+        "reasoning": {
+          "supported": true,
+          "type": "effort",
+          "effortLevels": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "budgetTokens": null,
+          "canToggleOff": true,
+          "defaultState": "enabled"
+        }
+      },
+      "imageOptions": null,
+      "ttsOptions": null,
+      "videoOptions": null,
+      "contextLength": 1048576,
+      "maxOutputTokens": 1048576,
+      "description": "Muse Ember 1.1 is Meta's multimodal language model for conversational, reasoning, and agentic applications, succeeding Muse Ember 1.0. It supports text and image understanding, tool calling, structured outputs, and document input, with a 1,048,576-token context window and six reasoning levels from minimal to max. Implicit prompt caching supports reuse of shared input across requests.",
+      "tags": [
+        "reasoning",
+        "tool-use",
+        "implicit-caching",
+        "file-input",
+        "vision",
+        "structured-output",
+        "web-search",
         "chat"
       ],
       "isDeprecated": false
@@ -188900,7 +191952,7 @@
       "capabilities": {
         "vision": true,
         "functionCalling": true,
-        "webSearch": false,
+        "webSearch": true,
         "codeExecution": false,
         "realtime": false,
         "videoReasoning": false,
@@ -188935,6 +191987,7 @@
         "file-input",
         "vision",
         "structured-output",
+        "web-search",
         "chat"
       ],
       "isDeprecated": false
@@ -188956,7 +192009,7 @@
       "capabilities": {
         "vision": true,
         "functionCalling": true,
-        "webSearch": false,
+        "webSearch": true,
         "codeExecution": false,
         "realtime": false,
         "videoReasoning": false,
@@ -188991,6 +192044,7 @@
         "file-input",
         "vision",
         "structured-output",
+        "web-search",
         "chat"
       ],
       "isDeprecated": false
@@ -189012,7 +192066,7 @@
       "capabilities": {
         "vision": true,
         "functionCalling": true,
-        "webSearch": false,
+        "webSearch": true,
         "codeExecution": false,
         "realtime": false,
         "videoReasoning": false,
@@ -189047,6 +192101,7 @@
         "file-input",
         "vision",
         "structured-output",
+        "web-search",
         "chat"
       ],
       "isDeprecated": false
@@ -189068,7 +192123,7 @@
       "capabilities": {
         "vision": true,
         "functionCalling": true,
-        "webSearch": false,
+        "webSearch": true,
         "codeExecution": false,
         "realtime": false,
         "videoReasoning": false,
@@ -189104,6 +192159,7 @@
         "file-input",
         "vision",
         "structured-output",
+        "web-search",
         "chat"
       ],
       "isDeprecated": false
@@ -189125,7 +192181,7 @@
       "capabilities": {
         "vision": true,
         "functionCalling": true,
-        "webSearch": false,
+        "webSearch": true,
         "codeExecution": false,
         "realtime": false,
         "videoReasoning": false,
@@ -189161,6 +192217,7 @@
         "file-input",
         "vision",
         "structured-output",
+        "web-search",
         "chat"
       ],
       "isDeprecated": false
@@ -189239,7 +192296,7 @@
       "capabilities": {
         "vision": true,
         "functionCalling": true,
-        "webSearch": false,
+        "webSearch": true,
         "codeExecution": false,
         "realtime": false,
         "videoReasoning": false,
@@ -189275,6 +192332,7 @@
         "file-input",
         "vision",
         "structured-output",
+        "web-search",
         "chat"
       ],
       "isDeprecated": false
@@ -200854,57 +203912,6 @@
         "reasoning",
         "tool-use",
         "implicit-caching",
-        "chat"
-      ],
-      "isDeprecated": false
-    },
-    {
-      "providerId": "vercel",
-      "id": "stealth/tinsel-alpha",
-      "canonicalId": "vercel/stealth/tinsel-alpha",
-      "name": "Tinsel Alpha",
-      "originProvider": "stealth",
-      "inputs": [
-        "text",
-        "image",
-        "file"
-      ],
-      "outputs": [
-        "text"
-      ],
-      "capabilities": {
-        "vision": true,
-        "functionCalling": true,
-        "webSearch": false,
-        "codeExecution": false,
-        "realtime": false,
-        "videoReasoning": false,
-        "fileInput": true,
-        "supportsStreaming": true,
-        "supportsSystemPrompt": true,
-        "reasoning": {
-          "supported": true,
-          "type": "effort",
-          "effortLevels": [
-            "max"
-          ],
-          "budgetTokens": null,
-          "canToggleOff": true,
-          "defaultState": "enabled"
-        }
-      },
-      "imageOptions": null,
-      "ttsOptions": null,
-      "videoOptions": null,
-      "contextLength": 1048576,
-      "maxOutputTokens": 1048576,
-      "description": "Tinsel Alpha is a small model designed for high-volume, cost-sensitive tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow, let a reasoning model make the plan and use tinsel-alpha to carry out the individual steps. Prompts and outputs may be retained by the provider.",
-      "tags": [
-        "file-input",
-        "reasoning",
-        "structured-output",
-        "tool-use",
-        "vision",
         "chat"
       ],
       "isDeprecated": false

@@ -29,7 +29,8 @@ export async function getTtsOptionsForOrigin(
     case "google":
       return GOOGLE_TTS_OPTIONS;
     case "spacexai":
-    case "xai": {
+    case "xai":
+    case "x-ai": {
       const voices = await fetchXAiVoices();
       return {
         voices,
@@ -45,7 +46,8 @@ export async function getTtsOptionsForOrigin(
         speeds: ELEVENLABS_TTS_SPEEDS,
       };
     }
-    case "mistral": {
+    case "mistral":
+    case "mistralai": {
       const voices = await fetchMistralVoices();
       return {
         voices,

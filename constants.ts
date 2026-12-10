@@ -9,6 +9,12 @@ export const URL = {
   LITELLM_MODELS:
     "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
   OPENROUTER_MODELS: "https://openrouter.ai/api/v1/models",
+  OPENROUTER_IMAGE_MODELS:
+    "https://openrouter.ai/api/v1/models?output_modalities=image",
+  OPENROUTER_VIDEO_MODELS:
+    "https://openrouter.ai/api/v1/models?output_modalities=video",
+  OPENROUTER_AUDIO_MODELS:
+    "https://openrouter.ai/api/v1/models?output_modalities=audio",
   GOOGLE_MODELS: "https://generativelanguage.googleapis.com/v1beta/models",
   VERCEL_MODELS: "https://ai-gateway.vercel.sh/v1/models",
   GROQ_MODELS: "https://api.groq.com/openai/v1/models",
