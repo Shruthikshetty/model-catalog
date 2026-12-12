@@ -148,7 +148,6 @@ export async function fetchOpenRouterModels(): Promise<OpenRouterRawModel[]> {
  */
 export async function getOpenRouterCatalog(): Promise<CatalogModel[]> {
   const rawModels = await fetchOpenRouterModels();
-  console.log(rawModels);
   const catalogModels: CatalogModel[] = [];
 
   for (const raw of rawModels) {
