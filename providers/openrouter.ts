@@ -38,6 +38,12 @@ export interface OpenRouterRawReasoning {
   default_effort?: string | null;
 }
 
+export interface OpenRouterRawEndpoint {
+  input_modalities?: Array<string | { type?: string | null }> | null;
+  output_modalities?: Array<string | { type?: string | null }> | null;
+  provider_slug?: string | null;
+}
+
 export interface OpenRouterRawPricing {
   prompt?: string | null;
   completion?: string | null;
@@ -61,7 +67,7 @@ export type OpenRouterRawModel = {
   supported_parameters?: string[] | null;
   supported_voices?: string[] | null;
   expiration_date?: string | null;
-  endpoints?: string[] | null;
+  endpoints?: OpenRouterRawEndpoint[] | string[] | null;
   reasoning?: OpenRouterRawReasoning | null;
 };
 
@@ -107,6 +113,7 @@ export async function fetchOpenRouterModels(): Promise<OpenRouterRawModel[]> {
     URL.OPENROUTER_IMAGE_MODELS,
     URL.OPENROUTER_VIDEO_MODELS,
     URL.OPENROUTER_AUDIO_MODELS,
+    URL.OPENROUTER_TTS_MODELS,
   ];
 
   const lists = await Promise.all(
@@ -126,7 +133,60 @@ export async function fetchOpenRouterModels(): Promise<OpenRouterRawModel[]> {
       }
 
       const json = (await response.json()) as OpenRouterModelsResponse;
-      return json.data || [];
+      const rawModels = json.data || [];
+
+      if (url === URL.OPENROUTER_TTS_MODELS) {
+        return rawModels.map((model) => {
+          if (model.architecture) return model;
+
+          const endpoints = Array.isArray(model.endpoints)
+            ? model.endpoints.filter(
+                (endpoint): endpoint is OpenRouterRawEndpoint =>
+                  typeof endpoint === "object" && endpoint !== null,
+              )
+            : [];
+
+          const modalityTypes = (modalities: unknown): string[] =>
+            modalities && Array.isArray(modalities)
+              ? modalities.map((modality) =>
+                  typeof modality === "string"
+                    ? modality
+                    : typeof modality === "object" &&
+                        modality !== null &&
+                        "type" in modality &&
+                        typeof modality.type === "string"
+                      ? modality.type
+                      : "",
+                )
+              : [];
+
+          const inputs = new Set<string>();
+          const outputs = new Set<string>();
+          for (const endpoint of endpoints) {
+            for (const type of modalityTypes(endpoint.input_modalities)) {
+              if (type) inputs.add(type);
+            }
+            for (const type of modalityTypes(endpoint.output_modalities)) {
+              if (type === "speech") outputs.add("audio");
+              else if (type) outputs.add(type);
+            }
+          }
+
+          if (outputs.size === 0) outputs.add("audio");
+          if (inputs.size === 0) inputs.add("text");
+
+          return {
+            ...model,
+            architecture: {
+              modality: `${Array.from(inputs).join("+")}->${Array.from(outputs).join("+")}`,
+              input_modalities: Array.from(inputs),
+              output_modalities: Array.from(outputs),
+            },
+          };
+        });
+      }
+
+      return rawModels;
     }),
   );
 
@@ -211,6 +271,9 @@ export async function getOpenRouterCatalog(): Promise<CatalogModel[]> {
           : "disabled"
       : "disabled";
 
+    const isMusic = modelId.toLowerCase().includes("lyria");
+    const isTts = isAudioOutput && !isMusic;
+
     // Tags
     const tags: string[] = [];
     if (isVision) tags.push("vision");
@@ -218,14 +281,13 @@ export async function getOpenRouterCatalog(): Promise<CatalogModel[]> {
     if (hasTools) tags.push("tools");
     if (isImage) tags.push("image");
     if (isVideo) tags.push("video");
-    if (isAudioOutput) tags.push("audio", "tts");
+    if (isAudioOutput) tags.push("audio");
+    if (isTts) tags.push("tts");
     if (isAudioInput) tags.push("audio", "stt");
     if (webSearch) tags.push("search");
     if (!isImage && !isVideo && !isAudioOutput) tags.push("chat");
 
     const originProvider = modelId.split("/")[0] || "openrouter";
-    const isMusic = modelId.toLowerCase().includes("lyria");
-    const isTts = isAudioOutput && !isMusic;
 
     const imageOptions = isImage
       ? getImageOptionsForOrigin(originProvider)

@@ -15,6 +15,8 @@ export const URL = {
     "https://openrouter.ai/api/v1/models?output_modalities=video",
   OPENROUTER_AUDIO_MODELS:
     "https://openrouter.ai/api/v1/models?output_modalities=audio",
+  OPENROUTER_TTS_MODELS:
+    "https://openrouter.ai/api/v1/audio/speech/models",
   GOOGLE_MODELS: "https://generativelanguage.googleapis.com/v1beta/models",
   VERCEL_MODELS: "https://ai-gateway.vercel.sh/v1/models",
   GROQ_MODELS: "https://api.groq.com/openai/v1/models",
