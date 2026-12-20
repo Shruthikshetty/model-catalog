@@ -32,6 +32,18 @@ export type VertexStaticModel = {
 export const VERTEX_EXPRESS_MODELS: readonly VertexStaticModel[] = [
   // Gemini 4 Element Series (Agent Platform / Express)
   {
+    id: "gemini-helium",
+    name: "Gemini Helium",
+    provider: "google-vertex",
+    inputs: ["text", "image", "video", "audio", "file"],
+    outputs: ["text"],
+    capabilities: {
+      vision: true,
+      videoReasoning: true,
+      realtime: false,
+    },
+  },
+  {
     id: "gemini-4-argon",
     name: "Gemini 4 Argon",
     provider: "google-vertex",
